@@ -1,0 +1,264 @@
+[
+  {
+    "id": 200021,
+    "name": "Santhiya Restaurant",
+    "latitude": 10.770704,
+    "longitude": 79.128999,
+    "address": "South Rampart, Thanjavur",
+    "area": "Thanjavur",
+    "city": "Thanjavur",
+    "region": "Delta Heritage Region",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "South Indian",
+      "Maratha Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "089 183876"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tanjore Maratha Thali and Paruppu Urundai Kuzhambu were absolute highlights.",
+      "Authentic taste of Thanjavur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thanjavur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Maratha Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200022,
+    "name": "Hotel Tamil Nadu Royal",
+    "latitude": 10.783268,
+    "longitude": 79.12012,
+    "address": "Grand Anicut Road, Thanjavur",
+    "area": "Thanjavur",
+    "city": "Thanjavur",
+    "region": "Delta Heritage Region",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Non-Veg"
+    ],
+    "phones": [
+      "099 272497"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Thanjavur Degree Coffee and Ashoka Halwa were absolute highlights.",
+      "Authentic taste of Thanjavur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thanjavur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200023,
+    "name": "Bombay Halwa House",
+    "latitude": 10.785643,
+    "longitude": 79.147979,
+    "address": "Old Bus Stand, Thanjavur",
+    "area": "Thanjavur",
+    "city": "Thanjavur",
+    "region": "Delta Heritage Region",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Desserts",
+      "Sweets",
+      "Snacks"
+    ],
+    "phones": [
+      "099 497019"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ashoka Halwa and Paruppu Urundai Kuzhambu were absolute highlights.",
+      "Authentic taste of Thanjavur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thanjavur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Desserts, Sweets, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Desserts Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200024,
+    "name": "Degree Coffee Haven",
+    "latitude": 10.80394,
+    "longitude": 79.134338,
+    "address": "Trichy Road, Thanjavur",
+    "area": "Thanjavur",
+    "city": "Thanjavur",
+    "region": "Delta Heritage Region",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Beverages",
+      "Cafe",
+      "South Indian"
+    ],
+    "phones": [
+      "065 827799"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tanjore Maratha Thali and Tanjore Maratha Thali were absolute highlights.",
+      "Authentic taste of Thanjavur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thanjavur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Beverages, Cafe, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Beverages Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200025,
+    "name": "Sri Sangeetha Veg",
+    "latitude": 10.802827,
+    "longitude": 79.157439,
+    "address": "Medical College Road, Thanjavur",
+    "area": "Thanjavur",
+    "city": "Thanjavur",
+    "region": "Delta Heritage Region",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Tiffin",
+      "Pure Veg"
+    ],
+    "phones": [
+      "099 936885"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ashoka Halwa and Paruppu Urundai Kuzhambu were absolute highlights.",
+      "Authentic taste of Thanjavur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thanjavur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, Tiffin, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200026,
+    "name": "Vasantha Bhavan",
+    "latitude": 10.783263,
+    "longitude": 79.146381,
+    "address": "East Main Street, Thanjavur",
+    "area": "Thanjavur",
+    "city": "Thanjavur",
+    "region": "Delta Heritage Region",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.2,
+    "cuisines": [
+      "Fast Food",
+      "South Indian"
+    ],
+    "phones": [
+      "097 134162"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Paruppu Urundai Kuzhambu and Ashoka Halwa were absolute highlights.",
+      "Authentic taste of Thanjavur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thanjavur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fast Food, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

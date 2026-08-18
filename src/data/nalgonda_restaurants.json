@@ -1,0 +1,219 @@
+[
+  {
+    "id": 500086,
+    "name": "Telangana Naatu Kodi House",
+    "latitude": 17.042299,
+    "longitude": 79.286116,
+    "address": "Clock Tower Road, Nalgonda",
+    "area": "Nalgonda",
+    "city": "Nalgonda",
+    "region": "Telangana Deccan Heartland",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Telangana",
+      "Non-Veg",
+      "Spicy"
+    ],
+    "phones": [
+      "059 522469"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gongura Mutton Curry and Mirchi Bajji were absolute highlights.",
+      "Authentic taste of Nalgonda. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nalgonda. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Telangana, Non-Veg, Spicy and warm hospitality.",
+    "popular_dishes": "Chef's Special Telangana Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500087,
+    "name": "Nagarjuna Sagar Dam View Cafe",
+    "latitude": 17.069142,
+    "longitude": 79.249677,
+    "address": "Dam Road, Nalgonda",
+    "area": "Nalgonda",
+    "city": "Nalgonda",
+    "region": "Telangana Deccan Heartland",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Fish Fry",
+      "Snacks"
+    ],
+    "phones": [
+      "067 515331"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mirchi Bajji and Spicy Telangana Naatu Kodi were absolute highlights.",
+      "Authentic taste of Nalgonda. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nalgonda. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Fish Fry, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500088,
+    "name": "Nalgonda Biryani Hub",
+    "latitude": 17.069734,
+    "longitude": 79.264748,
+    "address": "Hyderabad Road, Nalgonda",
+    "area": "Nalgonda",
+    "city": "Nalgonda",
+    "region": "Telangana Deccan Heartland",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "070 282330"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jowar Ghatka and Spicy Telangana Naatu Kodi were absolute highlights.",
+      "Authentic taste of Nalgonda. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nalgonda. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500089,
+    "name": "Hotel Mayuri Dining",
+    "latitude": 17.068327,
+    "longitude": 79.250819,
+    "address": "Station Road, Nalgonda",
+    "area": "Nalgonda",
+    "city": "Nalgonda",
+    "region": "Telangana Deccan Heartland",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "South Indian"
+    ],
+    "phones": [
+      "085 675548"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Spicy Telangana Naatu Kodi and Mirchi Bajji were absolute highlights.",
+      "Authentic taste of Nalgonda. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nalgonda. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500090,
+    "name": "Pangali Temple Pure Veg Mess",
+    "latitude": 17.060872,
+    "longitude": 79.287054,
+    "address": "Temple Road, Nalgonda",
+    "area": "Nalgonda",
+    "city": "Nalgonda",
+    "region": "Telangana Deccan Heartland",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "088 196060"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mirchi Bajji and Mirchi Bajji were absolute highlights.",
+      "Authentic taste of Nalgonda. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nalgonda. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

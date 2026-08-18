@@ -1,0 +1,308 @@
+[
+  {
+    "id": 500081,
+    "name": "Purohit Sweets Belgaum Kunda",
+    "latitude": 15.84075,
+    "longitude": 74.493646,
+    "address": "College Road, Belgaum",
+    "area": "Belgaum",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Belgaum Kunda",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "064 190250"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The World Famous Belgaum Kunda and World Famous Belgaum Kunda were absolute highlights.",
+      "Authentic taste of Belgaum. Great service and warm atmosphere.",
+      "Must-visit food landmark in Belgaum. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Belgaum Kunda, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Belgaum Kunda Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500082,
+    "name": "North Karnataka Jolada Roti Mess",
+    "latitude": 15.85681,
+    "longitude": 74.486256,
+    "address": "Camp Area, Belgaum",
+    "area": "Belgaum",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Jolada Roti",
+      "Pure Veg Thali"
+    ],
+    "phones": [
+      "063 270374"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The North Karnataka Jolada Roti Thali and World Famous Belgaum Kunda were absolute highlights.",
+      "Authentic taste of Belgaum. Great service and warm atmosphere.",
+      "Must-visit food landmark in Belgaum. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Jolada Roti, Pure Veg Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Jolada Roti Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500083,
+    "name": "Belgaum Biryani House",
+    "latitude": 15.845884,
+    "longitude": 74.49439,
+    "address": "Khadak Galli, Belgaum",
+    "area": "Belgaum",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "073 105852"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The World Famous Belgaum Kunda and Manda Sweet were absolute highlights.",
+      "Authentic taste of Belgaum. Great service and warm atmosphere.",
+      "Must-visit food landmark in Belgaum. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500084,
+    "name": "Hotel Sankam Residency",
+    "latitude": 15.844149,
+    "longitude": 74.506345,
+    "address": "Airport Road, Belgaum",
+    "area": "Belgaum",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Fine Dining",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "077 696497"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Belgaum Mutton Biryani and Belgaum Mutton Biryani were absolute highlights.",
+      "Authentic taste of Belgaum. Great service and warm atmosphere.",
+      "Must-visit food landmark in Belgaum. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fine Dining, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500085,
+    "name": "Gokak Falls View Restaurant",
+    "latitude": 15.857345,
+    "longitude": 74.498076,
+    "address": "Gokak Highway, Belgaum",
+    "area": "Belgaum",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Snacks",
+      "Fast Food"
+    ],
+    "phones": [
+      "064 108112"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The North Karnataka Jolada Roti Thali and Belgaum Mutton Biryani were absolute highlights.",
+      "Authentic taste of Belgaum. Great service and warm atmosphere.",
+      "Must-visit food landmark in Belgaum. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Snacks, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 979823,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 15.840895,
+    "longitude": 74.491376,
+    "address": "Central Promenade, Belgaum",
+    "area": "Central Promenade",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Belgaum! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 981340,
+    "name": "Belgaum Coffee House & Bistro",
+    "latitude": 15.845342,
+    "longitude": 74.48777,
+    "address": "Mall Road Corridor, Belgaum",
+    "area": "Mall Road Corridor",
+    "city": "Belgaum",
+    "region": "North Karnataka & Maharashtra Border",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Belgaum. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

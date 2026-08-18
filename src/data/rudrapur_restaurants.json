@@ -1,0 +1,307 @@
+[
+  {
+    "id": 500026,
+    "name": "Kumaon Heritage Kitchen",
+    "latitude": 28.965347,
+    "longitude": 79.392924,
+    "address": "Nainital Highway, Rudrapur",
+    "area": "Rudrapur",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Kumaoni",
+      "North Indian"
+    ],
+    "phones": [
+      "056 186247"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bal Mithai and Tarai Butter Chicken were absolute highlights.",
+      "Authentic taste of Rudrapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rudrapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kumaoni, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Kumaoni Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500027,
+    "name": "Atariya Sweets & Bal Mithai",
+    "latitude": 28.968915,
+    "longitude": 79.399453,
+    "address": "Station Road, Rudrapur",
+    "area": "Rudrapur",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Sweets",
+      "Bal Mithai"
+    ],
+    "phones": [
+      "078 328832"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bal Mithai and Bhatt Ki Churkani were absolute highlights.",
+      "Authentic taste of Rudrapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rudrapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Bal Mithai and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500028,
+    "name": "Metropolis Food Mall",
+    "latitude": 28.973268,
+    "longitude": 79.387669,
+    "address": "Kashipur Road, Rudrapur",
+    "area": "Rudrapur",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "090 824607"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tarai Butter Chicken and Kumaoni Singodi were absolute highlights.",
+      "Authentic taste of Rudrapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rudrapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500029,
+    "name": "Tarai Dhaba & Kebabs",
+    "latitude": 28.971393,
+    "longitude": 79.397153,
+    "address": "NH74 Bypass, Rudrapur",
+    "area": "Rudrapur",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Punjabi",
+      "Non-Veg"
+    ],
+    "phones": [
+      "095 335935"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Aloo Ke Gutke and Bal Mithai were absolute highlights.",
+      "Authentic taste of Rudrapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rudrapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Punjabi, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500030,
+    "name": "Pantnagar Dairy Corner",
+    "latitude": 28.975293,
+    "longitude": 79.394277,
+    "address": "Pantnagar Border, Rudrapur",
+    "area": "Rudrapur",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Dairy",
+      "Desserts"
+    ],
+    "phones": [
+      "093 727148"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kumaoni Singodi and Bal Mithai were absolute highlights.",
+      "Authentic taste of Rudrapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rudrapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Dairy, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Dairy Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 948329,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 28.964426,
+    "longitude": 79.38917,
+    "address": "Central Promenade, Rudrapur",
+    "area": "Central Promenade",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Rudrapur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 969763,
+    "name": "Rudrapur Coffee House & Bistro",
+    "latitude": 28.96217,
+    "longitude": 79.384087,
+    "address": "Mall Road Corridor, Rudrapur",
+    "area": "Mall Road Corridor",
+    "city": "Rudrapur",
+    "region": "Kumaon Tarai Gateway",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Rudrapur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

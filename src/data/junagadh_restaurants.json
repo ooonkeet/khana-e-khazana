@@ -1,0 +1,308 @@
+[
+  {
+    "id": 500041,
+    "name": "Girnar Foothills Bhojanalaya",
+    "latitude": 21.509827,
+    "longitude": 70.47122,
+    "address": "Girnar Gate, Junagadh",
+    "area": "Junagadh",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kathiyawadi Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "092 343445"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fafda Jalebi and Bataka Vada were absolute highlights.",
+      "Authentic taste of Junagadh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Junagadh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kathiyawadi Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Kathiyawadi Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500042,
+    "name": "Gir Kesar Mango Amras House",
+    "latitude": 21.506319,
+    "longitude": 70.459535,
+    "address": "Kalwa Chowk, Junagadh",
+    "area": "Junagadh",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Amras",
+      "Desserts",
+      "Seasonal"
+    ],
+    "phones": [
+      "069 521707"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sev Tamatar and Kathiyawadi Ringan Oro were absolute highlights.",
+      "Authentic taste of Junagadh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Junagadh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Amras, Desserts, Seasonal and warm hospitality.",
+    "popular_dishes": "Chef's Special Amras Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500043,
+    "name": "Uparkot Heritage Kitchen",
+    "latitude": 21.541648,
+    "longitude": 70.463752,
+    "address": "Uparkot Road, Junagadh",
+    "area": "Junagadh",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Gujarati",
+      "North Indian"
+    ],
+    "phones": [
+      "079 764019"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Junagadh Gir Kesar Amras and Fafda Jalebi were absolute highlights.",
+      "Authentic taste of Junagadh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Junagadh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gujarati, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500044,
+    "name": "Geeta Sweets & Fafda",
+    "latitude": 21.51461,
+    "longitude": 70.468493,
+    "address": "Station Road, Junagadh",
+    "area": "Junagadh",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Fafda",
+      "Jalebi"
+    ],
+    "phones": [
+      "050 386416"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bataka Vada and Kathiyawadi Ringan Oro were absolute highlights.",
+      "Authentic taste of Junagadh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Junagadh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fafda, Jalebi and warm hospitality.",
+    "popular_dishes": "Chef's Special Fafda Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500045,
+    "name": "Hotel Platinum Dining",
+    "latitude": 21.511233,
+    "longitude": 70.4702,
+    "address": "Zanzarda Road, Junagadh",
+    "area": "Junagadh",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "073 264334"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Junagadh Gir Kesar Amras and Kathiyawadi Ringan Oro were absolute highlights.",
+      "Authentic taste of Junagadh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Junagadh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 941894,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 21.507973,
+    "longitude": 70.466021,
+    "address": "Central Promenade, Junagadh",
+    "area": "Central Promenade",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Junagadh! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 969429,
+    "name": "Junagadh Coffee House & Bistro",
+    "latitude": 21.502925,
+    "longitude": 70.471241,
+    "address": "Mall Road Corridor, Junagadh",
+    "area": "Mall Road Corridor",
+    "city": "Junagadh",
+    "region": "Girnar Foothills & Heritage",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Junagadh. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

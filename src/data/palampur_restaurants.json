@@ -1,0 +1,218 @@
+[
+  {
+    "id": 500011,
+    "name": "Palampur Tea Estate Cafe",
+    "latitude": 32.116899,
+    "longitude": 76.529843,
+    "address": "Tea Estate Promenade, Palampur",
+    "area": "Palampur",
+    "city": "Palampur",
+    "region": "Himachal Tea Capital",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Tea Cafe",
+      "Snacks",
+      "Bakery"
+    ],
+    "phones": [
+      "057 353884"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Siddu and Kangra Dham Thali were absolute highlights.",
+      "Authentic taste of Palampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Tea Cafe, Snacks, Bakery and warm hospitality.",
+    "popular_dishes": "Chef's Special Tea Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500012,
+    "name": "Neugal Khad River Restaurant",
+    "latitude": 32.107349,
+    "longitude": 76.554398,
+    "address": "Neugal Bridge, Palampur",
+    "area": "Palampur",
+    "city": "Palampur",
+    "region": "Himachal Tea Capital",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Himachali",
+      "North Indian"
+    ],
+    "phones": [
+      "078 546833"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Trout and Palampur Tea & Scones were absolute highlights.",
+      "Authentic taste of Palampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Himachali, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Himachali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500013,
+    "name": "Kangra Dham Heritage Dining",
+    "latitude": 32.094395,
+    "longitude": 76.537913,
+    "address": "Main Bazaar, Palampur",
+    "area": "Palampur",
+    "city": "Palampur",
+    "region": "Himachal Tea Capital",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Kangra Dham",
+      "Local"
+    ],
+    "phones": [
+      "067 736285"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Trout and Himachali Siddu were absolute highlights.",
+      "Authentic taste of Palampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kangra Dham, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Kangra Dham Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500014,
+    "name": "Cliff View Retreat Cafe",
+    "latitude": 32.10567,
+    "longitude": 76.541864,
+    "address": "Bundla Chasm, Palampur",
+    "area": "Palampur",
+    "city": "Palampur",
+    "region": "Himachal Tea Capital",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Continental",
+      "Chinese"
+    ],
+    "phones": [
+      "089 524549"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chana Madra and Chana Madra were absolute highlights.",
+      "Authentic taste of Palampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Continental, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Continental Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500015,
+    "name": "Shiva Tea Stall & Snacks",
+    "latitude": 32.10311,
+    "longitude": 76.529332,
+    "address": "Chowk, Palampur",
+    "area": "Palampur",
+    "city": "Palampur",
+    "region": "Himachal Tea Capital",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Tea",
+      "Bun Samosa"
+    ],
+    "phones": [
+      "079 513020"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Siddu and Trout were absolute highlights.",
+      "Authentic taste of Palampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Tea, Bun Samosa and warm hospitality.",
+    "popular_dishes": "Chef's Special Tea Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

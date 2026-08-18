@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600026,
+    "name": "Dudhsagar Dairy Outlet & Cafe",
+    "latitude": 23.570289,
+    "longitude": 72.381934,
+    "address": "Dairy Road, Mehsana",
+    "area": "Mehsana",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Dairy Sweets",
+      "Ice Cream"
+    ],
+    "phones": [
+      "067 131291"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gujarati Thali and Bataka Vada were absolute highlights.",
+      "Authentic taste of Mehsana. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mehsana. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Dairy Sweets, Ice Cream and warm hospitality.",
+    "popular_dishes": "Chef's Special Dairy Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600027,
+    "name": "Modhera Sun Temple Bhojanalaya",
+    "latitude": 23.568805,
+    "longitude": 72.351024,
+    "address": "Modhera Road, Mehsana",
+    "area": "Mehsana",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Gujarati Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "065 422514"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fafda Jalebi and Bataka Vada were absolute highlights.",
+      "Authentic taste of Mehsana. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mehsana. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gujarati Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600028,
+    "name": "Mehsana Fafda Jalebi Corner",
+    "latitude": 23.59839,
+    "longitude": 72.377607,
+    "address": "Station Road, Mehsana",
+    "area": "Mehsana",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Fafda",
+      "Jalebi"
+    ],
+    "phones": [
+      "063 327647"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mehsani Milk Sweets and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Mehsana. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mehsana. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fafda, Jalebi and warm hospitality.",
+    "popular_dishes": "Chef's Special Fafda Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600029,
+    "name": "Hotel Sahyog Highway Dining",
+    "latitude": 23.607682,
+    "longitude": 72.373064,
+    "address": "State Highway, Mehsana",
+    "area": "Mehsana",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Kathiyawadi",
+      "Punjabi"
+    ],
+    "phones": [
+      "092 376130"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman Dhokla and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Mehsana. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mehsana. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kathiyawadi, Punjabi and warm hospitality.",
+    "popular_dishes": "Chef's Special Kathiyawadi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600030,
+    "name": "Radhe Sweets & Snacks",
+    "latitude": 23.599537,
+    "longitude": 72.373754,
+    "address": "Toran Market, Mehsana",
+    "area": "Mehsana",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Dhokla"
+    ],
+    "phones": [
+      "072 307181"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman Dhokla and Gujarati Thali were absolute highlights.",
+      "Authentic taste of Mehsana. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mehsana. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Dhokla and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 964750,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 23.576615,
+    "longitude": 72.375857,
+    "address": "Central Promenade, Mehsana",
+    "area": "Central Promenade",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Mehsana! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 900813,
+    "name": "Mehsana Coffee House & Bistro",
+    "latitude": 23.586368,
+    "longitude": 72.383566,
+    "address": "Mall Road Corridor, Mehsana",
+    "area": "Mall Road Corridor",
+    "city": "Mehsana",
+    "region": "North Gujarat Heartland",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Mehsana. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

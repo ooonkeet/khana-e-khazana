@@ -1,0 +1,310 @@
+[
+  {
+    "id": 200077,
+    "name": "Basaveshwar Khanavali",
+    "latitude": 15.36955,
+    "longitude": 75.113742,
+    "address": "Koppikar Road, Hubli",
+    "area": "Hubli",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "North Karnataka",
+      "Jolada Rotti",
+      "Pure Veg"
+    ],
+    "phones": [
+      "068 477316"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dharwad Peda and Dharwad Peda were absolute highlights.",
+      "Authentic taste of Hubli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hubli. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Karnataka, Jolada Rotti, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special North Karnataka Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200078,
+    "name": "Line Bazaar Dharwad Peda House",
+    "latitude": 15.37386,
+    "longitude": 75.137162,
+    "address": "Line Bazaar, Dharwad",
+    "area": "Dharwad",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Sweets",
+      "Desserts"
+    ],
+    "phones": [
+      "055 449066"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jolada Rotti Oota and Dharwad Peda were absolute highlights.",
+      "Authentic taste of Hubli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hubli. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200079,
+    "name": "Gokul Veg Family Restaurant",
+    "latitude": 15.383524,
+    "longitude": 75.139716,
+    "address": "Gokul Road, Hubli",
+    "area": "Hubli",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "North Indian"
+    ],
+    "phones": [
+      "079 610542"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Yennegai and Girmit Snack were absolute highlights.",
+      "Authentic taste of Hubli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hubli. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200080,
+    "name": "Niyaz Hotel Biryani",
+    "latitude": 15.366288,
+    "longitude": 75.116902,
+    "address": "Station Road, Hubli",
+    "area": "Hubli",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Biryani",
+      "Mughlai",
+      "Non-Veg"
+    ],
+    "phones": [
+      "055 826813"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Shenga Chutney and Girmit Snack were absolute highlights.",
+      "Authentic taste of Hubli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hubli. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Biryani, Mughlai, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200081,
+    "name": "Unkal Lake View Lounge",
+    "latitude": 15.359077,
+    "longitude": 75.120114,
+    "address": "Unkal, Hubli",
+    "area": "Hubli",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "Bar"
+    ],
+    "phones": [
+      "092 524994"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jolada Rotti Oota and Girmit Snack were absolute highlights.",
+      "Authentic taste of Hubli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hubli. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, Bar and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 914457,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 15.360977,
+    "longitude": 75.111133,
+    "address": "Central Promenade, Hubli",
+    "area": "Central Promenade",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Hubli! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 941254,
+    "name": "Hubli Coffee House & Bistro",
+    "latitude": 15.359891,
+    "longitude": 75.121041,
+    "address": "Mall Road Corridor, Hubli",
+    "area": "Mall Road Corridor",
+    "city": "Hubli",
+    "region": "North Karnataka Twin Cities",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Hubli. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

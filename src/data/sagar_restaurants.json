@@ -1,0 +1,219 @@
+[
+  {
+    "id": 400061,
+    "name": "Chirouji Sweets House",
+    "latitude": 23.837318,
+    "longitude": 78.756417,
+    "address": "Gopal Ganj, Sagar",
+    "area": "Sagar",
+    "city": "Sagar",
+    "region": "Bundelkhand Central Seat",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Sweets",
+      "Chirouji Barfi",
+      "Legendary"
+    ],
+    "phones": [
+      "058 328529"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bundelkhandi Thali and Sagar Chirouji Barfi were absolute highlights.",
+      "Authentic taste of Sagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Chirouji Barfi, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400062,
+    "name": "Lakha Banjara Lake Cafe",
+    "latitude": 23.821006,
+    "longitude": 78.734023,
+    "address": "Lake Promenade, Sagar",
+    "area": "Sagar",
+    "city": "Sagar",
+    "region": "Bundelkhand Central Seat",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Snacks",
+      "Beverages"
+    ],
+    "phones": [
+      "098 430719"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malwa Pohay and Sagar Chirouji Barfi were absolute highlights.",
+      "Authentic taste of Sagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Snacks, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400063,
+    "name": "Bundelkhand Veg Thali",
+    "latitude": 23.841332,
+    "longitude": 78.731481,
+    "address": "University Road, Sagar",
+    "area": "Sagar",
+    "city": "Sagar",
+    "region": "Bundelkhand Central Seat",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "084 420871"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malwa Pohay and Malwa Pohay were absolute highlights.",
+      "Authentic taste of Sagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400064,
+    "name": "Hotel Deepali Dining",
+    "latitude": 23.853525,
+    "longitude": 78.752336,
+    "address": "Katra Bazaar, Sagar",
+    "area": "Sagar",
+    "city": "Sagar",
+    "region": "Bundelkhand Central Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "089 793394"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malwa Pohay and Bundelkhandi Thali were absolute highlights.",
+      "Authentic taste of Sagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400065,
+    "name": "Sagar Chaat Corner",
+    "latitude": 23.825018,
+    "longitude": 78.7324,
+    "address": "Katra Bazaar, Sagar",
+    "area": "Sagar",
+    "city": "Sagar",
+    "region": "Bundelkhand Central Seat",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Street Food",
+      "Samosa"
+    ],
+    "phones": [
+      "090 680879"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sagar Chirouji Barfi and Sagar Chirouji Barfi were absolute highlights.",
+      "Authentic taste of Sagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Samosa and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

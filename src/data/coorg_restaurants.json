@@ -1,0 +1,221 @@
+[
+  {
+    "id": 200072,
+    "name": "Coorg Cuisine",
+    "latitude": 12.429908,
+    "longitude": 75.735521,
+    "address": "Stuart Hill, Madikeri, Coorg",
+    "area": "Coorg",
+    "city": "Coorg",
+    "region": "Kodagu Hills",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kodava",
+      "Non-Veg",
+      "Local"
+    ],
+    "phones": [
+      "054 845183"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fresh Estate Coffee and Bamboo Shoot Curry were absolute highlights.",
+      "Authentic taste of Coorg. Great service and warm atmosphere.",
+      "Must-visit food landmark in Coorg. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kodava, Non-Veg, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Kodava Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200073,
+    "name": "Raintree Restaurant",
+    "latitude": 12.40889,
+    "longitude": 75.724647,
+    "address": "Kohinoor Road, Madikeri, Coorg",
+    "area": "Coorg",
+    "city": "Coorg",
+    "region": "Kodagu Hills",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian",
+      "Heritage"
+    ],
+    "phones": [
+      "050 427692"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bamboo Shoot Curry and Fresh Estate Coffee were absolute highlights.",
+      "Authentic taste of Coorg. Great service and warm atmosphere.",
+      "Must-visit food landmark in Coorg. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian, Heritage and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200074,
+    "name": "East End Hotel",
+    "latitude": 12.435124,
+    "longitude": 75.723168,
+    "address": "General Thimmaiah Road, Madikeri",
+    "area": "Madikeri",
+    "city": "Coorg",
+    "region": "Kodagu Hills",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Pandi Curry",
+      "Biryani"
+    ],
+    "phones": [
+      "061 371397"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Akki Oti and Akki Oti were absolute highlights.",
+      "Authentic taste of Coorg. Great service and warm atmosphere.",
+      "Must-visit food landmark in Coorg. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, Pandi Curry, Biryani and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200075,
+    "name": "Coffee Blossom Cafe",
+    "latitude": 12.436228,
+    "longitude": 75.721681,
+    "address": "Chikkapet, Madikeri",
+    "area": "Madikeri",
+    "city": "Coorg",
+    "region": "Kodagu Hills",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Desserts"
+    ],
+    "phones": [
+      "068 448878"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bamboo Shoot Curry and Kadambuttu were absolute highlights.",
+      "Authentic taste of Coorg. Great service and warm atmosphere.",
+      "Must-visit food landmark in Coorg. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200076,
+    "name": "Udupi Garden Pure Veg",
+    "latitude": 12.436728,
+    "longitude": 75.749765,
+    "address": "Mysore Road, Madikeri",
+    "area": "Madikeri",
+    "city": "Coorg",
+    "region": "Kodagu Hills",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian"
+    ],
+    "phones": [
+      "044 466305"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fresh Estate Coffee and Kadambuttu were absolute highlights.",
+      "Authentic taste of Coorg. Great service and warm atmosphere.",
+      "Must-visit food landmark in Coorg. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

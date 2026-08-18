@@ -1,0 +1,310 @@
+[
+  {
+    "id": 300011,
+    "name": "Premvati Food Court",
+    "latitude": 23.223126,
+    "longitude": 72.632539,
+    "address": "Akshardham Temple, Gandhinagar",
+    "area": "Gandhinagar",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Pure Veg",
+      "Prasadam",
+      "South Indian"
+    ],
+    "phones": [
+      "074 908280"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fafda Jalebi and Akshardham Prasadam were absolute highlights.",
+      "Authentic taste of Gandhinagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gandhinagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Prasadam, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300012,
+    "name": "Infocity Food Bazaar",
+    "latitude": 23.195638,
+    "longitude": 72.621029,
+    "address": "Infocity Sector 0, Gandhinagar",
+    "area": "Gandhinagar",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "069 893445"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Cheese Butter Masala and Fafda Jalebi were absolute highlights.",
+      "Authentic taste of Gandhinagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gandhinagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300013,
+    "name": "Purohit Thali",
+    "latitude": 23.22789,
+    "longitude": 72.653534,
+    "address": "Sector 11, Gandhinagar",
+    "area": "Gandhinagar",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Gujarati Thali",
+      "Punjabi"
+    ],
+    "phones": [
+      "031 166984"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman Dhokla and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Gandhinagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gandhinagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Gujarati Thali, Punjabi and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300014,
+    "name": "The Grand Bhagwati",
+    "latitude": 23.198406,
+    "longitude": 72.638863,
+    "address": "Sarkhej-Gandhinagar Highway",
+    "area": "Sarkhej-Gandhinagar Highway",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 800,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Fine Dining",
+      "Buffet",
+      "Luxury"
+    ],
+    "phones": [
+      "058 288527"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman Dhokla and Akshardham Prasadam were absolute highlights.",
+      "Authentic taste of Gandhinagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gandhinagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fine Dining, Buffet, Luxury and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300015,
+    "name": "Sector 21 Khau Gali",
+    "latitude": 23.216992,
+    "longitude": 72.629086,
+    "address": "Sector 21 Market, Gandhinagar",
+    "area": "Gandhinagar",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Street Food",
+      "Chaats"
+    ],
+    "phones": [
+      "030 801204"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Akshardham Prasadam and Akshardham Prasadam were absolute highlights.",
+      "Authentic taste of Gandhinagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gandhinagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 949920,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 23.222142,
+    "longitude": 72.625668,
+    "address": "Central Promenade, Gandhinagar",
+    "area": "Central Promenade",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Gandhinagar! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 935010,
+    "name": "Gandhinagar Coffee House & Bistro",
+    "latitude": 23.221134,
+    "longitude": 72.620012,
+    "address": "Mall Road Corridor, Gandhinagar",
+    "area": "Mall Road Corridor",
+    "city": "Gandhinagar",
+    "region": "Capital Region",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Gandhinagar. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

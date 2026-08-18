@@ -1,0 +1,308 @@
+[
+  {
+    "id": 400031,
+    "name": "Jhansi Fort View Dhaba",
+    "latitude": 25.463203,
+    "longitude": 78.576152,
+    "address": "Fort Road, Jhansi",
+    "area": "Jhansi",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Bundelkhandi",
+      "North Indian"
+    ],
+    "phones": [
+      "093 577912"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jhansi Desi Ghee Samosa and Bedai Poori were absolute highlights.",
+      "Authentic taste of Jhansi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jhansi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bundelkhandi, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Bundelkhandi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400032,
+    "name": "Janak Sweets & Samosa",
+    "latitude": 25.441184,
+    "longitude": 78.578331,
+    "address": "Sadar Bazaar, Jhansi",
+    "area": "Jhansi",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Samosa",
+      "Sweets",
+      "Street Food"
+    ],
+    "phones": [
+      "053 286454"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jalebi Rabdi and Mutton Chukka were absolute highlights.",
+      "Authentic taste of Jhansi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jhansi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Samosa, Sweets, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Samosa Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400033,
+    "name": "Hotel Prakash Dining",
+    "latitude": 25.433513,
+    "longitude": 78.581387,
+    "address": "Civil Lines, Jhansi",
+    "area": "Jhansi",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "096 439450"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jhansi Desi Ghee Samosa and Jalebi Rabdi were absolute highlights.",
+      "Authentic taste of Jhansi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jhansi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400034,
+    "name": "Bundelkhand Bhojanalaya",
+    "latitude": 25.460988,
+    "longitude": 78.565675,
+    "address": "Elite Crossing, Jhansi",
+    "area": "Jhansi",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "082 631905"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mutton Chukka and Jalebi Rabdi were absolute highlights.",
+      "Authentic taste of Jhansi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jhansi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400035,
+    "name": "Sadar Bazaar Chaat Corner",
+    "latitude": 25.442585,
+    "longitude": 78.568336,
+    "address": "Sadar Bazaar, Jhansi",
+    "area": "Jhansi",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Chaats",
+      "Fast Food"
+    ],
+    "phones": [
+      "066 281275"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mutton Chukka and Bedai Poori were absolute highlights.",
+      "Authentic taste of Jhansi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jhansi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Chaats, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Chaats Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 953463,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 25.463207,
+    "longitude": 78.57673,
+    "address": "Central Promenade, Jhansi",
+    "area": "Central Promenade",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Jhansi! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 936760,
+    "name": "Jhansi Coffee House & Bistro",
+    "latitude": 25.472109,
+    "longitude": 78.571474,
+    "address": "Mall Road Corridor, Jhansi",
+    "area": "Mall Road Corridor",
+    "city": "Jhansi",
+    "region": "Bundelkhand Citadel",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Jhansi. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

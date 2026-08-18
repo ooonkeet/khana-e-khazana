@@ -1,0 +1,308 @@
+[
+  {
+    "id": 500061,
+    "name": "Kottayam Duck Roast House",
+    "latitude": 9.60312,
+    "longitude": 76.533434,
+    "address": "KK Road, Kottayam",
+    "area": "Kottayam",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Duck Roast",
+      "Non-Veg",
+      "Legendary"
+    ],
+    "phones": [
+      "095 502821"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kerala Beef Roast & Parotta and Kottayam Duck Roast (Tharavu) were absolute highlights.",
+      "Authentic taste of Kottayam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kottayam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Duck Roast, Non-Veg, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Duck Roast Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500062,
+    "name": "Meenachil Riverfront Karimeen",
+    "latitude": 9.594765,
+    "longitude": 76.528096,
+    "address": "Kumarakom Road, Kottayam",
+    "area": "Kottayam",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Seafood",
+      "Kerala Local"
+    ],
+    "phones": [
+      "085 308347"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Appam Stew and Meenachil Karimeen Pollichathu were absolute highlights.",
+      "Authentic taste of Kottayam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kottayam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Kerala Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500063,
+    "name": "Thirunakkara Pure Veg Cafe",
+    "latitude": 9.595485,
+    "longitude": 76.505673,
+    "address": "Temple Square, Kottayam",
+    "area": "Kottayam",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "080 901346"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottayam Duck Roast (Tharavu) and Kottayam Duck Roast (Tharavu) were absolute highlights.",
+      "Authentic taste of Kottayam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kottayam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500064,
+    "name": "Hotel Anand International",
+    "latitude": 9.60642,
+    "longitude": 76.511787,
+    "address": "TB Road, Kottayam",
+    "area": "Kottayam",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "078 402247"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Appam Stew and Kottayam Duck Roast (Tharavu) were absolute highlights.",
+      "Authentic taste of Kottayam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kottayam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500065,
+    "name": "Kottayam Parotta & Beef Corner",
+    "latitude": 9.595384,
+    "longitude": 76.521346,
+    "address": "Central Junction, Kottayam",
+    "area": "Kottayam",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Street Food",
+      "Beef Roast"
+    ],
+    "phones": [
+      "084 837410"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Meenachil Karimeen Pollichathu and Kerala Beef Roast & Parotta were absolute highlights.",
+      "Authentic taste of Kottayam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kottayam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Beef Roast and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 941822,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 9.612408,
+    "longitude": 76.525845,
+    "address": "Central Promenade, Kottayam",
+    "area": "Central Promenade",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Kottayam! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 971992,
+    "name": "Kottayam Coffee House & Bistro",
+    "latitude": 9.608428,
+    "longitude": 76.518739,
+    "address": "Mall Road Corridor, Kottayam",
+    "area": "Mall Road Corridor",
+    "city": "Kottayam",
+    "region": "Kerala Spice & Rubber Heartland",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Kottayam. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

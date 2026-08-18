@@ -1,0 +1,398 @@
+[
+  {
+    "id": 200008,
+    "name": "Salem RR Biryani Unavagam",
+    "latitude": 11.670799,
+    "longitude": 78.140717,
+    "address": "Four Roads, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Biryani",
+      "South Indian",
+      "Non-Veg"
+    ],
+    "phones": [
+      "094 376793"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem RR Mutton Biryani and Salem Mango Parfait were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Biryani, South Indian, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200009,
+    "name": "Selvi Mess",
+    "latitude": 11.681766,
+    "longitude": 78.164279,
+    "address": "Meyyanur, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Chettinad",
+      "Kongu",
+      "Seafood"
+    ],
+    "phones": [
+      "042 622294"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem RR Mutton Biryani and Salem Mango Parfait were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Chettinad, Kongu, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Chettinad Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200010,
+    "name": "Sri Saravana Bhavan",
+    "latitude": 11.680542,
+    "longitude": 78.147666,
+    "address": "Junction Main Road, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg",
+      "Tiffin"
+    ],
+    "phones": [
+      "097 547930"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem Mango Parfait and Salem Thattu Vadai Set were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, Pure Veg, Tiffin and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200011,
+    "name": "Mango Grove Restaurant",
+    "latitude": 11.669671,
+    "longitude": 78.128063,
+    "address": "Yercaud Road, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "North Indian"
+    ],
+    "phones": [
+      "083 129045"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem RR Mutton Biryani and Salem RR Mutton Biryani were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200012,
+    "name": "Thattu Vadai Set Corner",
+    "latitude": 11.653551,
+    "longitude": 78.14121,
+    "address": "Five Roads, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Street Food",
+      "Snacks",
+      "Fast Food"
+    ],
+    "phones": [
+      "087 338036"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem Thattu Vadai Set and Salem Thattu Vadai Set were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Snacks, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200013,
+    "name": "Hotel Tamilnadu Dining",
+    "latitude": 11.669199,
+    "longitude": 78.142525,
+    "address": "Near Bus Stand, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.1,
+    "cuisines": [
+      "South Indian",
+      "North Indian"
+    ],
+    "phones": [
+      "067 212079"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem RR Mutton Biryani and Kongu Chicken Fry were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200014,
+    "name": "Aasife Biryani",
+    "latitude": 11.663184,
+    "longitude": 78.158994,
+    "address": "Fairlands, Salem",
+    "area": "Salem",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Biryani",
+      "Mughlai"
+    ],
+    "phones": [
+      "095 862180"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Salem Thattu Vadai Set and Salem Thattu Vadai Set were absolute highlights.",
+      "Authentic taste of Salem. Great service and warm atmosphere.",
+      "Must-visit food landmark in Salem. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Biryani, Mughlai and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 919465,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 11.680196,
+    "longitude": 78.146616,
+    "address": "Central Promenade, Salem",
+    "area": "Central Promenade",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Salem! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 999908,
+    "name": "Salem Coffee House & Bistro",
+    "latitude": 11.671629,
+    "longitude": 78.139937,
+    "address": "Mall Road Corridor, Salem",
+    "area": "Mall Road Corridor",
+    "city": "Salem",
+    "region": "Salem District",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Salem. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

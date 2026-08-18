@@ -1,0 +1,217 @@
+[
+  {
+    "id": 600006,
+    "name": "Mushroom City Restaurant",
+    "latitude": 30.896114,
+    "longitude": 77.083836,
+    "address": "Mall Road, Solan",
+    "area": "Solan",
+    "city": "Solan",
+    "region": "Himachal Mushroom Capital",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Mushroom Special",
+      "Himachali"
+    ],
+    "phones": [
+      "054 772687"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Siddu and Hot Soup were absolute highlights.",
+      "Authentic taste of Solan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Solan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Mushroom Special, Himachali and warm hospitality.",
+    "popular_dishes": "Chef's Special Mushroom Special Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600007,
+    "name": "Shoolini Mata Pure Veg Dhaba",
+    "latitude": 30.911668,
+    "longitude": 77.111861,
+    "address": "Temple Square, Solan",
+    "area": "Solan",
+    "city": "Solan",
+    "region": "Himachal Mushroom Capital",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Himachali Dham",
+      "Pure Veg"
+    ],
+    "phones": [
+      "083 382899"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hot Soup and Hot Soup were absolute highlights.",
+      "Authentic taste of Solan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Solan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Himachali Dham, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Himachali Dham Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600008,
+    "name": "Solan Bun Samosa Corner",
+    "latitude": 30.917539,
+    "longitude": 77.091127,
+    "address": "Heritage Bazaar, Solan",
+    "area": "Solan",
+    "city": "Solan",
+    "region": "Himachal Mushroom Capital",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Bun Samosa",
+      "Legendary"
+    ],
+    "phones": [
+      "087 191013"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Siddu and Mushroom Delicacies were absolute highlights.",
+      "Authentic taste of Solan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Solan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Bun Samosa, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Bun Samosa Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600009,
+    "name": "Mohan Park View Cafe",
+    "latitude": 30.912525,
+    "longitude": 77.080212,
+    "address": "Chambaghat, Solan",
+    "area": "Solan",
+    "city": "Solan",
+    "region": "Himachal Mushroom Capital",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Continental"
+    ],
+    "phones": [
+      "078 940677"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Bun Samosa and Siddu were absolute highlights.",
+      "Authentic taste of Solan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Solan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600010,
+    "name": "Pine Retreat Family Dining",
+    "latitude": 30.903017,
+    "longitude": 77.114238,
+    "address": "Bypass Road, Solan",
+    "area": "Solan",
+    "city": "Solan",
+    "region": "Himachal Mushroom Capital",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "090 124594"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mushroom Delicacies and Mushroom Delicacies were absolute highlights.",
+      "Authentic taste of Solan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Solan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

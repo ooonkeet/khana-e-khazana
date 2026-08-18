@@ -1,0 +1,309 @@
+[
+  {
+    "id": 400021,
+    "name": "Bareilly Seekh Kebab Corner",
+    "latitude": 28.370943,
+    "longitude": 79.43809,
+    "address": "Civil Lines, Bareilly",
+    "area": "Bareilly",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kebabs",
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "066 297283"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bareilly Seekh Kebab and Aloo Tikki were absolute highlights.",
+      "Authentic taste of Bareilly. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bareilly. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kebabs, Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Kebabs Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400022,
+    "name": "Deena Nath Sweets",
+    "latitude": 28.370276,
+    "longitude": 79.429167,
+    "address": "Bara Bazaar, Bareilly",
+    "area": "Bareilly",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Sweets",
+      "Rabdi",
+      "Chaats"
+    ],
+    "phones": [
+      "056 529771"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bareilly Seekh Kebab and Aloo Tikki were absolute highlights.",
+      "Authentic taste of Bareilly. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bareilly. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Rabdi, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400023,
+    "name": "Kwality Restaurant",
+    "latitude": 28.349955,
+    "longitude": 79.428665,
+    "address": "Civil Lines, Bareilly",
+    "area": "Bareilly",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "075 253896"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Aloo Tikki and Aloo Tikki were absolute highlights.",
+      "Authentic taste of Bareilly. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bareilly. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400024,
+    "name": "Bareilly Food Street",
+    "latitude": 28.371226,
+    "longitude": 79.425466,
+    "address": "Chourah Bazaar, Bareilly",
+    "area": "Bareilly",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Street Food",
+      "Aloo Tikki"
+    ],
+    "phones": [
+      "098 584227"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bedmi Poori and Bedmi Poori were absolute highlights.",
+      "Authentic taste of Bareilly. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bareilly. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Aloo Tikki and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400025,
+    "name": "Hotel Milestone Dining",
+    "latitude": 28.380439,
+    "longitude": 79.427309,
+    "address": "Rampur Garden, Bareilly",
+    "area": "Bareilly",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Punjabi",
+      "Chinese"
+    ],
+    "phones": [
+      "064 118964"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rohilkhand Biryani and Bareilly Seekh Kebab were absolute highlights.",
+      "Authentic taste of Bareilly. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bareilly. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Punjabi, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 928288,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 28.366409,
+    "longitude": 79.446394,
+    "address": "Central Promenade, Bareilly",
+    "area": "Central Promenade",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Bareilly! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 909905,
+    "name": "Bareilly Coffee House & Bistro",
+    "latitude": 28.36374,
+    "longitude": 79.456095,
+    "address": "Mall Road Corridor, Bareilly",
+    "area": "Mall Road Corridor",
+    "city": "Bareilly",
+    "region": "Rohilkhand Heart",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Bareilly. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

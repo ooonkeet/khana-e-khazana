@@ -1,0 +1,221 @@
+[
+  {
+    "id": 300041,
+    "name": "Mapro Garden & Bakery",
+    "latitude": 17.927368,
+    "longitude": 73.645053,
+    "address": "Panchgani Road, Mahabaleshwar",
+    "area": "Mahabaleshwar",
+    "city": "Mahabaleshwar",
+    "region": "Sahyadri Hill Station",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Bakery",
+      "Pizza",
+      "Strawberry Desserts"
+    ],
+    "phones": [
+      "025 167451"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hot Corn Patties and Chana Masala were absolute highlights.",
+      "Authentic taste of Mahabaleshwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mahabaleshwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bakery, Pizza, Strawberry Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Bakery Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300042,
+    "name": "Venna Lake Food Stalls",
+    "latitude": 17.945189,
+    "longitude": 73.655799,
+    "address": "Venna Lake Promenade, Mahabaleshwar",
+    "area": "Mahabaleshwar",
+    "city": "Mahabaleshwar",
+    "region": "Sahyadri Hill Station",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Street Food",
+      "Corn Patties",
+      "Kebabs"
+    ],
+    "phones": [
+      "063 288691"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mapro Woodfired Pizza and Choco Fudge were absolute highlights.",
+      "Authentic taste of Mahabaleshwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mahabaleshwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Corn Patties, Kebabs and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300043,
+    "name": "Grapevine Restaurant",
+    "latitude": 17.934137,
+    "longitude": 73.66989,
+    "address": "Main Market, Mahabaleshwar",
+    "area": "Mahabaleshwar",
+    "city": "Mahabaleshwar",
+    "region": "Sahyadri Hill Station",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Continental",
+      "Parsi",
+      "Seafood"
+    ],
+    "phones": [
+      "052 671220"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mapro Woodfired Pizza and Mapro Woodfired Pizza were absolute highlights.",
+      "Authentic taste of Mahabaleshwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mahabaleshwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Continental, Parsi, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Continental Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300044,
+    "name": "Bagicha Corner",
+    "latitude": 17.920238,
+    "longitude": 73.661942,
+    "address": "Panchgani Road, Mahabaleshwar",
+    "area": "Mahabaleshwar",
+    "city": "Mahabaleshwar",
+    "region": "Sahyadri Hill Station",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Strawberry Cream",
+      "Fast Food",
+      "Juices"
+    ],
+    "phones": [
+      "029 399334"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chana Masala and Choco Fudge were absolute highlights.",
+      "Authentic taste of Mahabaleshwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mahabaleshwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Strawberry Cream, Fast Food, Juices and warm hospitality.",
+    "popular_dishes": "Chef's Special Strawberry Cream Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300045,
+    "name": "Hotel Fountain Dining",
+    "latitude": 17.926365,
+    "longitude": 73.640048,
+    "address": "Opposite Koyna Valley, Mahabaleshwar",
+    "area": "Mahabaleshwar",
+    "city": "Mahabaleshwar",
+    "region": "Sahyadri Hill Station",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Pure Veg"
+    ],
+    "phones": [
+      "030 181522"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Choco Fudge and Fresh Strawberry & Cream were absolute highlights.",
+      "Authentic taste of Mahabaleshwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mahabaleshwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

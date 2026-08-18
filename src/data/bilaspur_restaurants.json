@@ -1,0 +1,219 @@
+[
+  {
+    "id": 400071,
+    "name": "Chhattisgarhi Fara House",
+    "latitude": 22.069426,
+    "longitude": 82.127006,
+    "address": "Vyapar Vihar, Bilaspur",
+    "area": "Bilaspur",
+    "city": "Bilaspur",
+    "region": "Chhattisgarh Rice Basin",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Chhattisgarhi",
+      "Fara",
+      "Local"
+    ],
+    "phones": [
+      "079 536396"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhattisgarhi Fara and Bilaspur Samosa were absolute highlights.",
+      "Authentic taste of Bilaspur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bilaspur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Chhattisgarhi, Fara, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Chhattisgarhi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400072,
+    "name": "Arpa Riverfront Cafe",
+    "latitude": 22.071739,
+    "longitude": 82.124865,
+    "address": "Arpa Promenade, Bilaspur",
+    "area": "Bilaspur",
+    "city": "Bilaspur",
+    "region": "Chhattisgarh Rice Basin",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "067 299523"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Muthiya and Chhattisgarhi Fara were absolute highlights.",
+      "Authentic taste of Bilaspur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bilaspur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400073,
+    "name": "Hotel East Park Dining",
+    "latitude": 22.088715,
+    "longitude": 82.151876,
+    "address": "Telipara, Bilaspur",
+    "area": "Bilaspur",
+    "city": "Bilaspur",
+    "region": "Chhattisgarh Rice Basin",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "096 278000"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bilaspur Samosa and Chela Dosa were absolute highlights.",
+      "Authentic taste of Bilaspur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bilaspur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400074,
+    "name": "Bilaspur Samosa Junction",
+    "latitude": 22.080033,
+    "longitude": 82.141347,
+    "address": "Link Road, Bilaspur",
+    "area": "Bilaspur",
+    "city": "Bilaspur",
+    "region": "Chhattisgarh Rice Basin",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Samosa",
+      "Street Food"
+    ],
+    "phones": [
+      "051 975287"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Muthiya and Muthiya were absolute highlights.",
+      "Authentic taste of Bilaspur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bilaspur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Samosa, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Samosa Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400075,
+    "name": "Surabhi Pure Veg",
+    "latitude": 22.078246,
+    "longitude": 82.12922,
+    "address": "Rama Magneto Mall Area, Bilaspur",
+    "area": "Bilaspur",
+    "city": "Bilaspur",
+    "region": "Chhattisgarh Rice Basin",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian"
+    ],
+    "phones": [
+      "083 522766"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dubki Kadhi and Chela Dosa were absolute highlights.",
+      "Authentic taste of Bilaspur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bilaspur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

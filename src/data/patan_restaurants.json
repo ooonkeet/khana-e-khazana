@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600031,
+    "name": "Patan Devda Sweet Mart",
+    "latitude": 23.855374,
+    "longitude": 72.123833,
+    "address": "Heritage Bazaar, Patan",
+    "area": "Patan",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Devda Sweet",
+      "Legendary"
+    ],
+    "phones": [
+      "096 448136"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman and Khaman were absolute highlights.",
+      "Authentic taste of Patan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Patan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Devda Sweet, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Devda Sweet Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600032,
+    "name": "Rani Ki Vav Pure Veg Dining",
+    "latitude": 23.849306,
+    "longitude": 72.141218,
+    "address": "Rani Ki Vav Promenade, Patan",
+    "area": "Patan",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Gujarati Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "097 677958"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman and Bataka Vada were absolute highlights.",
+      "Authentic taste of Patan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Patan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gujarati Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600033,
+    "name": "Patola Heritage Kitchen",
+    "latitude": 23.866159,
+    "longitude": 72.126937,
+    "address": "Station Road, Patan",
+    "area": "Patan",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Kathiyawadi",
+      "North Indian"
+    ],
+    "phones": [
+      "063 308911"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman and Khakhra were absolute highlights.",
+      "Authentic taste of Patan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Patan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kathiyawadi, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Kathiyawadi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600034,
+    "name": "Sahastralinga Lake Cafe",
+    "latitude": 23.859438,
+    "longitude": 72.142289,
+    "address": "Talav Road, Patan",
+    "area": "Patan",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Snacks",
+      "Tea"
+    ],
+    "phones": [
+      "082 810026"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bataka Vada and Bataka Vada were absolute highlights.",
+      "Authentic taste of Patan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Patan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Snacks, Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600035,
+    "name": "Hotel Resting Point Dining",
+    "latitude": 23.840914,
+    "longitude": 72.12169,
+    "address": "Highway Road, Patan",
+    "area": "Patan",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "069 497197"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khaman and Patan Devda Sweet were absolute highlights.",
+      "Authentic taste of Patan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Patan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 928166,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 23.865068,
+    "longitude": 72.121247,
+    "address": "Central Promenade, Patan",
+    "area": "Central Promenade",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Patan! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 902933,
+    "name": "Patan Coffee House & Bistro",
+    "latitude": 23.856982,
+    "longitude": 72.122502,
+    "address": "Mall Road Corridor, Patan",
+    "area": "Mall Road Corridor",
+    "city": "Patan",
+    "region": "North Gujarat Heritage Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Patan. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

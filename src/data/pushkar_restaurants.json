@@ -1,0 +1,220 @@
+[
+  {
+    "id": 500051,
+    "name": "Halwai Gali Famous Malpua",
+    "latitude": 26.502259,
+    "longitude": 74.555085,
+    "address": "Halwai Gali, Pushkar",
+    "area": "Pushkar",
+    "city": "Pushkar",
+    "region": "Rajasthan Sacred Lake Realm",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Malpua",
+      "Rabdi",
+      "Legendary"
+    ],
+    "phones": [
+      "085 162416"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Rabdi Ghevar were absolute highlights.",
+      "Authentic taste of Pushkar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pushkar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Malpua, Rabdi, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Malpua Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500052,
+    "name": "La Capitana Falafel & Cafe",
+    "latitude": 26.494115,
+    "longitude": 74.537052,
+    "address": "Main Bazaar, Pushkar",
+    "area": "Pushkar",
+    "city": "Pushkar",
+    "region": "Rajasthan Sacred Lake Realm",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Middle Eastern",
+      "Falafel",
+      "Cafe"
+    ],
+    "phones": [
+      "083 955973"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Pushkar Malpua and Rabdi Ghevar were absolute highlights.",
+      "Authentic taste of Pushkar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pushkar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Middle Eastern, Falafel, Cafe and warm hospitality.",
+    "popular_dishes": "Chef's Special Middle Eastern Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500053,
+    "name": "Brahma Ghat Dal Baati Kitchen",
+    "latitude": 26.486567,
+    "longitude": 74.531104,
+    "address": "Brahma Ghat, Pushkar",
+    "area": "Pushkar",
+    "city": "Pushkar",
+    "region": "Rajasthan Sacred Lake Realm",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Rajasthani Thali",
+      "Dal Baati"
+    ],
+    "phones": [
+      "097 725043"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pushkar Falafel Roll and Rajasthani Dal Baati were absolute highlights.",
+      "Authentic taste of Pushkar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pushkar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rajasthani Thali, Dal Baati and warm hospitality.",
+    "popular_dishes": "Chef's Special Rajasthani Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500054,
+    "name": "Pushkar Lake Sunset Cafe",
+    "latitude": 26.485465,
+    "longitude": 74.561161,
+    "address": "Varaha Ghat, Pushkar",
+    "area": "Pushkar",
+    "city": "Pushkar",
+    "region": "Rajasthan Sacred Lake Realm",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Continental",
+      "Beverages"
+    ],
+    "phones": [
+      "064 412580"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Pushkar Malpua and Pushkar Falafel Roll were absolute highlights.",
+      "Authentic taste of Pushkar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pushkar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Continental, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Continental Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500055,
+    "name": "Pink Floyd Cafe Pushkar",
+    "latitude": 26.488112,
+    "longitude": 74.560848,
+    "address": "Bazaar Road, Pushkar",
+    "area": "Pushkar",
+    "city": "Pushkar",
+    "region": "Rajasthan Sacred Lake Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Global",
+      "Vegan",
+      "Italian"
+    ],
+    "phones": [
+      "079 820175"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Pushkar Malpua and Rabdi Ghevar were absolute highlights.",
+      "Authentic taste of Pushkar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pushkar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Global, Vegan, Italian and warm hospitality.",
+    "popular_dishes": "Chef's Special Global Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

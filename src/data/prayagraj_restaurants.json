@@ -1,0 +1,221 @@
+[
+  {
+    "id": 400001,
+    "name": "Netram Sweets & Kachori",
+    "latitude": 25.423555,
+    "longitude": 81.834014,
+    "address": "Katra Bazaar, Prayagraj",
+    "area": "Prayagraj",
+    "city": "Prayagraj",
+    "region": "Triveni Sangam Realm",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Kachori",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "060 851618"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mughlai Biryani and Mughlai Biryani were absolute highlights.",
+      "Authentic taste of Prayagraj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Prayagraj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kachori, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Kachori Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400002,
+    "name": "Dehati Rasgulla House",
+    "latitude": 25.436694,
+    "longitude": 81.834162,
+    "address": "Civil Lines, Prayagraj",
+    "area": "Prayagraj",
+    "city": "Prayagraj",
+    "region": "Triveni Sangam Realm",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Sweets",
+      "Desserts"
+    ],
+    "phones": [
+      "065 451984"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chaat and Chaat were absolute highlights.",
+      "Authentic taste of Prayagraj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Prayagraj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400003,
+    "name": "EAT On Mughlai",
+    "latitude": 25.439508,
+    "longitude": 81.864442,
+    "address": "Civil Lines, Prayagraj",
+    "area": "Prayagraj",
+    "city": "Prayagraj",
+    "region": "Triveni Sangam Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Mughlai",
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "063 105880"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dehati Rasgulla and Chaat were absolute highlights.",
+      "Authentic taste of Prayagraj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Prayagraj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Mughlai, Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Mughlai Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400004,
+    "name": "El Chico Restaurant",
+    "latitude": 25.444218,
+    "longitude": 81.838444,
+    "address": "MG Marg, Civil Lines, Prayagraj",
+    "area": "Prayagraj",
+    "city": "Prayagraj",
+    "region": "Triveni Sangam Realm",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "Continental"
+    ],
+    "phones": [
+      "091 816003"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dehati Rasgulla and Allahabad Guava Sundae were absolute highlights.",
+      "Authentic taste of Prayagraj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Prayagraj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400005,
+    "name": "Triveni Sangam Floating Cafe",
+    "latitude": 25.442697,
+    "longitude": 81.833217,
+    "address": "Sangam Ghat, Prayagraj",
+    "area": "Prayagraj",
+    "city": "Prayagraj",
+    "region": "Triveni Sangam Realm",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Cafe",
+      "Snacks",
+      "Tea"
+    ],
+    "phones": [
+      "090 774736"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Netram Bedmi Kachori and Dehati Rasgulla were absolute highlights.",
+      "Authentic taste of Prayagraj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Prayagraj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Snacks, Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

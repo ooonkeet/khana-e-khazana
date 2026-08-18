@@ -1,0 +1,309 @@
+[
+  {
+    "id": 300056,
+    "name": "Latur Kandi Peda House",
+    "latitude": 18.426533,
+    "longitude": 76.558471,
+    "address": "Ganj Golai, Latur",
+    "area": "Latur",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Sweets",
+      "Kandi Peda",
+      "Legendary"
+    ],
+    "phones": [
+      "072 364671"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pithla and Latur Kandi Peda were absolute highlights.",
+      "Authentic taste of Latur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Latur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Kandi Peda, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300057,
+    "name": "Hotel City Pride Dining",
+    "latitude": 18.41098,
+    "longitude": 76.580176,
+    "address": "Main Road, Latur",
+    "area": "Latur",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "022 835833"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pithla and Latur Kandi Peda were absolute highlights.",
+      "Authentic taste of Latur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Latur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300058,
+    "name": "Saoji & Marathwada Kitchen",
+    "latitude": 18.421275,
+    "longitude": 76.543233,
+    "address": "Ausa Road, Latur",
+    "area": "Latur",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Saoji",
+      "Non-Veg",
+      "Spicy"
+    ],
+    "phones": [
+      "072 240298"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jowar Bhakri and Pithla were absolute highlights.",
+      "Authentic taste of Latur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Latur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Saoji, Non-Veg, Spicy and warm hospitality.",
+    "popular_dishes": "Chef's Special Saoji Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300059,
+    "name": "Ganj Golai Chaat Market",
+    "latitude": 18.398056,
+    "longitude": 76.565601,
+    "address": "Ganj Golai, Latur",
+    "area": "Latur",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Street Food",
+      "Chaats"
+    ],
+    "phones": [
+      "069 968787"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Latur Kandi Peda and Marathwada Spicy Shev Bhaji were absolute highlights.",
+      "Authentic taste of Latur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Latur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300060,
+    "name": "Rajendra Pure Veg",
+    "latitude": 18.40682,
+    "longitude": 76.568153,
+    "address": "Ambajogai Road, Latur",
+    "area": "Latur",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Thali",
+      "South Indian"
+    ],
+    "phones": [
+      "022 262780"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mutton Saoji and Mutton Saoji were absolute highlights.",
+      "Authentic taste of Latur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Latur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Thali, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 940244,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 18.425655,
+    "longitude": 76.562979,
+    "address": "Central Promenade, Latur",
+    "area": "Central Promenade",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Latur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 909499,
+    "name": "Latur Coffee House & Bistro",
+    "latitude": 18.419499,
+    "longitude": 76.557459,
+    "address": "Mall Road Corridor, Latur",
+    "area": "Mall Road Corridor",
+    "city": "Latur",
+    "region": "Marathwada District",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Latur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

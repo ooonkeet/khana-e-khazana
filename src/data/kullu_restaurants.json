@@ -1,0 +1,219 @@
+[
+  {
+    "id": 500006,
+    "name": "Kullu Trout House & Cafe",
+    "latitude": 31.963746,
+    "longitude": 77.093583,
+    "address": "Beas Riverfront, Kullu",
+    "area": "Kullu",
+    "city": "Kullu",
+    "region": "Himachal Valley of Gods",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Seafood",
+      "Trout",
+      "Local"
+    ],
+    "phones": [
+      "061 175105"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Siddu and Thukpa were absolute highlights.",
+      "Authentic taste of Kullu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kullu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Trout, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500007,
+    "name": "Himachali Siddu Corner",
+    "latitude": 31.969697,
+    "longitude": 77.093112,
+    "address": "Mall Road, Kullu",
+    "area": "Kullu",
+    "city": "Kullu",
+    "region": "Himachal Valley of Gods",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Himachali",
+      "Siddu",
+      "Snacks"
+    ],
+    "phones": [
+      "064 982132"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kullu Trout Fish Fry and Mittha Rice were absolute highlights.",
+      "Authentic taste of Kullu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kullu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Himachali, Siddu, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Himachali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500008,
+    "name": "Raghunath Pure Veg Dhaba",
+    "latitude": 31.943751,
+    "longitude": 77.10837,
+    "address": "Temple Road, Kullu",
+    "area": "Kullu",
+    "city": "Kullu",
+    "region": "Himachal Valley of Gods",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Himachali Dham",
+      "Pure Veg"
+    ],
+    "phones": [
+      "068 369283"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mittha Rice and Chana Madra were absolute highlights.",
+      "Authentic taste of Kullu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kullu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Himachali Dham, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Himachali Dham Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500009,
+    "name": "Valley View Family Restaurant",
+    "latitude": 31.970112,
+    "longitude": 77.091665,
+    "address": "Bypass Road, Kullu",
+    "area": "Kullu",
+    "city": "Kullu",
+    "region": "Himachal Valley of Gods",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "061 316174"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mittha Rice and Kullu Trout Fish Fry were absolute highlights.",
+      "Authentic taste of Kullu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kullu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500010,
+    "name": "Riverland River Rafting Cafe",
+    "latitude": 31.943724,
+    "longitude": 77.104544,
+    "address": "Akhara Bazaar, Kullu",
+    "area": "Kullu",
+    "city": "Kullu",
+    "region": "Himachal Valley of Gods",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Cafe",
+      "Fast Food"
+    ],
+    "phones": [
+      "068 587607"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Thukpa and Kullu Trout Fish Fry were absolute highlights.",
+      "Authentic taste of Kullu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kullu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

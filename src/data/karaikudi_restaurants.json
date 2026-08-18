@@ -1,0 +1,309 @@
+[
+  {
+    "id": 200001,
+    "name": "The Bangala Chettinad",
+    "latitude": 10.058646,
+    "longitude": 78.753915,
+    "address": "Senjai, Karaikudi",
+    "area": "Karaikudi",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 800,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Chettinad",
+      "South Indian",
+      "Heritage"
+    ],
+    "phones": [
+      "067 901055"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Seepu Seedai and Chettinad Pepper Chicken were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Chettinad, South Indian, Heritage and warm hospitality.",
+    "popular_dishes": "Chef's Special Chettinad Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200002,
+    "name": "Meyyappan Hotel",
+    "latitude": 10.072705,
+    "longitude": 78.773576,
+    "address": "Church Road, Karaikudi",
+    "area": "Karaikudi",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Chettinad",
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "063 871144"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chettinad Pepper Chicken and Athangudi Special were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Chettinad, Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Chettinad Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200003,
+    "name": "Chettinad Mess",
+    "latitude": 10.057154,
+    "longitude": 78.765801,
+    "address": "College Road, Karaikudi",
+    "area": "Karaikudi",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Chettinad",
+      "Thali"
+    ],
+    "phones": [
+      "082 767087"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Karaikudi Biryani and Chettinad Pepper Chicken were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Chettinad, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200004,
+    "name": "Anjappar Chettinad",
+    "latitude": 10.082781,
+    "longitude": 78.790491,
+    "address": "Subramaniapuram, Karaikudi",
+    "area": "Karaikudi",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Chettinad",
+      "Seafood"
+    ],
+    "phones": [
+      "054 348452"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Athangudi Special and Chettinad Pepper Chicken were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Chettinad, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Chettinad Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200005,
+    "name": "Kavitha Mess",
+    "latitude": 10.078065,
+    "longitude": 78.777715,
+    "address": "Sekkalai Road, Karaikudi",
+    "area": "Karaikudi",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "South Indian",
+      "Fast Food",
+      "Snacks"
+    ],
+    "phones": [
+      "078 168261"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chettinad Pepper Chicken and Chettinad Pepper Chicken were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, Fast Food, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200006,
+    "name": "Visalam Dining",
+    "latitude": 10.085799,
+    "longitude": 78.763864,
+    "address": "Chettinad Heritage Zone",
+    "area": "Chettinad Heritage Zone",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 1200,
+    "price_tier": "₹₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Fine Dining",
+      "Chettinad",
+      "Luxury"
+    ],
+    "phones": [
+      "075 478363"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Athangudi Special and Karaikudi Biryani were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Chettinad, Luxury and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200007,
+    "name": "Friends Tea & Tiffin",
+    "latitude": 10.078151,
+    "longitude": 78.758042,
+    "address": "New Bus Stand, Karaikudi",
+    "area": "Karaikudi",
+    "city": "Karaikudi",
+    "region": "Chettinad Heritage Region",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.2,
+    "cuisines": [
+      "Cafe",
+      "South Indian",
+      "Tea"
+    ],
+    "phones": [
+      "087 557707"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Seepu Seedai and Meen Kuzhambu were absolute highlights.",
+      "Authentic taste of Karaikudi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karaikudi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, South Indian, Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

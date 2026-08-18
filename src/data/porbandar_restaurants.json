@@ -1,0 +1,307 @@
+[
+  {
+    "id": 500046,
+    "name": "Kirti Mandir Pure Veg Dining",
+    "latitude": 21.644977,
+    "longitude": 69.635919,
+    "address": "Near Kirti Mandir, Porbandar",
+    "area": "Porbandar",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Gujarati Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "094 589810"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gathiya and Gathiya were absolute highlights.",
+      "Authentic taste of Porbandar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Porbandar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gujarati Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500047,
+    "name": "Porbandar Beach Seafood Shack",
+    "latitude": 21.634561,
+    "longitude": 69.623134,
+    "address": "Chowpatty Promenade, Porbandar",
+    "area": "Porbandar",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Fish Fry"
+    ],
+    "phones": [
+      "051 710921"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gathiya and Porbandari Khajur Sweets were absolute highlights.",
+      "Authentic taste of Porbandar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Porbandar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Fish Fry and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500048,
+    "name": "Chowpatty Gathiya House",
+    "latitude": 21.640155,
+    "longitude": 69.620621,
+    "address": "Beach Road, Porbandar",
+    "area": "Porbandar",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Gathiya",
+      "Street Food"
+    ],
+    "phones": [
+      "058 222141"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Porbandar Fish Fry and Surmai Curry were absolute highlights.",
+      "Authentic taste of Porbandar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Porbandar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gathiya, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Gathiya Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500049,
+    "name": "Hotel Indraprastha Dining",
+    "latitude": 21.623584,
+    "longitude": 69.63793,
+    "address": "MG Road, Porbandar",
+    "area": "Porbandar",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "093 121565"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Thali and Gathiya were absolute highlights.",
+      "Authentic taste of Porbandar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Porbandar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500050,
+    "name": "Porbandar Khajur Sweets Mart",
+    "latitude": 21.63433,
+    "longitude": 69.621,
+    "address": "Main Market, Porbandar",
+    "area": "Porbandar",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Desserts"
+    ],
+    "phones": [
+      "052 539919"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Surmai Curry and Gathiya were absolute highlights.",
+      "Authentic taste of Porbandar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Porbandar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 963799,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 21.649196,
+    "longitude": 69.635575,
+    "address": "Central Promenade, Porbandar",
+    "area": "Central Promenade",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Porbandar! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 970758,
+    "name": "Porbandar Coffee House & Bistro",
+    "latitude": 21.654988,
+    "longitude": 69.636587,
+    "address": "Mall Road Corridor, Porbandar",
+    "area": "Mall Road Corridor",
+    "city": "Porbandar",
+    "region": "Coastal Heritage Port",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Porbandar. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

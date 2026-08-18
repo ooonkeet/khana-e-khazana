@@ -1,0 +1,312 @@
+[
+  {
+    "id": 200057,
+    "name": "Ramassery Idli Center",
+    "latitude": 10.787356,
+    "longitude": 76.64867,
+    "address": "Ramassery, Palakkad",
+    "area": "Palakkad",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "South Indian",
+      "Street Food",
+      "Tiffin"
+    ],
+    "phones": [
+      "053 949322"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kerala Parotta with Mutton and Elaneer Payasam were absolute highlights.",
+      "Authentic taste of Palakkad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palakkad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Street Food, Tiffin and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200058,
+    "name": "Nalanda Restaurant",
+    "latitude": 10.776074,
+    "longitude": 76.64876,
+    "address": "GB Road, Palakkad",
+    "area": "Palakkad",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Kerala",
+      "South Indian",
+      "North Indian"
+    ],
+    "phones": [
+      "059 990282"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Elaneer Payasam and Kerala Parotta with Mutton were absolute highlights.",
+      "Authentic taste of Palakkad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palakkad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kerala, South Indian, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Kerala Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200059,
+    "name": "Kalpathy Heritage Mess",
+    "latitude": 10.801519,
+    "longitude": 76.671038,
+    "address": "Kalpathy Village, Palakkad",
+    "area": "Palakkad",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Pure Veg",
+      "Iyer Sadya",
+      "Traditional"
+    ],
+    "phones": [
+      "074 653040"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Palakkad Iyer Sadya and Palakkad Iyer Sadya were absolute highlights.",
+      "Authentic taste of Palakkad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palakkad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Iyer Sadya, Traditional and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200060,
+    "name": "KPM Tripenta Dining",
+    "latitude": 10.771161,
+    "longitude": 76.636514,
+    "address": "Stadium Bypass Road, Palakkad",
+    "area": "Palakkad",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "Bar"
+    ],
+    "phones": [
+      "047 544551"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ramassery Flat Idli and Ramassery Flat Idli were absolute highlights.",
+      "Authentic taste of Palakkad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palakkad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, Bar and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200061,
+    "name": "Noorjahan Fort Restaurant",
+    "latitude": 10.78754,
+    "longitude": 76.651663,
+    "address": "Near Tipu's Fort, Palakkad",
+    "area": "Palakkad",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Biryani",
+      "Non-Veg",
+      "Kerala"
+    ],
+    "phones": [
+      "048 710764"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Palakkad Iyer Sadya and Palakkad Iyer Sadya were absolute highlights.",
+      "Authentic taste of Palakkad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Palakkad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Biryani, Non-Veg, Kerala and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 976125,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 10.784925,
+    "longitude": 76.645376,
+    "address": "Central Promenade, Palakkad",
+    "area": "Central Promenade",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Palakkad! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 977423,
+    "name": "Palakkad Coffee House & Bistro",
+    "latitude": 10.785662,
+    "longitude": 76.639758,
+    "address": "Mall Road Corridor, Palakkad",
+    "area": "Mall Road Corridor",
+    "city": "Palakkad",
+    "region": "Palakkad Gap Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Palakkad. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

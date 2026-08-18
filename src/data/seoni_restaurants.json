@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600046,
+    "name": "Pench Safari Mowgli Kitchen",
+    "latitude": 22.068251,
+    "longitude": 79.546444,
+    "address": "Pench Safari Gate, Seoni",
+    "area": "Seoni",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Tribal Thali",
+      "Jungle Special"
+    ],
+    "phones": [
+      "067 312856"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The MP Tribal Thali and Bhutta Kees were absolute highlights.",
+      "Authentic taste of Seoni. Great service and warm atmosphere.",
+      "Must-visit food landmark in Seoni. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Tribal Thali, Jungle Special and warm hospitality.",
+    "popular_dishes": "Chef's Special Tribal Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600047,
+    "name": "Mowgli Land Family Dhaba",
+    "latitude": 22.075877,
+    "longitude": 79.552525,
+    "address": "Nagpur Highway, Seoni",
+    "area": "Seoni",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Punjabi"
+    ],
+    "phones": [
+      "053 350759"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sabudana Khichdi and Pench Safari Mutton Curry were absolute highlights.",
+      "Authentic taste of Seoni. Great service and warm atmosphere.",
+      "Must-visit food landmark in Seoni. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Punjabi and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600048,
+    "name": "Seoni Sweets & Snacks",
+    "latitude": 22.068799,
+    "longitude": 79.525698,
+    "address": "Station Road, Seoni",
+    "area": "Seoni",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Samosa"
+    ],
+    "phones": [
+      "085 837404"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sabudana Khichdi and Sabudana Khichdi were absolute highlights.",
+      "Authentic taste of Seoni. Great service and warm atmosphere.",
+      "Must-visit food landmark in Seoni. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Samosa and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600049,
+    "name": "Hotel Raj Palace Dining",
+    "latitude": 22.080444,
+    "longitude": 79.549796,
+    "address": "Main Market, Seoni",
+    "area": "Seoni",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "North Indian",
+      "Chinese"
+    ],
+    "phones": [
+      "095 838303"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jowar Roti and Pench Safari Mutton Curry were absolute highlights.",
+      "Authentic taste of Seoni. Great service and warm atmosphere.",
+      "Must-visit food landmark in Seoni. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Indian, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600050,
+    "name": "Athanor Lake Cafe",
+    "latitude": 22.09947,
+    "longitude": 79.532969,
+    "address": "Lake Promenade, Seoni",
+    "area": "Seoni",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Fast Food",
+      "Tea"
+    ],
+    "phones": [
+      "084 799068"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pench Safari Mutton Curry and MP Tribal Thali were absolute highlights.",
+      "Authentic taste of Seoni. Great service and warm atmosphere.",
+      "Must-visit food landmark in Seoni. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 918922,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 22.075525,
+    "longitude": 79.544702,
+    "address": "Central Promenade, Seoni",
+    "area": "Central Promenade",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Seoni! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 980841,
+    "name": "Seoni Coffee House & Bistro",
+    "latitude": 22.068616,
+    "longitude": 79.536971,
+    "address": "Mall Road Corridor, Seoni",
+    "area": "Mall Road Corridor",
+    "city": "Seoni",
+    "region": "MP Pench Mowgli Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Seoni. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

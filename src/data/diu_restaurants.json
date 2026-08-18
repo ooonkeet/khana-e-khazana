@@ -1,0 +1,309 @@
+[
+  {
+    "id": 500121,
+    "name": "Nagoa Beach Shack & Bar",
+    "latitude": 20.704281,
+    "longitude": 70.989181,
+    "address": "Nagoa Beach, Diu",
+    "area": "Diu",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Seafood",
+      "Lobster",
+      "Beach Shack"
+    ],
+    "phones": [
+      "051 828859"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Goan-Gujarati Fish Curry and Chilled Beer Shacks were absolute highlights.",
+      "Authentic taste of Diu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Diu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Lobster, Beach Shack and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500122,
+    "name": "Diu Fort View Portuguese Bistro",
+    "latitude": 20.701425,
+    "longitude": 71.004878,
+    "address": "Fort Road, Diu",
+    "area": "Diu",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 550,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Portuguese",
+      "Seafood",
+      "Cocktails"
+    ],
+    "phones": [
+      "074 935544"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chilled Beer Shacks and Chilled Beer Shacks were absolute highlights.",
+      "Authentic taste of Diu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Diu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Portuguese, Seafood, Cocktails and warm hospitality.",
+    "popular_dishes": "Chef's Special Portuguese Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500123,
+    "name": "O Coqueiro Heritage Dining",
+    "latitude": 20.700838,
+    "longitude": 70.968811,
+    "address": "Main Bazaar, Diu",
+    "area": "Diu",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Goan-Gujarati",
+      "Seafood"
+    ],
+    "phones": [
+      "095 261357"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Diu Portuguese Seafood Platter and Chilled Beer Shacks were absolute highlights.",
+      "Authentic taste of Diu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Diu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Goan-Gujarati, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Goan-Gujarati Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500124,
+    "name": "Gangeshwar Rock Side Cafe",
+    "latitude": 20.70692,
+    "longitude": 70.99449,
+    "address": "Fudam, Diu",
+    "area": "Diu",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Snacks",
+      "Beverages"
+    ],
+    "phones": [
+      "051 293830"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chilled Beer Shacks and Goan-Gujarati Fish Curry were absolute highlights.",
+      "Authentic taste of Diu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Diu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Snacks, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500125,
+    "name": "Radhika Beach Resort Canteen",
+    "latitude": 20.702512,
+    "longitude": 70.971773,
+    "address": "Nagoa Promenade, Diu",
+    "area": "Diu",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 700,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Fine Dining",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "057 280015"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Diu Portuguese Seafood Platter and Diu Portuguese Seafood Platter were absolute highlights.",
+      "Authentic taste of Diu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Diu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 976564,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 20.707752,
+    "longitude": 70.993267,
+    "address": "Central Promenade, Diu",
+    "area": "Central Promenade",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Diu! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 974945,
+    "name": "Diu Coffee House & Bistro",
+    "latitude": 20.714807,
+    "longitude": 70.986119,
+    "address": "Mall Road Corridor, Diu",
+    "area": "Mall Road Corridor",
+    "city": "Diu",
+    "region": "Diu Island Fort & Beaches",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Diu. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

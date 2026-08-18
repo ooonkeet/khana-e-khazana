@@ -1,0 +1,219 @@
+[
+  {
+    "id": 500116,
+    "name": "Naga Kitchen Dimapur",
+    "latitude": 25.910465,
+    "longitude": 93.741247,
+    "address": "Hong Kong Market, Dimapur",
+    "area": "Dimapur",
+    "city": "Dimapur",
+    "region": "Nagaland Commercial Gateway",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Naga Traditional",
+      "Smoked Pork",
+      "Axone"
+    ],
+    "phones": [
+      "064 629381"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Boiled Naga Veg and Raja Mircha Chicken Curry were absolute highlights.",
+      "Authentic taste of Dimapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dimapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Naga Traditional, Smoked Pork, Axone and warm hospitality.",
+    "popular_dishes": "Chef's Special Naga Traditional Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500117,
+    "name": "Dimapur Night Market Food Street",
+    "latitude": 25.922519,
+    "longitude": 93.74604,
+    "address": "Night Market Zone, Dimapur",
+    "area": "Dimapur",
+    "city": "Dimapur",
+    "region": "Nagaland Commercial Gateway",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Street Food",
+      "Momos",
+      "Barbecue"
+    ],
+    "phones": [
+      "065 910962"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Steamed Momos and Steamed Momos were absolute highlights.",
+      "Authentic taste of Dimapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dimapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Momos, Barbecue and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500118,
+    "name": "Bamboo Shoot Family Dining",
+    "latitude": 25.912766,
+    "longitude": 93.741927,
+    "address": "Circular Road, Dimapur",
+    "area": "Dimapur",
+    "city": "Dimapur",
+    "region": "Nagaland Commercial Gateway",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Naga",
+      "Chinese"
+    ],
+    "phones": [
+      "066 775227"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Steamed Momos and Boiled Naga Veg were absolute highlights.",
+      "Authentic taste of Dimapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dimapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Naga, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Naga Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500119,
+    "name": "Hotel Saramati Dining",
+    "latitude": 25.905515,
+    "longitude": 93.739714,
+    "address": "Supermarket Area, Dimapur",
+    "area": "Dimapur",
+    "city": "Dimapur",
+    "region": "Nagaland Commercial Gateway",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Continental"
+    ],
+    "phones": [
+      "076 235109"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Steamed Momos and Raja Mircha Chicken Curry were absolute highlights.",
+      "Authentic taste of Dimapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dimapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500120,
+    "name": "Kachari Ruins Garden Cafe",
+    "latitude": 25.886954,
+    "longitude": 93.732374,
+    "address": "Kachari Ruins Road, Dimapur",
+    "area": "Dimapur",
+    "city": "Dimapur",
+    "region": "Nagaland Commercial Gateway",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Beverages"
+    ],
+    "phones": [
+      "097 823792"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Steamed Momos and Raja Mircha Chicken Curry were absolute highlights.",
+      "Authentic taste of Dimapur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dimapur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

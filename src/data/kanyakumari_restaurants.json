@@ -1,0 +1,221 @@
+[
+  {
+    "id": 200027,
+    "name": "Sea View Restaurant",
+    "latitude": 8.095488,
+    "longitude": 77.531529,
+    "address": "East Car Street, Kanyakumari",
+    "area": "Kanyakumari",
+    "city": "Kanyakumari",
+    "region": "Coastal Nanjil Nadu",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Seafood",
+      "South Indian",
+      "Coastal"
+    ],
+    "phones": [
+      "057 910594"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Coastal Crab Roast and Coastal Crab Roast were absolute highlights.",
+      "Authentic taste of Kanyakumari. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kanyakumari. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, South Indian, Coastal and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200028,
+    "name": "Hotel Saravana",
+    "latitude": 8.101366,
+    "longitude": 77.54546,
+    "address": "Main Road, Kanyakumari",
+    "area": "Kanyakumari",
+    "city": "Kanyakumari",
+    "region": "Coastal Nanjil Nadu",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian",
+      "Thali"
+    ],
+    "phones": [
+      "087 994891"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Coastal Crab Roast and Nanjil Nadu Fish Curry were absolute highlights.",
+      "Authentic taste of Kanyakumari. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kanyakumari. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, South Indian, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200029,
+    "name": "Sunset Cliff Cafe",
+    "latitude": 8.082913,
+    "longitude": 77.557715,
+    "address": "Sunset Beach Promenade, Kanyakumari",
+    "area": "Kanyakumari",
+    "city": "Kanyakumari",
+    "region": "Coastal Nanjil Nadu",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Continental",
+      "Beverages"
+    ],
+    "phones": [
+      "055 903081"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kanyakumari Prawn Fry and Kanyakumari Prawn Fry were absolute highlights.",
+      "Authentic taste of Kanyakumari. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kanyakumari. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Continental, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200030,
+    "name": "Oceanic Fish Land",
+    "latitude": 8.09338,
+    "longitude": 77.533962,
+    "address": "Near Lighthouse, Kanyakumari",
+    "area": "Kanyakumari",
+    "city": "Kanyakumari",
+    "region": "Coastal Nanjil Nadu",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Non-Veg",
+      "Kerala"
+    ],
+    "phones": [
+      "099 504549"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kanyakumari Prawn Fry and Nanjil Nadu Fish Curry were absolute highlights.",
+      "Authentic taste of Kanyakumari. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kanyakumari. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Non-Veg, Kerala and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200031,
+    "name": "Land's End Kitchen",
+    "latitude": 8.093209,
+    "longitude": 77.542993,
+    "address": "Beach Road, Kanyakumari",
+    "area": "Kanyakumari",
+    "city": "Kanyakumari",
+    "region": "Coastal Nanjil Nadu",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.2,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "073 521058"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Nanjil Nadu Fish Curry and Banana Leaf Feast were absolute highlights.",
+      "Authentic taste of Kanyakumari. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kanyakumari. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

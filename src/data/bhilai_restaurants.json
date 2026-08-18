@@ -1,0 +1,309 @@
+[
+  {
+    "id": 400076,
+    "name": "Civic Center Food Street",
+    "latitude": 21.224274,
+    "longitude": 81.452499,
+    "address": "Civic Center, Bhilai",
+    "area": "Bhilai",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Street Food",
+      "Dosa",
+      "Momos"
+    ],
+    "phones": [
+      "096 547866"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhattisgarhi Thali and Fara were absolute highlights.",
+      "Authentic taste of Bhilai. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilai. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Dosa, Momos and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400077,
+    "name": "Hotel Grand Dhillon",
+    "latitude": 21.208211,
+    "longitude": 81.444037,
+    "address": "Nehru Nagar, Bhilai",
+    "area": "Bhilai",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Fine Dining",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "076 890833"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhattisgarhi Thali and Bhilai Biryani were absolute highlights.",
+      "Authentic taste of Bhilai. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilai. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400078,
+    "name": "Chhattisgarhi Kitchen",
+    "latitude": 21.20676,
+    "longitude": 81.447428,
+    "address": "Sector 6, Bhilai",
+    "area": "Bhilai",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Chhattisgarhi",
+      "Thali",
+      "Local"
+    ],
+    "phones": [
+      "068 809742"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhattisgarhi Thali and Steel City Dosa were absolute highlights.",
+      "Authentic taste of Bhilai. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilai. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Chhattisgarhi, Thali, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Chhattisgarhi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400079,
+    "name": "Surya Mall Food Court",
+    "latitude": 21.222961,
+    "longitude": 81.420979,
+    "address": "Junwani Road, Bhilai",
+    "area": "Bhilai",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "050 474525"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Civic Center Street Food and Chhattisgarhi Thali were absolute highlights.",
+      "Authentic taste of Bhilai. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilai. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400080,
+    "name": "Bhilai Biryani House",
+    "latitude": 21.221179,
+    "longitude": 81.449669,
+    "address": "Durg Road, Bhilai",
+    "area": "Bhilai",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "052 295963"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhattisgarhi Thali and Fara were absolute highlights.",
+      "Authentic taste of Bhilai. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilai. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 941524,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 21.229283,
+    "longitude": 81.44704,
+    "address": "Central Promenade, Bhilai",
+    "area": "Central Promenade",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Bhilai! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 963337,
+    "name": "Bhilai Coffee House & Bistro",
+    "latitude": 21.225454,
+    "longitude": 81.45347,
+    "address": "Mall Road Corridor, Bhilai",
+    "area": "Mall Road Corridor",
+    "city": "Bhilai",
+    "region": "Steel City Chhattisgarh",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Bhilai. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

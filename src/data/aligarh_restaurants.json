@@ -1,0 +1,219 @@
+[
+  {
+    "id": 400026,
+    "name": "AMU Dhaba & Kebabs",
+    "latitude": 27.894264,
+    "longitude": 78.080104,
+    "address": "University Road, Aligarh",
+    "area": "Aligarh",
+    "city": "Aligarh",
+    "region": "Western UP Educational Seat",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kebabs",
+      "Biryani",
+      "Student Favorite"
+    ],
+    "phones": [
+      "084 821640"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Aligarh Biryani and Aligarh Biryani were absolute highlights.",
+      "Authentic taste of Aligarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Aligarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kebabs, Biryani, Student Favorite and warm hospitality.",
+    "popular_dishes": "Chef's Special Kebabs Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400027,
+    "name": "Aligarh Naan Khatai Bakery",
+    "latitude": 27.885843,
+    "longitude": 78.098675,
+    "address": "Center Point, Aligarh",
+    "area": "Aligarh",
+    "city": "Aligarh",
+    "region": "Western UP Educational Seat",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Bakery",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "098 694632"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Aligarh Naan Khatai and Mughlai Korma were absolute highlights.",
+      "Authentic taste of Aligarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Aligarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bakery, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Bakery Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400028,
+    "name": "Kwality Snack Bar",
+    "latitude": 27.893181,
+    "longitude": 78.107176,
+    "address": "Center Point, Aligarh",
+    "area": "Aligarh",
+    "city": "Aligarh",
+    "region": "Western UP Educational Seat",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "067 827097"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The AMU Campus Kebabs and Bedmi Poori were absolute highlights.",
+      "Authentic taste of Aligarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Aligarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400029,
+    "name": "Mughal Zaika",
+    "latitude": 27.902258,
+    "longitude": 78.091324,
+    "address": "Medical Road, Aligarh",
+    "area": "Aligarh",
+    "city": "Aligarh",
+    "region": "Western UP Educational Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Mughlai",
+      "Biryani"
+    ],
+    "phones": [
+      "063 484895"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Aligarh Biryani and Bedmi Poori were absolute highlights.",
+      "Authentic taste of Aligarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Aligarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Mughlai, Biryani and warm hospitality.",
+    "popular_dishes": "Chef's Special Mughlai Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400030,
+    "name": "Shree Ram Bhojanalaya",
+    "latitude": 27.893571,
+    "longitude": 78.092805,
+    "address": "Railway Road, Aligarh",
+    "area": "Aligarh",
+    "city": "Aligarh",
+    "region": "Western UP Educational Seat",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "095 211748"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mughlai Korma and Bedmi Poori were absolute highlights.",
+      "Authentic taste of Aligarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Aligarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

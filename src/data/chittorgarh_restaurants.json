@@ -1,0 +1,219 @@
+[
+  {
+    "id": 300076,
+    "name": "Fort View Royal Dining",
+    "latitude": 24.876168,
+    "longitude": 74.645252,
+    "address": "Fort Road, Chittorgarh",
+    "area": "Chittorgarh",
+    "city": "Chittorgarh",
+    "region": "Mewar Citadel Fort",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Laal Maas",
+      "Mewari",
+      "Heritage"
+    ],
+    "phones": [
+      "077 395117"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mawa Kachori and Chittori Laal Maas were absolute highlights.",
+      "Authentic taste of Chittorgarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chittorgarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Laal Maas, Mewari, Heritage and warm hospitality.",
+    "popular_dishes": "Chef's Special Laal Maas Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300077,
+    "name": "Chittori Dal Baati Center",
+    "latitude": 24.901669,
+    "longitude": 74.62853,
+    "address": "Collectrate Circle, Chittorgarh",
+    "area": "Chittorgarh",
+    "city": "Chittorgarh",
+    "region": "Mewar Citadel Fort",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Dal Baati",
+      "Rajasthani",
+      "Pure Veg"
+    ],
+    "phones": [
+      "053 441187"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mewari Bajra Roti and Mawa Kachori were absolute highlights.",
+      "Authentic taste of Chittorgarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chittorgarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Dal Baati, Rajasthani, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Dal Baati Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300078,
+    "name": "Hotel Padmini Restaurant",
+    "latitude": 24.880459,
+    "longitude": 74.638381,
+    "address": "Near Sainik School, Chittorgarh",
+    "area": "Chittorgarh",
+    "city": "Chittorgarh",
+    "region": "Mewar Citadel Fort",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "033 141011"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gatte Ka Pulao and Gatte Ka Pulao were absolute highlights.",
+      "Authentic taste of Chittorgarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chittorgarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300079,
+    "name": "Mawa Kachori Sweets",
+    "latitude": 24.906357,
+    "longitude": 74.609866,
+    "address": "Rana Sanga Market, Chittorgarh",
+    "area": "Chittorgarh",
+    "city": "Chittorgarh",
+    "region": "Mewar Citadel Fort",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Sweets",
+      "Kachori"
+    ],
+    "phones": [
+      "056 753033"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chittori Laal Maas and Fort Citadel Dal Baati were absolute highlights.",
+      "Authentic taste of Chittorgarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chittorgarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Kachori and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300080,
+    "name": "Gaumukh Cafe",
+    "latitude": 24.899612,
+    "longitude": 74.609188,
+    "address": "Fort Entrance Plaza, Chittorgarh",
+    "area": "Chittorgarh",
+    "city": "Chittorgarh",
+    "region": "Mewar Citadel Fort",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Cafe",
+      "Beverages"
+    ],
+    "phones": [
+      "080 777503"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mewari Bajra Roti and Mawa Kachori were absolute highlights.",
+      "Authentic taste of Chittorgarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chittorgarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

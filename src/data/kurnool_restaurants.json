@@ -1,0 +1,308 @@
+[
+  {
+    "id": 500071,
+    "name": "Kurnool Uggani Bajji Center",
+    "latitude": 15.842254,
+    "longitude": 78.054284,
+    "address": "Konda Reddy Buroju, Kurnool",
+    "area": "Kurnool",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Uggani Bajji",
+      "Street Food",
+      "Legendary"
+    ],
+    "phones": [
+      "099 361516"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Spicy Natukodi Pulusu and Sweets were absolute highlights.",
+      "Authentic taste of Kurnool. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kurnool. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Uggani Bajji, Street Food, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Uggani Bajji Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500072,
+    "name": "Rayalaseema Ruchulu",
+    "latitude": 15.817921,
+    "longitude": 78.018832,
+    "address": "Park Road, Kurnool",
+    "area": "Kurnool",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Rayalaseema Thali",
+      "Spicy Non-Veg"
+    ],
+    "phones": [
+      "096 619879"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Spicy Natukodi Pulusu and Gongura Mutton were absolute highlights.",
+      "Authentic taste of Kurnool. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kurnool. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rayalaseema Thali, Spicy Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Rayalaseema Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500073,
+    "name": "Hotel Rajavihar Dining",
+    "latitude": 15.824062,
+    "longitude": 78.027118,
+    "address": "Bellary Road, Kurnool",
+    "area": "Kurnool",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "South Indian"
+    ],
+    "phones": [
+      "080 197088"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rayalaseema Ragi Mudda and Rayalaseema Ragi Mudda were absolute highlights.",
+      "Authentic taste of Kurnool. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kurnool. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500074,
+    "name": "Orvakal Rock Garden Cafe",
+    "latitude": 15.818879,
+    "longitude": 78.022312,
+    "address": "Orvakal Highway, Kurnool",
+    "area": "Kurnool",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Snacks",
+      "Beverages"
+    ],
+    "phones": [
+      "088 207020"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sweets and Sweets were absolute highlights.",
+      "Authentic taste of Kurnool. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kurnool. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Snacks, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500075,
+    "name": "Kurnool Sweets & Mixture",
+    "latitude": 15.810457,
+    "longitude": 78.057221,
+    "address": "Chowk Bazaar, Kurnool",
+    "area": "Kurnool",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Sweets",
+      "Mixture"
+    ],
+    "phones": [
+      "090 979105"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gongura Mutton and Gongura Mutton were absolute highlights.",
+      "Authentic taste of Kurnool. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kurnool. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Mixture and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 975956,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 15.847591,
+    "longitude": 78.058233,
+    "address": "Central Promenade, Kurnool",
+    "area": "Central Promenade",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Kurnool! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 947979,
+    "name": "Kurnool Coffee House & Bistro",
+    "latitude": 15.847299,
+    "longitude": 78.063451,
+    "address": "Mall Road Corridor, Kurnool",
+    "area": "Mall Road Corridor",
+    "city": "Kurnool",
+    "region": "Rayalaseema Gateway Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Kurnool. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

@@ -1,0 +1,308 @@
+[
+  {
+    "id": 500111,
+    "name": "Assam Tea Estate Heritage Dining",
+    "latitude": 26.755518,
+    "longitude": 94.192601,
+    "address": "Tocklai Road, Jorhat",
+    "area": "Jorhat",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Assamese Thali",
+      "Assam Tea"
+    ],
+    "phones": [
+      "054 907904"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Authentic Assamese Thali and Bamboo Shoot Pork were absolute highlights.",
+      "Authentic taste of Jorhat. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jorhat. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Assamese Thali, Assam Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Assamese Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500112,
+    "name": "Majuli Ferry Gate River Kitchen",
+    "latitude": 26.75877,
+    "longitude": 94.215306,
+    "address": "Nimati Ghat Road, Jorhat",
+    "area": "Jorhat",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Fish Curry",
+      "Duck Roast"
+    ],
+    "phones": [
+      "087 258347"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bamboo Shoot Pork and Authentic Assamese Thali were absolute highlights.",
+      "Authentic taste of Jorhat. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jorhat. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Fish Curry, Duck Roast and warm hospitality.",
+    "popular_dishes": "Chef's Special Fish Curry Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500113,
+    "name": "Jorhat Gymkhana Heritage Club",
+    "latitude": 26.755395,
+    "longitude": 94.185488,
+    "address": "Club Road, Jorhat",
+    "area": "Jorhat",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Colonial",
+      "Continental"
+    ],
+    "phones": [
+      "098 917262"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pitha & Assam Tea and Authentic Assamese Thali were absolute highlights.",
+      "Authentic taste of Jorhat. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jorhat. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Colonial, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Colonial Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500114,
+    "name": "Garh Ali Street Food Market",
+    "latitude": 26.770593,
+    "longitude": 94.196682,
+    "address": "Garh Ali, Jorhat",
+    "area": "Jorhat",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Momos",
+      "Rolls",
+      "Pitha"
+    ],
+    "phones": [
+      "069 440028"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Authentic Assamese Thali and Assamese Duck Roast with Ash Gourd were absolute highlights.",
+      "Authentic taste of Jorhat. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jorhat. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Momos, Rolls, Pitha and warm hospitality.",
+    "popular_dishes": "Chef's Special Momos Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500115,
+    "name": "Hotel Grand Palace Dining",
+    "latitude": 26.740711,
+    "longitude": 94.192595,
+    "address": "AT Road, Jorhat",
+    "area": "Jorhat",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "080 724319"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Authentic Assamese Thali and Assamese Duck Roast with Ash Gourd were absolute highlights.",
+      "Authentic taste of Jorhat. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jorhat. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 901010,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 26.751775,
+    "longitude": 94.200838,
+    "address": "Central Promenade, Jorhat",
+    "area": "Central Promenade",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Jorhat! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 915694,
+    "name": "Jorhat Coffee House & Bistro",
+    "latitude": 26.749683,
+    "longitude": 94.1977,
+    "address": "Mall Road Corridor, Jorhat",
+    "area": "Mall Road Corridor",
+    "city": "Jorhat",
+    "region": "Assam Tea Capital",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Jorhat. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

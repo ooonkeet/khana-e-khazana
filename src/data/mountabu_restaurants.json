@@ -1,0 +1,221 @@
+[
+  {
+    "id": 300066,
+    "name": "Nakki Lake Waterfront Cafe",
+    "latitude": 24.584203,
+    "longitude": 72.713917,
+    "address": "Nakki Lake Promenade, Mount Abu",
+    "area": "Mount Abu",
+    "city": "Mount Abu",
+    "region": "Aravalli Hill Station",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Pizza",
+      "Beverages"
+    ],
+    "phones": [
+      "087 668482"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rajasthani Dal Baati and Mount Abu Rabdi & Malpua were absolute highlights.",
+      "Authentic taste of Mount Abu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mount Abu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Pizza, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300067,
+    "name": "Shree Arbuda Restaurant",
+    "latitude": 24.573821,
+    "longitude": 72.734834,
+    "address": "Main Market, Mount Abu",
+    "area": "Mount Abu",
+    "city": "Mount Abu",
+    "region": "Aravalli Hill Station",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Rajasthani Thali",
+      "Dal Baati",
+      "Pure Veg"
+    ],
+    "phones": [
+      "073 411369"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rajasthani Dal Baati and Mount Abu Rabdi & Malpua were absolute highlights.",
+      "Authentic taste of Mount Abu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mount Abu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rajasthani Thali, Dal Baati, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Rajasthani Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300068,
+    "name": "Rabdi Malpua Corner",
+    "latitude": 24.605481,
+    "longitude": 72.727669,
+    "address": "Sunset Point Road, Mount Abu",
+    "area": "Mount Abu",
+    "city": "Mount Abu",
+    "region": "Aravalli Hill Station",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Sweets",
+      "Rabdi",
+      "Desserts"
+    ],
+    "phones": [
+      "086 630565"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rajasthani Dal Baati and Nakki Lake Woodfired Pizza were absolute highlights.",
+      "Authentic taste of Mount Abu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mount Abu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Rabdi, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300069,
+    "name": "Mulberry Tree Restaurant",
+    "latitude": 24.578925,
+    "longitude": 72.711082,
+    "address": "Opposite Polo Ground, Mount Abu",
+    "area": "Mount Abu",
+    "city": "Mount Abu",
+    "region": "Aravalli Hill Station",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "North Indian"
+    ],
+    "phones": [
+      "069 370091"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mount Abu Rabdi & Malpua and Rajasthani Dal Baati were absolute highlights.",
+      "Authentic taste of Mount Abu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mount Abu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300070,
+    "name": "Jodhpur Bhojanalaya",
+    "latitude": 24.610421,
+    "longitude": 72.705639,
+    "address": "Dilwara Temple Road, Mount Abu",
+    "area": "Mount Abu",
+    "city": "Mount Abu",
+    "region": "Aravalli Hill Station",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Veg Thali",
+      "Rajasthani"
+    ],
+    "phones": [
+      "031 590757"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mount Abu Rabdi & Malpua and Hot Soup were absolute highlights.",
+      "Authentic taste of Mount Abu. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mount Abu. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Veg Thali, Rajasthani and warm hospitality.",
+    "popular_dishes": "Chef's Special Veg Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

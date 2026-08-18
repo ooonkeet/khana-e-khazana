@@ -1,0 +1,220 @@
+[
+  {
+    "id": 400011,
+    "name": "Gorakhpur Mutton House",
+    "latitude": 26.758583,
+    "longitude": 83.385827,
+    "address": "Golghar, Gorakhpur",
+    "area": "Gorakhpur",
+    "city": "Gorakhpur",
+    "region": "Terai Gateway",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Non-Veg",
+      "Awadhi",
+      "Mutton"
+    ],
+    "phones": [
+      "086 924891"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Awadhi Biryani and Aloo Tikki were absolute highlights.",
+      "Authentic taste of Gorakhpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gorakhpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Non-Veg, Awadhi, Mutton and warm hospitality.",
+    "popular_dishes": "Chef's Special Non-Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400012,
+    "name": "Ramgarh Taal Lake Front Cafe",
+    "latitude": 26.750101,
+    "longitude": 83.380608,
+    "address": "Ramgarh Taal Promenade, Gorakhpur",
+    "area": "Gorakhpur",
+    "city": "Gorakhpur",
+    "region": "Terai Gateway",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "095 519987"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ramgarh Taal Street Food and Awadhi Biryani were absolute highlights.",
+      "Authentic taste of Gorakhpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gorakhpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400013,
+    "name": "Choudhary Sweet House",
+    "latitude": 26.75534,
+    "longitude": 83.388164,
+    "address": "Town Hall Road, Gorakhpur",
+    "area": "Gorakhpur",
+    "city": "Gorakhpur",
+    "region": "Terai Gateway",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Aloo Tikki",
+      "Chaats"
+    ],
+    "phones": [
+      "054 442512"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gorakhpur Mutton Chukka and Gorakhpur Mutton Chukka were absolute highlights.",
+      "Authentic taste of Gorakhpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gorakhpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Aloo Tikki, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400014,
+    "name": "Hotel Bobina Dining",
+    "latitude": 26.773585,
+    "longitude": 83.36223,
+    "address": "Station Road, Gorakhpur",
+    "area": "Gorakhpur",
+    "city": "Gorakhpur",
+    "region": "Terai Gateway",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Punjabi"
+    ],
+    "phones": [
+      "096 733283"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gorakhpur Mutton Chukka and Aloo Tikki were absolute highlights.",
+      "Authentic taste of Gorakhpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gorakhpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Punjabi and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400015,
+    "name": "Gita Press Heritage Cafe",
+    "latitude": 26.761034,
+    "longitude": 83.380589,
+    "address": "Gita Press Road, Gorakhpur",
+    "area": "Gorakhpur",
+    "city": "Gorakhpur",
+    "region": "Terai Gateway",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Pure Veg",
+      "Snacks"
+    ],
+    "phones": [
+      "082 713113"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gorakhpur Mutton Chukka and Awadhi Biryani were absolute highlights.",
+      "Authentic taste of Gorakhpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Gorakhpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

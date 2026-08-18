@@ -1,0 +1,219 @@
+[
+  {
+    "id": 500021,
+    "name": "Suru Valley Heritage Kitchen",
+    "latitude": 34.540357,
+    "longitude": 76.143464,
+    "address": "Main Bazaar, Kargil",
+    "area": "Kargil",
+    "city": "Kargil",
+    "region": "Ladakh High Frontier",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Ladakhi",
+      "Tibetan",
+      "Local"
+    ],
+    "phones": [
+      "078 159072"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ladakhi Thukpa and Skyu Pasta were absolute highlights.",
+      "Authentic taste of Kargil. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kargil. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Ladakhi, Tibetan, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Ladakhi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500022,
+    "name": "Kargil War Memorial Cafe",
+    "latitude": 34.572505,
+    "longitude": 76.139108,
+    "address": "Drass Highway, Kargil",
+    "area": "Kargil",
+    "city": "Kargil",
+    "region": "Ladakh High Frontier",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Snacks",
+      "Tea",
+      "Momos"
+    ],
+    "phones": [
+      "072 556590"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ladakhi Thukpa and Mok Mok Momos were absolute highlights.",
+      "Authentic taste of Kargil. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kargil. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Snacks, Tea, Momos and warm hospitality.",
+    "popular_dishes": "Chef's Special Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500023,
+    "name": "Karakoram Heights Restaurant",
+    "latitude": 34.558566,
+    "longitude": 76.114881,
+    "address": "Baroo, Kargil",
+    "area": "Kargil",
+    "city": "Kargil",
+    "region": "Ladakh High Frontier",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "057 630649"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mok Mok Momos and Mok Mok Momos were absolute highlights.",
+      "Authentic taste of Kargil. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kargil. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500024,
+    "name": "Apricot Blossom Bakery",
+    "latitude": 34.553698,
+    "longitude": 76.126114,
+    "address": "Main Bazaar, Kargil",
+    "area": "Kargil",
+    "city": "Kargil",
+    "region": "Ladakh High Frontier",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Bakery",
+      "Apricot Sweets"
+    ],
+    "phones": [
+      "059 153747"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mok Mok Momos and Ladakhi Thukpa were absolute highlights.",
+      "Authentic taste of Kargil. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kargil. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bakery, Apricot Sweets and warm hospitality.",
+    "popular_dishes": "Chef's Special Bakery Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500025,
+    "name": "Border View Family Dining",
+    "latitude": 34.55438,
+    "longitude": 76.13361,
+    "address": "Bypass Road, Kargil",
+    "area": "Kargil",
+    "city": "Kargil",
+    "region": "Ladakh High Frontier",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "North Indian",
+      "Tibetan"
+    ],
+    "phones": [
+      "080 919148"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Skyu Pasta and Apricot Soup were absolute highlights.",
+      "Authentic taste of Kargil. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kargil. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, Tibetan and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

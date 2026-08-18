@@ -1,0 +1,221 @@
+[
+  {
+    "id": 200082,
+    "name": "Mango Tree Restaurant",
+    "latitude": 15.340588,
+    "longitude": 76.457975,
+    "address": "Near Virupaksha Temple, Hampi",
+    "area": "Hampi",
+    "city": "Hampi",
+    "region": "Vijayanagara Heritage Zone",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Israeli",
+      "Indian"
+    ],
+    "phones": [
+      "068 317101"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hampi Herbal Tea and Israeli Shakshuka were absolute highlights.",
+      "Authentic taste of Hampi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hampi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Israeli, Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200083,
+    "name": "Laughing Buddha Cafe",
+    "latitude": 15.350422,
+    "longitude": 76.464823,
+    "address": "Hampi Bazaar, Hampi",
+    "area": "Hampi",
+    "city": "Hampi",
+    "region": "Vijayanagara Heritage Zone",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Continental",
+      "Pizza"
+    ],
+    "phones": [
+      "095 851643"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The South Indian Thali and South Indian Thali were absolute highlights.",
+      "Authentic taste of Hampi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hampi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Continental, Pizza and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200084,
+    "name": "Taste of Hampi Veg",
+    "latitude": 15.32372,
+    "longitude": 76.441774,
+    "address": "Main Road, Hampi",
+    "area": "Hampi",
+    "city": "Hampi",
+    "region": "Vijayanagara Heritage Zone",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "083 708985"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Israeli Shakshuka and Hampi Herbal Tea were absolute highlights.",
+      "Authentic taste of Hampi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hampi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200085,
+    "name": "Gouthami Guest House Cafe",
+    "latitude": 15.316486,
+    "longitude": 76.453709,
+    "address": "Sanapur Reservoir Road, Hampi",
+    "area": "Hampi",
+    "city": "Hampi",
+    "region": "Vijayanagara Heritage Zone",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Bakery",
+      "Beverages"
+    ],
+    "phones": [
+      "042 944570"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The South Indian Thali and Fresh Mango Lassi were absolute highlights.",
+      "Authentic taste of Hampi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hampi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Bakery, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200086,
+    "name": "Heritage Stone Dining",
+    "latitude": 15.339549,
+    "longitude": 76.447404,
+    "address": "Hospet Road, Hampi",
+    "area": "Hampi",
+    "city": "Hampi",
+    "region": "Vijayanagara Heritage Zone",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "041 803843"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Wood-Fired Pizza and Wood-Fired Pizza were absolute highlights.",
+      "Authentic taste of Hampi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hampi. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

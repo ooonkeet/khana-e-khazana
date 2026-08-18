@@ -1,0 +1,219 @@
+[
+  {
+    "id": 300046,
+    "name": "Hazur Sahib Langar Hall",
+    "latitude": 19.139654,
+    "longitude": 77.33131,
+    "address": "Gurudwara Complex, Nanded",
+    "area": "Nanded",
+    "city": "Nanded",
+    "region": "Marathwada Holy Seat",
+    "cost": 50,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Langar",
+      "Pure Veg",
+      "Blessed"
+    ],
+    "phones": [
+      "062 214049"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hazur Sahib Langar and Hazur Sahib Langar were absolute highlights.",
+      "Authentic taste of Nanded. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nanded. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Langar, Pure Veg, Blessed and warm hospitality.",
+    "popular_dishes": "Chef's Special Langar Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300047,
+    "name": "Marathwada Non-Veg Mess",
+    "latitude": 19.146826,
+    "longitude": 77.305235,
+    "address": "Vazirabad, Nanded",
+    "area": "Nanded",
+    "city": "Nanded",
+    "region": "Marathwada Holy Seat",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Marathwada",
+      "Mutton Sukka",
+      "Non-Veg"
+    ],
+    "phones": [
+      "052 516319"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jowar Bhakri and Marathwada Spicy Mutton Sukka were absolute highlights.",
+      "Authentic taste of Nanded. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nanded. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Marathwada, Mutton Sukka, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Marathwada Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300048,
+    "name": "Hotel Punjab Hotel",
+    "latitude": 19.132348,
+    "longitude": 77.302991,
+    "address": "Station Road, Nanded",
+    "area": "Nanded",
+    "city": "Nanded",
+    "region": "Marathwada Holy Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Punjabi",
+      "North Indian"
+    ],
+    "phones": [
+      "076 100057"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jowar Bhakri and Jowar Bhakri were absolute highlights.",
+      "Authentic taste of Nanded. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nanded. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Punjabi, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300049,
+    "name": "Godavari Riverside Cafe",
+    "latitude": 19.12385,
+    "longitude": 77.325776,
+    "address": "River Promenade, Nanded",
+    "area": "Nanded",
+    "city": "Nanded",
+    "region": "Marathwada Holy Seat",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Cafe",
+      "Snacks"
+    ],
+    "phones": [
+      "062 198933"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hazur Sahib Langar and Jowar Bhakri were absolute highlights.",
+      "Authentic taste of Nanded. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nanded. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300050,
+    "name": "Shree Krishna Pure Veg",
+    "latitude": 19.1455,
+    "longitude": 77.326985,
+    "address": "Shreenagar, Nanded",
+    "area": "Nanded",
+    "city": "Nanded",
+    "region": "Marathwada Holy Seat",
+    "cost": 220,
+    "price_tier": "₹",
+    "rating": 4.2,
+    "cuisines": [
+      "South Indian",
+      "Maharashtrian"
+    ],
+    "phones": [
+      "069 775642"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Shev Bhaji and Naan Lia were absolute highlights.",
+      "Authentic taste of Nanded. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nanded. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Maharashtrian and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

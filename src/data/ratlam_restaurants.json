@@ -1,0 +1,308 @@
+[
+  {
+    "id": 400051,
+    "name": "Ratlami Sev House",
+    "latitude": 23.327937,
+    "longitude": 75.02643,
+    "address": "Station Road, Ratlam",
+    "area": "Ratlam",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Ratlami Sev",
+      "Snacks",
+      "Legendary"
+    ],
+    "phones": [
+      "096 561599"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malwari Pohay and Garadu Fry were absolute highlights.",
+      "Authentic taste of Ratlam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratlam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Ratlami Sev, Snacks, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Ratlami Sev Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400052,
+    "name": "Ratlam Pohay & Garadu",
+    "latitude": 23.321258,
+    "longitude": 75.042119,
+    "address": "Manek Chowk, Ratlam",
+    "area": "Ratlam",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Poha",
+      "Street Food"
+    ],
+    "phones": [
+      "091 759211"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ratlami Sev Parmal and Gulab Jamun were absolute highlights.",
+      "Authentic taste of Ratlam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratlam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Poha, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Poha Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400053,
+    "name": "Jain Bhojanalaya Ratlam",
+    "latitude": 23.346056,
+    "longitude": 75.0369,
+    "address": "Near Kalka Temple, Ratlam",
+    "area": "Ratlam",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Malwa Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "074 163474"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The World Famous Ratlami Sev and Gulab Jamun were absolute highlights.",
+      "Authentic taste of Ratlam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratlam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Malwa Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Malwa Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400054,
+    "name": "Hotel Samrat Dining",
+    "latitude": 23.341252,
+    "longitude": 75.025157,
+    "address": "Station Road, Ratlam",
+    "area": "Ratlam",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "082 934373"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ratlami Sev Parmal and World Famous Ratlami Sev were absolute highlights.",
+      "Authentic taste of Ratlam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratlam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400055,
+    "name": "Shree Ram Sweets",
+    "latitude": 23.319882,
+    "longitude": 75.036127,
+    "address": "Chandni Chowk, Ratlam",
+    "area": "Ratlam",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Gulab Jamun"
+    ],
+    "phones": [
+      "087 795966"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gulab Jamun and Gulab Jamun were absolute highlights.",
+      "Authentic taste of Ratlam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratlam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Gulab Jamun and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 978991,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 23.324956,
+    "longitude": 75.03059,
+    "address": "Central Promenade, Ratlam",
+    "area": "Central Promenade",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Ratlam! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 988421,
+    "name": "Ratlam Coffee House & Bistro",
+    "latitude": 23.334952,
+    "longitude": 75.038836,
+    "address": "Mall Road Corridor, Ratlam",
+    "area": "Mall Road Corridor",
+    "city": "Ratlam",
+    "region": "Malwa Sev Capital",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Ratlam. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

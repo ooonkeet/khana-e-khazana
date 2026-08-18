@@ -1,0 +1,310 @@
+[
+  {
+    "id": 200112,
+    "name": "Murali Krishna Chepala Pulusu",
+    "latitude": 14.440191,
+    "longitude": 80.003432,
+    "address": "Trunk Road, Nellore",
+    "area": "Nellore",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Andhra",
+      "Fish Curry",
+      "Legendary"
+    ],
+    "phones": [
+      "057 334118"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rayalaseema Mutton and Nellore Dosa were absolute highlights.",
+      "Authentic taste of Nellore. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nellore. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Andhra, Fish Curry, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Andhra Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200113,
+    "name": "Komala Vilas Veg",
+    "latitude": 14.423944,
+    "longitude": 79.998398,
+    "address": "Near Bus Stand, Nellore",
+    "area": "Nellore",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian",
+      "Tiffin"
+    ],
+    "phones": [
+      "084 464699"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gongura Chicken Fry and Nellore Chepala Pulusu were absolute highlights.",
+      "Authentic taste of Nellore. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nellore. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, South Indian, Tiffin and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200114,
+    "name": "Nellore Malai Khaja House",
+    "latitude": 14.456594,
+    "longitude": 79.98277,
+    "address": "Chinabazaar, Nellore",
+    "area": "Nellore",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Sweets",
+      "Desserts"
+    ],
+    "phones": [
+      "080 901652"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malai Khaja and Rayalaseema Mutton were absolute highlights.",
+      "Authentic taste of Nellore. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nellore. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200115,
+    "name": "Hotel Swarna Grand",
+    "latitude": 14.455732,
+    "longitude": 79.982818,
+    "address": "Dargamitta, Nellore",
+    "area": "Nellore",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Biryani"
+    ],
+    "phones": [
+      "044 463875"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malai Khaja and Rayalaseema Mutton were absolute highlights.",
+      "Authentic taste of Nellore. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nellore. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Biryani and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200116,
+    "name": "Mypadu Beach Grill",
+    "latitude": 14.424334,
+    "longitude": 79.999296,
+    "address": "Mypadu Beach Road, Nellore",
+    "area": "Nellore",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Seafood",
+      "Grill",
+      "Coastal"
+    ],
+    "phones": [
+      "097 586520"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Nellore Dosa and Rayalaseema Mutton were absolute highlights.",
+      "Authentic taste of Nellore. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nellore. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Grill, Coastal and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 975991,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 14.447152,
+    "longitude": 80.006909,
+    "address": "Central Promenade, Nellore",
+    "area": "Central Promenade",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Nellore! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 926231,
+    "name": "Nellore Coffee House & Bistro",
+    "latitude": 14.455969,
+    "longitude": 80.007431,
+    "address": "Mall Road Corridor, Nellore",
+    "area": "Mall Road Corridor",
+    "city": "Nellore",
+    "region": "South Coastal Andhra",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Nellore. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

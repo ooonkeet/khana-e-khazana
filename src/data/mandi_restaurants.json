@@ -1,0 +1,217 @@
+[
+  {
+    "id": 600011,
+    "name": "Mandi Sepu Badi Dham House",
+    "latitude": 31.723141,
+    "longitude": 76.9258,
+    "address": "Sunken Garden, Mandi",
+    "area": "Mandi",
+    "city": "Mandi",
+    "region": "Himachal Choti Kashi",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Mandi Dham",
+      "Legendary"
+    ],
+    "phones": [
+      "077 410788"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mittha and Himachali Siddu were absolute highlights.",
+      "Authentic taste of Mandi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mandi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Mandi Dham, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Mandi Dham Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600012,
+    "name": "Bhutnath Temple Bhojanalaya",
+    "latitude": 31.712643,
+    "longitude": 76.932615,
+    "address": "Temple Square, Mandi",
+    "area": "Mandi",
+    "city": "Mandi",
+    "region": "Himachal Choti Kashi",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Pure Veg",
+      "Himachali"
+    ],
+    "phones": [
+      "056 766594"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kachori and Chana Madra were absolute highlights.",
+      "Authentic taste of Mandi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mandi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, Himachali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600013,
+    "name": "Victoria Bridge Cafe",
+    "latitude": 31.703717,
+    "longitude": 76.930015,
+    "address": "Beas Bank, Mandi",
+    "area": "Mandi",
+    "city": "Mandi",
+    "region": "Himachal Choti Kashi",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Fast Food"
+    ],
+    "phones": [
+      "091 752854"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kachori and Mittha were absolute highlights.",
+      "Authentic taste of Mandi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mandi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600014,
+    "name": "Rewalsar Lake View Dining",
+    "latitude": 31.711595,
+    "longitude": 76.951296,
+    "address": "Rewalsar Road, Mandi",
+    "area": "Mandi",
+    "city": "Mandi",
+    "region": "Himachal Choti Kashi",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "North Indian",
+      "Tibetan"
+    ],
+    "phones": [
+      "065 380187"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mittha and Chana Madra were absolute highlights.",
+      "Authentic taste of Mandi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mandi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, Tibetan and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600015,
+    "name": "Hotel Raj Mahal Dining",
+    "latitude": 31.725343,
+    "longitude": 76.948971,
+    "address": "Main Bazaar, Mandi",
+    "area": "Mandi",
+    "city": "Mandi",
+    "region": "Himachal Choti Kashi",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "063 757771"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mittha and Kachori were absolute highlights.",
+      "Authentic taste of Mandi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mandi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

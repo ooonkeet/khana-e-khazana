@@ -1,0 +1,221 @@
+[
+  {
+    "id": 300031,
+    "name": "Hotel Drive Inn Malvani",
+    "latitude": 16.986193,
+    "longitude": 73.302094,
+    "address": "Mumbai-Goa Highway, Ratnagiri",
+    "area": "Ratnagiri",
+    "city": "Ratnagiri",
+    "region": "Konkan Coast",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Malvani",
+      "Seafood",
+      "Konkani"
+    ],
+    "phones": [
+      "068 640786"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Surmai Fry and Malvani Fish Thali were absolute highlights.",
+      "Authentic taste of Ratnagiri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratnagiri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Malvani, Seafood, Konkani and warm hospitality.",
+    "popular_dishes": "Chef's Special Malvani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300032,
+    "name": "Aram Hotel Fish Land",
+    "latitude": 17.006301,
+    "longitude": 73.300125,
+    "address": "Near Bus Stand, Ratnagiri",
+    "area": "Ratnagiri",
+    "city": "Ratnagiri",
+    "region": "Konkan Coast",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Seafood",
+      "Fish Thali",
+      "Local"
+    ],
+    "phones": [
+      "057 135214"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Solkadhi and Solkadhi were absolute highlights.",
+      "Authentic taste of Ratnagiri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratnagiri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Fish Thali, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300033,
+    "name": "Konkan Swad",
+    "latitude": 16.984542,
+    "longitude": 73.328707,
+    "address": "Mandavi Beach Promenade, Ratnagiri",
+    "area": "Ratnagiri",
+    "city": "Ratnagiri",
+    "region": "Konkan Coast",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Coastal",
+      "Solkadhi",
+      "Surmai"
+    ],
+    "phones": [
+      "076 871181"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Surmai Fry and Solkadhi were absolute highlights.",
+      "Authentic taste of Ratnagiri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratnagiri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Coastal, Solkadhi, Surmai and warm hospitality.",
+    "popular_dishes": "Chef's Special Coastal Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300034,
+    "name": "Thiba Palace Cafe",
+    "latitude": 16.995565,
+    "longitude": 73.316555,
+    "address": "Thiba Point, Ratnagiri",
+    "area": "Ratnagiri",
+    "city": "Ratnagiri",
+    "region": "Konkan Coast",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Cafe",
+      "Beverages",
+      "Mango Amras"
+    ],
+    "phones": [
+      "048 401505"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Alphonso Mango Amras and Malvani Fish Thali were absolute highlights.",
+      "Authentic taste of Ratnagiri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratnagiri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Beverages, Mango Amras and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300035,
+    "name": "Ganpati Pure Veg",
+    "latitude": 17.007072,
+    "longitude": 73.328576,
+    "address": "Main Market, Ratnagiri",
+    "area": "Ratnagiri",
+    "city": "Ratnagiri",
+    "region": "Konkan Coast",
+    "cost": 220,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "South Indian",
+      "Maharashtrian Thali"
+    ],
+    "phones": [
+      "029 530577"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malvani Fish Thali and Surmai Fry were absolute highlights.",
+      "Authentic taste of Ratnagiri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ratnagiri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Maharashtrian Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

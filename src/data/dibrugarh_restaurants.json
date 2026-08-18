@@ -1,0 +1,218 @@
+[
+  {
+    "id": 600086,
+    "name": "Bogibeel Riverfront Kitchen",
+    "latitude": 27.470367,
+    "longitude": 94.911913,
+    "address": "Bogibeel Bridge Base, Dibrugarh",
+    "area": "Dibrugarh",
+    "city": "Dibrugarh",
+    "region": "Upper Assam Tea & Oil Hub",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Assamese",
+      "Fish Curry"
+    ],
+    "phones": [
+      "075 513925"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Assam Black Tea and Assam Black Tea were absolute highlights.",
+      "Authentic taste of Dibrugarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dibrugarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Assamese, Fish Curry and warm hospitality.",
+    "popular_dishes": "Chef's Special Assamese Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600087,
+    "name": "Dibrugarh Tea Estate Club",
+    "latitude": 27.47346,
+    "longitude": 94.924042,
+    "address": "Jalan Tea Estate, Dibrugarh",
+    "area": "Dibrugarh",
+    "city": "Dibrugarh",
+    "region": "Upper Assam Tea & Oil Hub",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Heritage",
+      "Tea Cafe"
+    ],
+    "phones": [
+      "098 437996"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pitha and Assam Black Tea were absolute highlights.",
+      "Authentic taste of Dibrugarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dibrugarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Heritage, Tea Cafe and warm hospitality.",
+    "popular_dishes": "Chef's Special Heritage Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600088,
+    "name": "Chowkidinghee Street Food Market",
+    "latitude": 27.467309,
+    "longitude": 94.906734,
+    "address": "Chowkidinghee, Dibrugarh",
+    "area": "Dibrugarh",
+    "city": "Dibrugarh",
+    "region": "Upper Assam Tea & Oil Hub",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Momos",
+      "Rolls",
+      "Pitha"
+    ],
+    "phones": [
+      "097 775999"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bamboo Shoot Pork and Brahmaputra Fish Curry (Borali) were absolute highlights.",
+      "Authentic taste of Dibrugarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dibrugarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Momos, Rolls, Pitha and warm hospitality.",
+    "popular_dishes": "Chef's Special Momos Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600089,
+    "name": "Hotel Tsewang Dining",
+    "latitude": 27.492528,
+    "longitude": 94.915403,
+    "address": "HS Road, Dibrugarh",
+    "area": "Dibrugarh",
+    "city": "Dibrugarh",
+    "region": "Upper Assam Tea & Oil Hub",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "065 143015"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bamboo Shoot Pork and Bamboo Shoot Pork were absolute highlights.",
+      "Authentic taste of Dibrugarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dibrugarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600090,
+    "name": "Assam Pure Sweets Mart",
+    "latitude": 27.473631,
+    "longitude": 94.909511,
+    "address": "Main Market, Dibrugarh",
+    "area": "Dibrugarh",
+    "city": "Dibrugarh",
+    "region": "Upper Assam Tea & Oil Hub",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Bakery"
+    ],
+    "phones": [
+      "091 368157"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Assam Black Tea and Assamese Duck Roast were absolute highlights.",
+      "Authentic taste of Dibrugarh. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dibrugarh. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Bakery and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

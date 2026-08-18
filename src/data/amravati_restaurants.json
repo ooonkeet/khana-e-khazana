@@ -1,0 +1,311 @@
+[
+  {
+    "id": 300051,
+    "name": "Varhadi Thali House",
+    "latitude": 20.936933,
+    "longitude": 77.786861,
+    "address": "Rajkamal Square, Amravati",
+    "area": "Amravati",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Vidarbha",
+      "Varhadi",
+      "Non-Veg"
+    ],
+    "phones": [
+      "077 215117"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tarri Poha and Varhadi Chicken Rassa were absolute highlights.",
+      "Authentic taste of Amravati. Great service and warm atmosphere.",
+      "Must-visit food landmark in Amravati. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Vidarbha, Varhadi, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Vidarbha Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300052,
+    "name": "Ambadevi Temple Food Street",
+    "latitude": 20.932185,
+    "longitude": 77.773949,
+    "address": "Ambadevi Temple Road, Amravati",
+    "area": "Amravati",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Street Food",
+      "Tarri Poha",
+      "Gupchup"
+    ],
+    "phones": [
+      "083 523306"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tarri Poha and Varhadi Chicken Rassa were absolute highlights.",
+      "Authentic taste of Amravati. Great service and warm atmosphere.",
+      "Must-visit food landmark in Amravati. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Tarri Poha, Gupchup and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300053,
+    "name": "Gupchup Center",
+    "latitude": 20.95651,
+    "longitude": 77.776837,
+    "address": "Jaistambh Chowk, Amravati",
+    "area": "Amravati",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Panipuri",
+      "Street Food"
+    ],
+    "phones": [
+      "040 227907"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Vidarbha Gupchup and Zunka Bhakri were absolute highlights.",
+      "Authentic taste of Amravati. Great service and warm atmosphere.",
+      "Must-visit food landmark in Amravati. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Panipuri, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Panipuri Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300054,
+    "name": "Hotel Grand Mehfil",
+    "latitude": 20.935418,
+    "longitude": 77.761954,
+    "address": "Camp Area, Amravati",
+    "area": "Amravati",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 550,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "Bar"
+    ],
+    "phones": [
+      "078 131243"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rabdi Kulfi and Vidarbha Gupchup were absolute highlights.",
+      "Authentic taste of Amravati. Great service and warm atmosphere.",
+      "Must-visit food landmark in Amravati. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, Bar and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300055,
+    "name": "Shri Kanhiya Sweets",
+    "latitude": 20.926331,
+    "longitude": 77.792839,
+    "address": "Badnera Road, Amravati",
+    "area": "Amravati",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Sweets",
+      "Rabdi",
+      "Fast Food"
+    ],
+    "phones": [
+      "084 938376"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tarri Poha and Vidarbha Gupchup were absolute highlights.",
+      "Authentic taste of Amravati. Great service and warm atmosphere.",
+      "Must-visit food landmark in Amravati. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Rabdi, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 942645,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 20.939369,
+    "longitude": 77.796425,
+    "address": "Central Promenade, Amravati",
+    "area": "Central Promenade",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Amravati! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 971326,
+    "name": "Amravati Coffee House & Bistro",
+    "latitude": 20.92991,
+    "longitude": 77.790504,
+    "address": "Mall Road Corridor, Amravati",
+    "area": "Mall Road Corridor",
+    "city": "Amravati",
+    "region": "Vidarbha Heart",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Amravati. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

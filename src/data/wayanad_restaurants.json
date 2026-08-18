@@ -1,0 +1,221 @@
+[
+  {
+    "id": 200052,
+    "name": "1980's A Nostalgic Restaurant",
+    "latitude": 11.610429,
+    "longitude": 76.081838,
+    "address": "Kalpetta, Wayanad",
+    "area": "Wayanad",
+    "city": "Wayanad",
+    "region": "High Range Hills",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kerala",
+      "Naadan",
+      "Thali"
+    ],
+    "phones": [
+      "081 641343"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kattu Naadan Chicken Curry and Kattu Naadan Chicken Curry were absolute highlights.",
+      "Authentic taste of Wayanad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Wayanad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kerala, Naadan, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Kerala Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200053,
+    "name": "Wilton Restaurant",
+    "latitude": 11.614196,
+    "longitude": 76.100889,
+    "address": "Lakkidi, Wayanad",
+    "area": "Wayanad",
+    "city": "Wayanad",
+    "region": "High Range Hills",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "North Indian"
+    ],
+    "phones": [
+      "071 229150"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Wayanad Bamboo Rice and Plantation Coffee were absolute highlights.",
+      "Authentic taste of Wayanad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Wayanad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200054,
+    "name": "Udupi Pure Veg",
+    "latitude": 11.618213,
+    "longitude": 76.088923,
+    "address": "Main Road, Kalpetta",
+    "area": "Kalpetta",
+    "city": "Wayanad",
+    "region": "High Range Hills",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "049 796295"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Puttu & Kadala and Wayanad Bamboo Rice were absolute highlights.",
+      "Authentic taste of Wayanad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Wayanad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200055,
+    "name": "ClayHut Village Restaurant",
+    "latitude": 11.61429,
+    "longitude": 76.099222,
+    "address": "Vythiri, Wayanad",
+    "area": "Wayanad",
+    "city": "Wayanad",
+    "region": "High Range Hills",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Heritage",
+      "Kerala",
+      "Seafood"
+    ],
+    "phones": [
+      "087 981072"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kattu Naadan Chicken Curry and Kattu Naadan Chicken Curry were absolute highlights.",
+      "Authentic taste of Wayanad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Wayanad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Heritage, Kerala, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Heritage Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200056,
+    "name": "Coffee County Cafe",
+    "latitude": 11.597877,
+    "longitude": 76.08186,
+    "address": "Meppadi, Wayanad",
+    "area": "Wayanad",
+    "city": "Wayanad",
+    "region": "High Range Hills",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Beverages",
+      "Snacks"
+    ],
+    "phones": [
+      "073 220782"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mulayari Payasam and Kattu Naadan Chicken Curry were absolute highlights.",
+      "Authentic taste of Wayanad. Great service and warm atmosphere.",
+      "Must-visit food landmark in Wayanad. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Beverages, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

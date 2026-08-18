@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600071,
+    "name": "Nagapattinam Coastal Fish Curry",
+    "latitude": 10.758207,
+    "longitude": 79.8649,
+    "address": "Beach Road, Nagapattinam",
+    "area": "Nagapattinam",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Seafood",
+      "Meen Kozhambu"
+    ],
+    "phones": [
+      "050 424851"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottu Parotta and Kottu Parotta were absolute highlights.",
+      "Authentic taste of Nagapattinam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nagapattinam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Meen Kozhambu and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600072,
+    "name": "Velankanni Pilgrims Dining",
+    "latitude": 10.753789,
+    "longitude": 79.857344,
+    "address": "Church Road, Nagapattinam",
+    "area": "Nagapattinam",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "South Indian",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "085 218417"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Delta Fish Curry and Kottu Parotta were absolute highlights.",
+      "Authentic taste of Nagapattinam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nagapattinam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600073,
+    "name": "Nagore Dargah Halwa Mart",
+    "latitude": 10.756168,
+    "longitude": 79.835473,
+    "address": "Dargah Street, Nagapattinam",
+    "area": "Nagapattinam",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Sweets",
+      "Halwa"
+    ],
+    "phones": [
+      "051 398493"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Nagapattinam Coastal Meen Kozhambu and Nagapattinam Coastal Meen Kozhambu were absolute highlights.",
+      "Authentic taste of Nagapattinam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nagapattinam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Halwa and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600074,
+    "name": "Hotel Sea Gate Dining",
+    "latitude": 10.75992,
+    "longitude": 79.838047,
+    "address": "Main Road, Nagapattinam",
+    "area": "Nagapattinam",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "053 403587"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Nagapattinam Coastal Meen Kozhambu and Seafood Thali were absolute highlights.",
+      "Authentic taste of Nagapattinam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nagapattinam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600075,
+    "name": "Delta Parotta Corner",
+    "latitude": 10.749411,
+    "longitude": 79.825355,
+    "address": "Bus Stand Area, Nagapattinam",
+    "area": "Nagapattinam",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Parotta",
+      "Kottu"
+    ],
+    "phones": [
+      "099 369675"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Seafood Thali and Seafood Thali were absolute highlights.",
+      "Authentic taste of Nagapattinam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Nagapattinam. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Parotta, Kottu and warm hospitality.",
+    "popular_dishes": "Chef's Special Parotta Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 946260,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 10.764128,
+    "longitude": 79.866724,
+    "address": "Central Promenade, Nagapattinam",
+    "area": "Central Promenade",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Nagapattinam! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 946177,
+    "name": "Nagapattinam Coffee House & Bistro",
+    "latitude": 10.769349,
+    "longitude": 79.865027,
+    "address": "Mall Road Corridor, Nagapattinam",
+    "area": "Mall Road Corridor",
+    "city": "Nagapattinam",
+    "region": "Tamil Nadu Coastal Delta Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Nagapattinam. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

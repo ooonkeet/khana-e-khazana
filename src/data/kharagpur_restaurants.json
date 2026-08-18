@@ -1,0 +1,308 @@
+[
+  {
+    "id": 600081,
+    "name": "IIT Campus Tech Market Cafe",
+    "latitude": 22.326542,
+    "longitude": 87.235612,
+    "address": "IIT Campus, Kharagpur",
+    "area": "Kharagpur",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Student Snacks",
+      "Momos",
+      "Rolls"
+    ],
+    "phones": [
+      "061 372489"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The IIT Campus Momos and IIT Campus Momos were absolute highlights.",
+      "Authentic taste of Kharagpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kharagpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Student Snacks, Momos, Rolls and warm hospitality.",
+    "popular_dishes": "Chef's Special Student Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600082,
+    "name": "Kharagpur Railway Junction Cutlet",
+    "latitude": 22.360913,
+    "longitude": 87.244674,
+    "address": "Platform 1 Area, Kharagpur",
+    "area": "Kharagpur",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Railway Cutlet",
+      "Street Food"
+    ],
+    "phones": [
+      "065 772077"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bengali Fish Thali and Kharagpur Railway Station Cutlet were absolute highlights.",
+      "Authentic taste of Kharagpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kharagpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Railway Cutlet, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Railway Cutlet Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600083,
+    "name": "Gole Bazaar Bengali Sweets",
+    "latitude": 22.351524,
+    "longitude": 87.233298,
+    "address": "Gole Bazaar, Kharagpur",
+    "area": "Kharagpur",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Rosogolla",
+      "Sweets"
+    ],
+    "phones": [
+      "052 248947"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kharagpur Railway Station Cutlet and Rosogolla were absolute highlights.",
+      "Authentic taste of Kharagpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kharagpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rosogolla, Sweets and warm hospitality.",
+    "popular_dishes": "Chef's Special Rosogolla Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600084,
+    "name": "Midnapore Kitchen & Thali",
+    "latitude": 22.32784,
+    "longitude": 87.230215,
+    "address": "Station Road, Kharagpur",
+    "area": "Kharagpur",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Bengali Thali",
+      "Fish Curry"
+    ],
+    "phones": [
+      "066 939411"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rosogolla and Kharagpur Railway Station Cutlet were absolute highlights.",
+      "Authentic taste of Kharagpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kharagpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Bengali Thali, Fish Curry and warm hospitality.",
+    "popular_dishes": "Chef's Special Bengali Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600085,
+    "name": "Hotel Great India Dining",
+    "latitude": 22.334367,
+    "longitude": 87.225917,
+    "address": "Malancha Road, Kharagpur",
+    "area": "Kharagpur",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "058 207303"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kharagpur Railway Station Cutlet and Kharagpur Railway Station Cutlet were absolute highlights.",
+      "Authentic taste of Kharagpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kharagpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 928170,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 22.319767,
+    "longitude": 87.228119,
+    "address": "Central Promenade, Kharagpur",
+    "area": "Central Promenade",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Kharagpur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 919781,
+    "name": "Kharagpur Coffee House & Bistro",
+    "latitude": 22.31079,
+    "longitude": 87.229688,
+    "address": "Mall Road Corridor, Kharagpur",
+    "area": "Mall Road Corridor",
+    "city": "Kharagpur",
+    "region": "West Bengal IIT Railway Seat",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Kharagpur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

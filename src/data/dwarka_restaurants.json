@@ -1,0 +1,308 @@
+[
+  {
+    "id": 500031,
+    "name": "Dwarkadhish Prasadam Hall",
+    "latitude": 22.2275,
+    "longitude": 68.962106,
+    "address": "Temple Complex, Dwarka",
+    "area": "Dwarka",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Prasadam",
+      "Pure Veg",
+      "Sacred"
+    ],
+    "phones": [
+      "079 214432"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Thali and Fafda Jalebi were absolute highlights.",
+      "Authentic taste of Dwarka. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dwarka. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Prasadam, Pure Veg, Sacred and warm hospitality.",
+    "popular_dishes": "Chef's Special Prasadam Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500032,
+    "name": "Shree Sharda Peeth Bhojanalaya",
+    "latitude": 22.23658,
+    "longitude": 68.965443,
+    "address": "Gomti Ghat, Dwarka",
+    "area": "Dwarka",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kathiyawadi Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "088 426598"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kutchi Dabeli and Kutchi Dabeli were absolute highlights.",
+      "Authentic taste of Dwarka. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dwarka. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kathiyawadi Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Kathiyawadi Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500033,
+    "name": "Govinda Multi-Cuisine Veg",
+    "latitude": 22.253104,
+    "longitude": 68.980657,
+    "address": "Station Road, Dwarka",
+    "area": "Dwarka",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "North Indian",
+      "South Indian"
+    ],
+    "phones": [
+      "091 690223"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dwarkadhish Chappan Bhog Prasadam and Dwarkadhish Chappan Bhog Prasadam were absolute highlights.",
+      "Authentic taste of Dwarka. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dwarka. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500034,
+    "name": "Gomti Ghat Lassi & Chaat",
+    "latitude": 22.254415,
+    "longitude": 68.969131,
+    "address": "Gomti Ghat, Dwarka",
+    "area": "Dwarka",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Lassi",
+      "Snacks"
+    ],
+    "phones": [
+      "085 913896"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Thali and Kutchi Dabeli were absolute highlights.",
+      "Authentic taste of Dwarka. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dwarka. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Lassi, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Lassi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500035,
+    "name": "Bhet Dwarka Island Cafe",
+    "latitude": 22.241437,
+    "longitude": 68.978793,
+    "address": "Bhet Dwarka Jetty, Dwarka",
+    "area": "Dwarka",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Local Snacks",
+      "Tea"
+    ],
+    "phones": [
+      "056 773751"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Dwarkadhish Chappan Bhog Prasadam were absolute highlights.",
+      "Authentic taste of Dwarka. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dwarka. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Local Snacks, Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Local Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 928558,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 22.235191,
+    "longitude": 68.966937,
+    "address": "Central Promenade, Dwarka",
+    "area": "Central Promenade",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Dwarka! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 964919,
+    "name": "Dwarka Coffee House & Bistro",
+    "latitude": 22.234476,
+    "longitude": 68.972164,
+    "address": "Mall Road Corridor, Dwarka",
+    "area": "Mall Road Corridor",
+    "city": "Dwarka",
+    "region": "Gujarat Sacred Coastal Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Dwarka. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

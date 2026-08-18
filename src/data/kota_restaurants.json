@@ -1,0 +1,222 @@
+[
+  {
+    "id": 300061,
+    "name": "Suwalal Hing Kachori Center",
+    "latitude": 25.221413,
+    "longitude": 75.859489,
+    "address": "Rampura Bazaar, Kota",
+    "area": "Kota",
+    "city": "Kota",
+    "region": "Hadoti Region",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Kachori",
+      "Street Food",
+      "Legendary"
+    ],
+    "phones": [
+      "038 424579"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Kota Hing Kachori and Mirchi Vada were absolute highlights.",
+      "Authentic taste of Kota. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kota. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kachori, Street Food, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Kachori Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300062,
+    "name": "Chambal Riverfront Floating Cafe",
+    "latitude": 25.218967,
+    "longitude": 75.861035,
+    "address": "Chambal Riverfront, Kota",
+    "area": "Kota",
+    "city": "Kota",
+    "region": "Hadoti Region",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Continental",
+      "Beverages"
+    ],
+    "phones": [
+      "036 280499"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kota Stone Dal Baati and Gatta Curry were absolute highlights.",
+      "Authentic taste of Kota. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kota. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Continental, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300063,
+    "name": "Amar Punjabi Dhaba",
+    "latitude": 25.211699,
+    "longitude": 75.877182,
+    "address": "Aerodrome Circle, Kota",
+    "area": "Kota",
+    "city": "Kota",
+    "region": "Hadoti Region",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Punjabi",
+      "Dal Baati",
+      "North Indian"
+    ],
+    "phones": [
+      "062 219089"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kota Stone Dal Baati and Rabdi Ghevar were absolute highlights.",
+      "Authentic taste of Kota. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kota. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Punjabi, Dal Baati, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300064,
+    "name": "Seven Wonders Food Park",
+    "latitude": 25.206346,
+    "longitude": 75.859843,
+    "address": "Kotri Road, Kota",
+    "area": "Kota",
+    "city": "Kota",
+    "region": "Hadoti Region",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Fast Food",
+      "Chinese",
+      "Pizza"
+    ],
+    "phones": [
+      "068 755878"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Kota Hing Kachori and Famous Kota Hing Kachori were absolute highlights.",
+      "Authentic taste of Kota. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kota. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, Chinese, Pizza and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300065,
+    "name": "Jain Mess & Thali",
+    "latitude": 25.208585,
+    "longitude": 75.878074,
+    "address": "Talwandi Coaching Area, Kota",
+    "area": "Kota",
+    "city": "Kota",
+    "region": "Hadoti Region",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Thali",
+      "Pure Veg",
+      "Student Favorite"
+    ],
+    "phones": [
+      "058 393221"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gatta Curry and Mirchi Vada were absolute highlights.",
+      "Authentic taste of Kota. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kota. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Thali, Pure Veg, Student Favorite and warm hospitality.",
+    "popular_dishes": "Chef's Special Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

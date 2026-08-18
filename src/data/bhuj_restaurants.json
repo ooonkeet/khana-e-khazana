@@ -1,0 +1,311 @@
+[
+  {
+    "id": 300016,
+    "name": "Mandvi Dabeli Center",
+    "latitude": 23.240309,
+    "longitude": 69.648586,
+    "address": "Hamirsar Lake Road, Bhuj",
+    "area": "Bhuj",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Dabeli",
+      "Street Food",
+      "Legendary"
+    ],
+    "phones": [
+      "045 548771"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ringan No Oro and Original Kutchi Dabeli were absolute highlights.",
+      "Authentic taste of Bhuj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhuj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Dabeli, Street Food, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Dabeli Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300017,
+    "name": "Khavda Sweet House",
+    "latitude": 23.239211,
+    "longitude": 69.661422,
+    "address": "Main Bazaar, Bhuj",
+    "area": "Bhuj",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Sweets",
+      "Gulab Pak",
+      "Desserts"
+    ],
+    "phones": [
+      "020 692203"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kutchi Craft Thali and Original Kutchi Dabeli were absolute highlights.",
+      "Authentic taste of Bhuj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhuj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Gulab Pak, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300018,
+    "name": "Green Hotel Dining",
+    "latitude": 23.223184,
+    "longitude": 69.66764,
+    "address": "Shroff Bazaar, Bhuj",
+    "area": "Bhuj",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Kutchi Thali",
+      "Gujarati"
+    ],
+    "phones": [
+      "070 596467"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ringan No Oro and Kutchi Craft Thali were absolute highlights.",
+      "Authentic taste of Bhuj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhuj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kutchi Thali, Gujarati and warm hospitality.",
+    "popular_dishes": "Chef's Special Kutchi Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300019,
+    "name": "Prince Hotel Restaurant",
+    "latitude": 23.24979,
+    "longitude": 69.647015,
+    "address": "Station Road, Bhuj",
+    "area": "Bhuj",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Punjabi",
+      "North Indian"
+    ],
+    "phones": [
+      "069 640677"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Original Kutchi Dabeli and Mesub Sweet were absolute highlights.",
+      "Authentic taste of Bhuj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhuj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Punjabi, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300020,
+    "name": "Heritage Kutch Kitchen",
+    "latitude": 23.245345,
+    "longitude": 69.654592,
+    "address": "Near Aina Mahal, Bhuj",
+    "area": "Bhuj",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Local",
+      "Kutchi",
+      "Veg"
+    ],
+    "phones": [
+      "040 674919"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kutchi Craft Thali and Ringan No Oro were absolute highlights.",
+      "Authentic taste of Bhuj. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhuj. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Local, Kutchi, Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Local Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 974369,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 23.235744,
+    "longitude": 69.64404,
+    "address": "Central Promenade, Bhuj",
+    "area": "Central Promenade",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Bhuj! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 912313,
+    "name": "Bhuj Coffee House & Bistro",
+    "latitude": 23.244357,
+    "longitude": 69.640382,
+    "address": "Mall Road Corridor, Bhuj",
+    "area": "Mall Road Corridor",
+    "city": "Bhuj",
+    "region": "Kutch Heritage District",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Bhuj. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

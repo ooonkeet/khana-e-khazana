@@ -1,0 +1,217 @@
+[
+  {
+    "id": 600041,
+    "name": "Godhra Guj Thali House",
+    "latitude": 22.77753,
+    "longitude": 73.631876,
+    "address": "Station Road, Godhra",
+    "area": "Godhra",
+    "city": "Godhra",
+    "region": "Central Gujarat Gateway",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Gujarati Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "085 205217"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Desi Guj Thali and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Godhra. Great service and warm atmosphere.",
+      "Must-visit food landmark in Godhra. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Gujarati Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600042,
+    "name": "Kanelav Lake View Cafe",
+    "latitude": 22.761038,
+    "longitude": 73.632056,
+    "address": "Lake Promenade, Godhra",
+    "area": "Godhra",
+    "city": "Godhra",
+    "region": "Central Gujarat Gateway",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Fast Food"
+    ],
+    "phones": [
+      "089 130326"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Desi Guj Thali and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Godhra. Great service and warm atmosphere.",
+      "Must-visit food landmark in Godhra. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600043,
+    "name": "Panchmahal Sweets & Fafda",
+    "latitude": 22.782192,
+    "longitude": 73.622595,
+    "address": "Main Bazaar, Godhra",
+    "area": "Godhra",
+    "city": "Godhra",
+    "region": "Central Gujarat Gateway",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Fafda",
+      "Jalebi"
+    ],
+    "phones": [
+      "094 512192"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Godhra Fafda Jalebi and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Godhra. Great service and warm atmosphere.",
+      "Must-visit food landmark in Godhra. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fafda, Jalebi and warm hospitality.",
+    "popular_dishes": "Chef's Special Fafda Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600044,
+    "name": "Hotel Land Mark Dining",
+    "latitude": 22.777124,
+    "longitude": 73.604943,
+    "address": "Bypass Road, Godhra",
+    "area": "Godhra",
+    "city": "Godhra",
+    "region": "Central Gujarat Gateway",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "052 937202"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Godhra Fafda Jalebi and Khaman Dhokla were absolute highlights.",
+      "Authentic taste of Godhra. Great service and warm atmosphere.",
+      "Must-visit food landmark in Godhra. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600045,
+    "name": "Godhra Pav Bhaji Center",
+    "latitude": 22.785271,
+    "longitude": 73.617873,
+    "address": "Chowk Bazaar, Godhra",
+    "area": "Godhra",
+    "city": "Godhra",
+    "region": "Central Gujarat Gateway",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Pav Bhaji",
+      "Street Food"
+    ],
+    "phones": [
+      "091 564772"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Desi Guj Thali and Pav Bhaji were absolute highlights.",
+      "Authentic taste of Godhra. Great service and warm atmosphere.",
+      "Must-visit food landmark in Godhra. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pav Bhaji, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Pav Bhaji Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

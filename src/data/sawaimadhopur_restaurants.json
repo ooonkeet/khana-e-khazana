@@ -1,0 +1,307 @@
+[
+  {
+    "id": 500056,
+    "name": "Ranthambore Tiger Safari Lodge Dining",
+    "latitude": 26.009044,
+    "longitude": 76.334496,
+    "address": "Ranthambore Road, Sawaimadhopur",
+    "area": "Sawaimadhopur",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 800,
+    "price_tier": "₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Laal Maas",
+      "Rajasthani",
+      "Fine Dining"
+    ],
+    "phones": [
+      "065 937663"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rajasthani Ker Sangri and Rajasthani Ker Sangri were absolute highlights.",
+      "Authentic taste of Sawaimadhopur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sawaimadhopur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Laal Maas, Rajasthani, Fine Dining and warm hospitality.",
+    "popular_dishes": "Chef's Special Laal Maas Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500057,
+    "name": "Shree Ganesha Pure Veg Dhaba",
+    "latitude": 26.006474,
+    "longitude": 76.344495,
+    "address": "Station Road, Sawaimadhopur",
+    "area": "Sawaimadhopur",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Rajasthani Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "084 192833"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Junglee Mutton and Rajasthani Ker Sangri were absolute highlights.",
+      "Authentic taste of Sawaimadhopur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sawaimadhopur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rajasthani Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Rajasthani Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500058,
+    "name": "The Oberoi Vanyavilas Dining",
+    "latitude": 25.984098,
+    "longitude": 76.33683,
+    "address": "Ranthambore Road, Sawaimadhopur",
+    "area": "Sawaimadhopur",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Royal Rajasthani",
+      "Global"
+    ],
+    "phones": [
+      "084 483456"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rajasthani Ker Sangri and Ranthambore Laal Maas were absolute highlights.",
+      "Authentic taste of Sawaimadhopur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sawaimadhopur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Royal Rajasthani, Global and warm hospitality.",
+    "popular_dishes": "Chef's Special Royal Rajasthani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500059,
+    "name": "Ranthambore Heritage Kitchen",
+    "latitude": 25.997568,
+    "longitude": 76.366285,
+    "address": "Ranthambore Fort Base, Sawaimadhopur",
+    "area": "Sawaimadhopur",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "North Indian",
+      "Non-Veg"
+    ],
+    "phones": [
+      "073 562939"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Junglee Mutton and Ranthambore Laal Maas were absolute highlights.",
+      "Authentic taste of Sawaimadhopur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sawaimadhopur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Indian, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500060,
+    "name": "Chowki Dhani Style Rajasthani Thali",
+    "latitude": 26.006826,
+    "longitude": 76.333997,
+    "address": "Bypass Road, Sawaimadhopur",
+    "area": "Sawaimadhopur",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Rajasthani Thali"
+    ],
+    "phones": [
+      "070 709333"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gatte Ki Sabji and Junglee Mutton were absolute highlights.",
+      "Authentic taste of Sawaimadhopur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sawaimadhopur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Rajasthani Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Rajasthani Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 970989,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 26.008051,
+    "longitude": 76.3287,
+    "address": "Central Promenade, Sawaimadhopur",
+    "area": "Central Promenade",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Sawaimadhopur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 972675,
+    "name": "Sawaimadhopur Coffee House & Bistro",
+    "latitude": 26.013137,
+    "longitude": 76.333176,
+    "address": "Mall Road Corridor, Sawaimadhopur",
+    "area": "Mall Road Corridor",
+    "city": "Sawaimadhopur",
+    "region": "Ranthambore Tiger Sanctuary",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Sawaimadhopur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

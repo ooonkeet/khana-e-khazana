@@ -1,0 +1,218 @@
+[
+  {
+    "id": 600016,
+    "name": "Khajjiar Pine View Cafe",
+    "latitude": 32.54225,
+    "longitude": 75.985027,
+    "address": "Khajjiar Meadow, Dalhousie",
+    "area": "Dalhousie",
+    "city": "Dalhousie",
+    "region": "Himachal Colonial Hill Crown",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Himachali",
+      "Cafe",
+      "Snacks"
+    ],
+    "phones": [
+      "085 172813"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hot Chocolate and Khajjiar Siddu & Soup were absolute highlights.",
+      "Authentic taste of Dalhousie. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dalhousie. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Himachali, Cafe, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Himachali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600017,
+    "name": "Gandhi Chowk Heritage Bakery",
+    "latitude": 32.552751,
+    "longitude": 75.968788,
+    "address": "Mall Road, Dalhousie",
+    "area": "Dalhousie",
+    "city": "Dalhousie",
+    "region": "Himachal Colonial Hill Crown",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Bakery",
+      "Plum Cake"
+    ],
+    "phones": [
+      "083 271107"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Dham and Hot Chocolate were absolute highlights.",
+      "Authentic taste of Dalhousie. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dalhousie. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bakery, Plum Cake and warm hospitality.",
+    "popular_dishes": "Chef's Special Bakery Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600018,
+    "name": "Subhash Chowk Pure Veg Dhaba",
+    "latitude": 32.53178,
+    "longitude": 75.980319,
+    "address": "Subhash Chowk, Dalhousie",
+    "area": "Dalhousie",
+    "city": "Dalhousie",
+    "region": "Himachal Colonial Hill Crown",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "North Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "073 188653"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Dham and Himachali Dham were absolute highlights.",
+      "Authentic taste of Dalhousie. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dalhousie. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600019,
+    "name": "Panchpula Waterfall Retreat",
+    "latitude": 32.520958,
+    "longitude": 75.987769,
+    "address": "Panchpula, Dalhousie",
+    "area": "Dalhousie",
+    "city": "Dalhousie",
+    "region": "Himachal Colonial Hill Crown",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Fast Food",
+      "Maggi Cafe"
+    ],
+    "phones": [
+      "056 281846"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tandoori Snacks and Tandoori Snacks were absolute highlights.",
+      "Authentic taste of Dalhousie. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dalhousie. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, Maggi Cafe and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600020,
+    "name": "Grand View Hotel Dining",
+    "latitude": 32.547368,
+    "longitude": 75.969967,
+    "address": "Near Bus Stand, Dalhousie",
+    "area": "Dalhousie",
+    "city": "Dalhousie",
+    "region": "Himachal Colonial Hill Crown",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Fine Dining",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "051 154192"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khajjiar Siddu & Soup and Himachali Dham were absolute highlights.",
+      "Authentic taste of Dalhousie. Great service and warm atmosphere.",
+      "Must-visit food landmark in Dalhousie. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

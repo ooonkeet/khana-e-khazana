@@ -1,0 +1,307 @@
+[
+  {
+    "id": 500066,
+    "name": "Kasaragod Biryani House",
+    "latitude": 12.52172,
+    "longitude": 74.968183,
+    "address": "MG Road, Kasaragod",
+    "area": "Kasaragod",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Malabar Biryani",
+      "Legendary"
+    ],
+    "phones": [
+      "067 868976"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bekal Coastal Fish Curry and Kallummakkaya Fry were absolute highlights.",
+      "Authentic taste of Kasaragod. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasaragod. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Malabar Biryani, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Malabar Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500067,
+    "name": "Bekal Fort Beach Shack",
+    "latitude": 12.506734,
+    "longitude": 74.974405,
+    "address": "Bekal Fort Promenade, Kasaragod",
+    "area": "Kasaragod",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Fish Curry"
+    ],
+    "phones": [
+      "060 746385"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kallummakkaya Fry and Kasaragod Malabar Biryani were absolute highlights.",
+      "Authentic taste of Kasaragod. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasaragod. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Fish Curry and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500068,
+    "name": "Ananthapura Temple Veg Canteen",
+    "latitude": 12.526323,
+    "longitude": 75.004796,
+    "address": "Lake Temple Road, Kasaragod",
+    "area": "Kasaragod",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Kerala Sadhya",
+      "Pure Veg"
+    ],
+    "phones": [
+      "055 106532"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kasaragod Malabar Biryani and Kallummakkaya Fry were absolute highlights.",
+      "Authentic taste of Kasaragod. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasaragod. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kerala Sadhya, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Kerala Sadhya Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500069,
+    "name": "Hotel City Tower Dining",
+    "latitude": 12.520932,
+    "longitude": 75.002461,
+    "address": "Press Club Junction, Kasaragod",
+    "area": "Kasaragod",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "088 869292"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kasaragod Malabar Biryani and Pathiri with Chicken Curry were absolute highlights.",
+      "Authentic taste of Kasaragod. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasaragod. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500070,
+    "name": "Pathiri & Chicken Corner",
+    "latitude": 12.498435,
+    "longitude": 74.966984,
+    "address": "Old Bus Stand, Kasaragod",
+    "area": "Kasaragod",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Malabar Snacks",
+      "Pathiri"
+    ],
+    "phones": [
+      "067 459629"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kallummakkaya Fry and Bekal Coastal Fish Curry were absolute highlights.",
+      "Authentic taste of Kasaragod. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasaragod. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Malabar Snacks, Pathiri and warm hospitality.",
+    "popular_dishes": "Chef's Special Malabar Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 907793,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 12.516479,
+    "longitude": 74.969213,
+    "address": "Central Promenade, Kasaragod",
+    "area": "Central Promenade",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Kasaragod! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 913373,
+    "name": "Kasaragod Coffee House & Bistro",
+    "latitude": 12.506859,
+    "longitude": 74.978268,
+    "address": "Mall Road Corridor, Kasaragod",
+    "area": "Mall Road Corridor",
+    "city": "Kasaragod",
+    "region": "North Malabar Fort Coast",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Kasaragod. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

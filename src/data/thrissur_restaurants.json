@@ -1,0 +1,222 @@
+[
+  {
+    "id": 200042,
+    "name": "Ming Palace & Malabar Hotel",
+    "latitude": 10.530789,
+    "longitude": 76.201062,
+    "address": "Swaraj Round, Thrissur",
+    "area": "Thrissur",
+    "city": "Thrissur",
+    "region": "Central Kerala",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Kerala",
+      "Biryani",
+      "Chinese"
+    ],
+    "phones": [
+      "087 173880"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Vellayappam with Stew and Thrissur Halwa were absolute highlights.",
+      "Authentic taste of Thrissur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thrissur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kerala, Biryani, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Kerala Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200043,
+    "name": "Akshaya Pure Veg",
+    "latitude": 10.527128,
+    "longitude": 76.199101,
+    "address": "MG Road, Thrissur",
+    "area": "Thrissur",
+    "city": "Thrissur",
+    "region": "Central Kerala",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg",
+      "Sadhya"
+    ],
+    "phones": [
+      "047 951862"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Porotta & Beef Roast and Porotta & Beef Roast were absolute highlights.",
+      "Authentic taste of Thrissur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thrissur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Pure Veg, Sadhya and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200044,
+    "name": "Cactus Cafe & Lounge",
+    "latitude": 10.51151,
+    "longitude": 76.229873,
+    "address": "East Fort, Thrissur",
+    "area": "Thrissur",
+    "city": "Thrissur",
+    "region": "Central Kerala",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Cafe",
+      "Continental",
+      "Desserts"
+    ],
+    "phones": [
+      "080 568937"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Thrissur Sadhya and Thrissur Sadhya were absolute highlights.",
+      "Authentic taste of Thrissur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thrissur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Continental, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200045,
+    "name": "Hotel Mapash",
+    "latitude": 10.511864,
+    "longitude": 76.204679,
+    "address": "Near Railway Station, Thrissur",
+    "area": "Thrissur",
+    "city": "Thrissur",
+    "region": "Central Kerala",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Non-Veg",
+      "Seafood",
+      "Kerala"
+    ],
+    "phones": [
+      "082 500129"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Thrissur Sadhya and Thrissur Sadhya were absolute highlights.",
+      "Authentic taste of Thrissur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thrissur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Non-Veg, Seafood, Kerala and warm hospitality.",
+    "popular_dishes": "Chef's Special Non-Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200046,
+    "name": "Porotta & Beef Corner",
+    "latitude": 10.525564,
+    "longitude": 76.198856,
+    "address": "Round West, Thrissur",
+    "area": "Thrissur",
+    "city": "Thrissur",
+    "region": "Central Kerala",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Street Food",
+      "Kerala",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 861575"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Porotta & Beef Roast and Fish Peera were absolute highlights.",
+      "Authentic taste of Thrissur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Thrissur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Street Food, Kerala, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

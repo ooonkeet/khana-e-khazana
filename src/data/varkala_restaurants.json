@@ -1,0 +1,222 @@
+[
+  {
+    "id": 200047,
+    "name": "Clafouti Restaurant & Bakery",
+    "latitude": 8.755006,
+    "longitude": 76.709303,
+    "address": "North Cliff, Varkala",
+    "area": "Varkala",
+    "city": "Varkala",
+    "region": "Coastal South Kerala",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Continental",
+      "Bakery"
+    ],
+    "phones": [
+      "058 341699"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kerala Fish Curry and Kerala Fish Curry were absolute highlights.",
+      "Authentic taste of Varkala. Great service and warm atmosphere.",
+      "Must-visit food landmark in Varkala. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Continental, Bakery and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200048,
+    "name": "Abhiba Organic Cafe",
+    "latitude": 8.751438,
+    "longitude": 76.710655,
+    "address": "Helipad Cliff, Varkala",
+    "area": "Varkala",
+    "city": "Varkala",
+    "region": "Coastal South Kerala",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Vegan",
+      "Healthy",
+      "Cafe"
+    ],
+    "phones": [
+      "077 690649"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Vegan Buddha Bowls and Vegan Buddha Bowls were absolute highlights.",
+      "Authentic taste of Varkala. Great service and warm atmosphere.",
+      "Must-visit food landmark in Varkala. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Vegan, Healthy, Cafe and warm hospitality.",
+    "popular_dishes": "Chef's Special Vegan Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200049,
+    "name": "Darjeeling Cafe Varkala",
+    "latitude": 8.741941,
+    "longitude": 76.709371,
+    "address": "North Cliff Beach, Varkala",
+    "area": "Varkala",
+    "city": "Varkala",
+    "region": "Coastal South Kerala",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Italian",
+      "Seafood"
+    ],
+    "phones": [
+      "041 377802"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Vegan Buddha Bowls and Ocean Seafood Grills were absolute highlights.",
+      "Authentic taste of Varkala. Great service and warm atmosphere.",
+      "Must-visit food landmark in Varkala. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Italian, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200050,
+    "name": "God's Own Country Kitchen",
+    "latitude": 8.733397,
+    "longitude": 76.731286,
+    "address": "Janardhanaswamy Temple Road, Varkala",
+    "area": "Varkala",
+    "city": "Varkala",
+    "region": "Coastal South Kerala",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Kerala",
+      "Thali",
+      "Seafood"
+    ],
+    "phones": [
+      "092 246452"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kerala Fish Curry and Banana Pancake were absolute highlights.",
+      "Authentic taste of Varkala. Great service and warm atmosphere.",
+      "Must-visit food landmark in Varkala. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kerala, Thali, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Kerala Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200051,
+    "name": "Sunset Grill & Brew",
+    "latitude": 8.737208,
+    "longitude": 76.731605,
+    "address": "South Cliff, Varkala",
+    "area": "Varkala",
+    "city": "Varkala",
+    "region": "Coastal South Kerala",
+    "cost": 700,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Bar",
+      "Grill",
+      "Seafood"
+    ],
+    "phones": [
+      "099 730583"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Banana Pancake and Kerala Fish Curry were absolute highlights.",
+      "Authentic taste of Varkala. Great service and warm atmosphere.",
+      "Must-visit food landmark in Varkala. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Bar, Grill, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Bar Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

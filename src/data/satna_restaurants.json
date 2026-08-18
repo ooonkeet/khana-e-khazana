@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600036,
+    "name": "Maihar Devi Pure Veg Bhojanalaya",
+    "latitude": 24.599404,
+    "longitude": 80.842187,
+    "address": "Maihar Road, Satna",
+    "area": "Satna",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Pure Veg",
+      "Bundelkhandi"
+    ],
+    "phones": [
+      "093 206091"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khoya Sweets and Dal Baati were absolute highlights.",
+      "Authentic taste of Satna. Great service and warm atmosphere.",
+      "Must-visit food landmark in Satna. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, Bundelkhandi and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600037,
+    "name": "Chitrakoot Ghats Sweets & Rabdi",
+    "latitude": 24.612312,
+    "longitude": 80.839718,
+    "address": "Chitrakoot Highway, Satna",
+    "area": "Satna",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Rabdi",
+      "Sweets"
+    ],
+    "phones": [
+      "081 221300"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dal Baati and Satna Samosa Jalebi were absolute highlights.",
+      "Authentic taste of Satna. Great service and warm atmosphere.",
+      "Must-visit food landmark in Satna. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rabdi, Sweets and warm hospitality.",
+    "popular_dishes": "Chef's Special Rabdi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600038,
+    "name": "Satna Samosa Junction",
+    "latitude": 24.586657,
+    "longitude": 80.821995,
+    "address": "Civil Lines, Satna",
+    "area": "Satna",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Samosa",
+      "Street Food"
+    ],
+    "phones": [
+      "077 393800"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bundelkhandi Thali and Chitrakoot Rabdi were absolute highlights.",
+      "Authentic taste of Satna. Great service and warm atmosphere.",
+      "Must-visit food landmark in Satna. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Samosa, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Samosa Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600039,
+    "name": "Hotel Park International",
+    "latitude": 24.605001,
+    "longitude": 80.820856,
+    "address": "Station Road, Satna",
+    "area": "Satna",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "068 190603"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dal Baati and Dal Baati were absolute highlights.",
+      "Authentic taste of Satna. Great service and warm atmosphere.",
+      "Must-visit food landmark in Satna. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600040,
+    "name": "Bharhut Dhaba & Sweets",
+    "latitude": 24.588656,
+    "longitude": 80.842606,
+    "address": "National Highway, Satna",
+    "area": "Satna",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Punjabi",
+      "North Indian"
+    ],
+    "phones": [
+      "094 864217"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dal Baati and Dal Baati were absolute highlights.",
+      "Authentic taste of Satna. Great service and warm atmosphere.",
+      "Must-visit food landmark in Satna. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Punjabi, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 967949,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 24.590028,
+    "longitude": 80.833276,
+    "address": "Central Promenade, Satna",
+    "area": "Central Promenade",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Satna! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 936981,
+    "name": "Satna Coffee House & Bistro",
+    "latitude": 24.598992,
+    "longitude": 80.842228,
+    "address": "Mall Road Corridor, Satna",
+    "area": "Mall Road Corridor",
+    "city": "Satna",
+    "region": "MP Sacred Chitrakoot Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Satna. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

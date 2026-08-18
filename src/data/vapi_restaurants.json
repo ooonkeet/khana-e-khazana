@@ -1,0 +1,309 @@
+[
+  {
+    "id": 300026,
+    "name": "Daman Sunba Beach Shack",
+    "latitude": 20.371353,
+    "longitude": 72.92263,
+    "address": "Devka Beach Road, Daman/Vapi",
+    "area": "Daman/Vapi",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Bar",
+      "Coastal"
+    ],
+    "phones": [
+      "064 641628"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chicken Farcha and Daman Seafood Platter were absolute highlights.",
+      "Authentic taste of Vapi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Vapi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Bar, Coastal and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300027,
+    "name": "Parsi Dhaba",
+    "latitude": 20.379943,
+    "longitude": 72.920917,
+    "address": "NH48 Highway, Vapi",
+    "area": "Vapi",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Parsi",
+      "Non-Veg",
+      "Gujarati"
+    ],
+    "phones": [
+      "081 919414"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Coastal Parsi Fish Curry and Chicken Farcha were absolute highlights.",
+      "Authentic taste of Vapi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Vapi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Parsi, Non-Veg, Gujarati and warm hospitality.",
+    "popular_dishes": "Chef's Special Parsi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300028,
+    "name": "Hotel Apex Dining",
+    "latitude": 20.407957,
+    "longitude": 72.923982,
+    "address": "Char Rasta, Vapi",
+    "area": "Vapi",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "078 860285"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Coastal Parsi Fish Curry and Daman Seafood Platter were absolute highlights.",
+      "Authentic taste of Vapi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Vapi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300029,
+    "name": "Vapi Khau Gali",
+    "latitude": 20.398159,
+    "longitude": 72.912517,
+    "address": "Koparli Road, Vapi",
+    "area": "Vapi",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Street Food",
+      "Chinese"
+    ],
+    "phones": [
+      "081 237195"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Guxta Grill and Guxta Grill were absolute highlights.",
+      "Authentic taste of Vapi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Vapi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300030,
+    "name": "Garden City Restaurant",
+    "latitude": 20.391129,
+    "longitude": 72.894046,
+    "address": "GIDC Phase 1, Vapi",
+    "area": "Vapi",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.2,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian"
+    ],
+    "phones": [
+      "038 761631"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Daman Seafood Platter and Daman Seafood Platter were absolute highlights.",
+      "Authentic taste of Vapi. Great service and warm atmosphere.",
+      "Must-visit food landmark in Vapi. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 962608,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 20.370492,
+    "longitude": 72.928512,
+    "address": "Central Promenade, Vapi",
+    "area": "Central Promenade",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Vapi! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 954863,
+    "name": "Vapi Coffee House & Bistro",
+    "latitude": 20.36089,
+    "longitude": 72.933385,
+    "address": "Mall Road Corridor, Vapi",
+    "area": "Mall Road Corridor",
+    "city": "Vapi",
+    "region": "South Gujarat Coastal Border",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Vapi. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

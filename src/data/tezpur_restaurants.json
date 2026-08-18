@@ -1,0 +1,218 @@
+[
+  {
+    "id": 600091,
+    "name": "Agnigarh View Heritage Dining",
+    "latitude": 26.6365,
+    "longitude": 92.788787,
+    "address": "Agnigarh Hill Road, Tezpur",
+    "area": "Tezpur",
+    "city": "Tezpur",
+    "region": "Assam Cultural Seat",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Assamese Thali",
+      "Duck Roast"
+    ],
+    "phones": [
+      "066 343971"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Assam Tea and Assamese Duck Roast with Joha Rice were absolute highlights.",
+      "Authentic taste of Tezpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tezpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Assamese Thali, Duck Roast and warm hospitality.",
+    "popular_dishes": "Chef's Special Assamese Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600092,
+    "name": "Kolia Bhomora Riverfront Cafe",
+    "latitude": 26.646628,
+    "longitude": 92.787161,
+    "address": "Bhomora Bridge Base, Tezpur",
+    "area": "Tezpur",
+    "city": "Tezpur",
+    "region": "Assam Cultural Seat",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Fish Tenga"
+    ],
+    "phones": [
+      "076 725673"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Local Pitika and Assamese Duck Roast with Joha Rice were absolute highlights.",
+      "Authentic taste of Tezpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tezpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Fish Tenga and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600093,
+    "name": "Cole Park Lake Side Snacks",
+    "latitude": 26.644239,
+    "longitude": 92.780621,
+    "address": "Cole Park, Tezpur",
+    "area": "Tezpur",
+    "city": "Tezpur",
+    "region": "Assam Cultural Seat",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Snacks",
+      "Tea",
+      "Pitha"
+    ],
+    "phones": [
+      "067 348547"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tezpur Pitha & Laru and Tezpur Pitha & Laru were absolute highlights.",
+      "Authentic taste of Tezpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tezpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Snacks, Tea, Pitha and warm hospitality.",
+    "popular_dishes": "Chef's Special Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600094,
+    "name": "Hotel KRC Palace Dining",
+    "latitude": 26.64754,
+    "longitude": 92.803723,
+    "address": "Main Road, Tezpur",
+    "area": "Tezpur",
+    "city": "Tezpur",
+    "region": "Assam Cultural Seat",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "077 778671"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fish Tenga and Fish Tenga were absolute highlights.",
+      "Authentic taste of Tezpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tezpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600095,
+    "name": "Tezpur Sweets Corner",
+    "latitude": 26.65047,
+    "longitude": 92.79346,
+    "address": "Central Market, Tezpur",
+    "area": "Tezpur",
+    "city": "Tezpur",
+    "region": "Assam Cultural Seat",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Sweets",
+      "Desserts"
+    ],
+    "phones": [
+      "094 620277"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Local Pitika and Assam Tea were absolute highlights.",
+      "Authentic taste of Tezpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tezpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

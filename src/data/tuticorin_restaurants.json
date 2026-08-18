@@ -1,0 +1,308 @@
+[
+  {
+    "id": 600056,
+    "name": "Gnanam Sweets Thoothukudi Macaroons",
+    "latitude": 8.777677,
+    "longitude": 78.127106,
+    "address": "VE Road, Tuticorin",
+    "area": "Tuticorin",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Macaroons",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "078 597038"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottu Parotta and Famous Thoothukudi Macaroons were absolute highlights.",
+      "Authentic taste of Tuticorin. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tuticorin. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Macaroons, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Macaroons Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600057,
+    "name": "Pearl City Seafood Shack",
+    "latitude": 8.760434,
+    "longitude": 78.125794,
+    "address": "Roche Park Beach, Tuticorin",
+    "area": "Tuticorin",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Seafood",
+      "Fish Curry"
+    ],
+    "phones": [
+      "079 487958"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pearl City Fish Curry and Kottu Parotta were absolute highlights.",
+      "Authentic taste of Tuticorin. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tuticorin. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Fish Curry and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600058,
+    "name": "Basilica Pure Veg Dining",
+    "latitude": 8.781902,
+    "longitude": 78.147384,
+    "address": "Church Road, Tuticorin",
+    "area": "Tuticorin",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "093 106037"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Thoothukudi Macaroons and Kottu Parotta were absolute highlights.",
+      "Authentic taste of Tuticorin. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tuticorin. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600059,
+    "name": "Hotel Sathya Park Dining",
+    "latitude": 8.783291,
+    "longitude": 78.119425,
+    "address": "Palayamkottai Road, Tuticorin",
+    "area": "Tuticorin",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "065 831487"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pearl City Fish Curry and Famous Thoothukudi Macaroons were absolute highlights.",
+      "Authentic taste of Tuticorin. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tuticorin. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600060,
+    "name": "Tuticorin Parotta Corner",
+    "latitude": 8.773995,
+    "longitude": 78.146185,
+    "address": "Old Bus Stand, Tuticorin",
+    "area": "Tuticorin",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Parotta",
+      "Mutton Chukka"
+    ],
+    "phones": [
+      "064 555613"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottu Parotta and Pearl City Fish Curry were absolute highlights.",
+      "Authentic taste of Tuticorin. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tuticorin. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Parotta, Mutton Chukka and warm hospitality.",
+    "popular_dishes": "Chef's Special Parotta Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 945668,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 8.773308,
+    "longitude": 78.119757,
+    "address": "Central Promenade, Tuticorin",
+    "area": "Central Promenade",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Tuticorin! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 997032,
+    "name": "Tuticorin Coffee House & Bistro",
+    "latitude": 8.764254,
+    "longitude": 78.115187,
+    "address": "Mall Road Corridor, Tuticorin",
+    "area": "Mall Road Corridor",
+    "city": "Tuticorin",
+    "region": "Tamil Nadu Pearl City Port",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Tuticorin. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "id": 200107,
+    "name": "Rajahmundry Rose Milk House",
+    "latitude": 17.002214,
+    "longitude": 81.793289,
+    "address": "Kotipalli Bus Stand, Rajahmundry",
+    "area": "Rajahmundry",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Desserts",
+      "Beverages",
+      "Legendary"
+    ],
+    "phones": [
+      "071 698850"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Godavari Fish Pulusu and Banana Leaf Thali were absolute highlights.",
+      "Authentic taste of Rajahmundry. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rajahmundry. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Desserts, Beverages, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Desserts Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200108,
+    "name": "Godavari Ruchulu Seafood",
+    "latitude": 16.97192,
+    "longitude": 81.780409,
+    "address": "Pushkar Ghat Road, Rajahmundry",
+    "area": "Rajahmundry",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Andhra",
+      "Fish Pulusu"
+    ],
+    "phones": [
+      "046 467357"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Banana Leaf Thali and Rajahmundry Rose Milk were absolute highlights.",
+      "Authentic taste of Rajahmundry. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rajahmundry. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Andhra, Fish Pulusu and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200109,
+    "name": "Sri Saravana Bhavan",
+    "latitude": 16.972729,
+    "longitude": 81.783786,
+    "address": "Danavaipeta, Rajahmundry",
+    "area": "Rajahmundry",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian"
+    ],
+    "phones": [
+      "066 781137"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Godavari Prawn Fry and Banana Leaf Thali were absolute highlights.",
+      "Authentic taste of Rajahmundry. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rajahmundry. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200110,
+    "name": "River Bay Resort Restaurant",
+    "latitude": 16.988927,
+    "longitude": 81.791866,
+    "address": "Godavari River Road, Rajahmundry",
+    "area": "Rajahmundry",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 700,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Fine Dining",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "086 893001"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rajahmundry Rose Milk and Godavari Prawn Fry were absolute highlights.",
+      "Authentic taste of Rajahmundry. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rajahmundry. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200111,
+    "name": "Kaka Mess Non-Veg",
+    "latitude": 17.005823,
+    "longitude": 81.785868,
+    "address": "Main Bazaar, Rajahmundry",
+    "area": "Rajahmundry",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Andhra",
+      "Biryani",
+      "Mutton"
+    ],
+    "phones": [
+      "064 946540"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Banana Leaf Thali and Godavari Fish Pulusu were absolute highlights.",
+      "Authentic taste of Rajahmundry. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rajahmundry. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Andhra, Biryani, Mutton and warm hospitality.",
+    "popular_dishes": "Chef's Special Andhra Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 967309,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 16.993285,
+    "longitude": 81.783789,
+    "address": "Central Promenade, Rajahmundry",
+    "area": "Central Promenade",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Rajahmundry! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 911919,
+    "name": "Rajahmundry Coffee House & Bistro",
+    "latitude": 17.001544,
+    "longitude": 81.781161,
+    "address": "Mall Road Corridor, Rajahmundry",
+    "area": "Mall Road Corridor",
+    "city": "Rajahmundry",
+    "region": "Godavari Cultural Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Rajahmundry. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

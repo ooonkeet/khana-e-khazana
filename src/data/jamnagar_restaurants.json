@@ -1,0 +1,308 @@
+[
+  {
+    "id": 300006,
+    "name": "H.B. Kachoriwala",
+    "latitude": 22.484768,
+    "longitude": 70.050593,
+    "address": "Darbar Gadh, Jamnagar",
+    "area": "Jamnagar",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Kachori",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "028 123528"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rabdi and Kathiyawadi Undhiyu were absolute highlights.",
+      "Authentic taste of Jamnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jamnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kachori, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Kachori Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300007,
+    "name": "Lakhota Lake Food Court",
+    "latitude": 22.453411,
+    "longitude": 70.061185,
+    "address": "Lakhota Lake Promenade, Jamnagar",
+    "area": "Jamnagar",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Street Food",
+      "Fast Food"
+    ],
+    "phones": [
+      "073 656368"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gathiya and Rabdi were absolute highlights.",
+      "Authentic taste of Jamnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jamnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300008,
+    "name": "Swati Gujarati Thali",
+    "latitude": 22.464802,
+    "longitude": 70.046565,
+    "address": "Summair Club Road, Jamnagar",
+    "area": "Jamnagar",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Gujarati Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "038 641062"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Undhiyu and Gathiya were absolute highlights.",
+      "Authentic taste of Jamnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jamnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Gujarati Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300009,
+    "name": "Hotel President Dining",
+    "latitude": 22.481536,
+    "longitude": 70.051374,
+    "address": "Indira Marg, Jamnagar",
+    "area": "Jamnagar",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 550,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "047 709320"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jamnagari Dry Fruit Kachori and Jamnagari Dry Fruit Kachori were absolute highlights.",
+      "Authentic taste of Jamnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jamnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300010,
+    "name": "Bharat Gathiya House",
+    "latitude": 22.473899,
+    "longitude": 70.060854,
+    "address": "Bedi Gate, Jamnagar",
+    "area": "Jamnagar",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Street Food",
+      "Snacks"
+    ],
+    "phones": [
+      "036 405458"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Undhiyu and Kathiyawadi Undhiyu were absolute highlights.",
+      "Authentic taste of Jamnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Jamnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 979782,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 22.487526,
+    "longitude": 70.057787,
+    "address": "Central Promenade, Jamnagar",
+    "area": "Central Promenade",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Jamnagar! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 900910,
+    "name": "Jamnagar Coffee House & Bistro",
+    "latitude": 22.495283,
+    "longitude": 70.050996,
+    "address": "Mall Road Corridor, Jamnagar",
+    "area": "Mall Road Corridor",
+    "city": "Jamnagar",
+    "region": "Saurashtra Coast",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Jamnagar. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": 300021,
+    "name": "Amul Food Plaza",
+    "latitude": 22.568423,
+    "longitude": 72.925632,
+    "address": "Amul Dairy Road, Anand",
+    "area": "Anand",
+    "city": "Anand",
+    "region": "Milk Capital Charotar",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Fast Food",
+      "Ice Cream",
+      "Dairy"
+    ],
+    "phones": [
+      "056 980726"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Amul Butter Cheese Dosa and Cheese Butter Masala were absolute highlights.",
+      "Authentic taste of Anand. Great service and warm atmosphere.",
+      "Must-visit food landmark in Anand. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, Ice Cream, Dairy and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300022,
+    "name": "V.V. Nagar Student Adda",
+    "latitude": 22.568406,
+    "longitude": 72.9219,
+    "address": "Vallabh Vidyanagar, Anand",
+    "area": "Anand",
+    "city": "Anand",
+    "region": "Milk Capital Charotar",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Pizza",
+      "Street Food"
+    ],
+    "phones": [
+      "055 196640"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Charotar Thali and Amul Ice Cream Sundae were absolute highlights.",
+      "Authentic taste of Anand. Great service and warm atmosphere.",
+      "Must-visit food landmark in Anand. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Pizza, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300023,
+    "name": "Purohit Thali House",
+    "latitude": 22.546566,
+    "longitude": 72.930243,
+    "address": "Station Road, Anand",
+    "area": "Anand",
+    "city": "Anand",
+    "region": "Milk Capital Charotar",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Gujarati Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "041 550784"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Cheese Butter Masala and Amul Ice Cream Sundae were absolute highlights.",
+      "Authentic taste of Anand. Great service and warm atmosphere.",
+      "Must-visit food landmark in Anand. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gujarati Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300024,
+    "name": "Bhaikaka Flavors",
+    "latitude": 22.5654,
+    "longitude": 72.91072,
+    "address": "Near Town Hall, Anand",
+    "area": "Anand",
+    "city": "Anand",
+    "region": "Milk Capital Charotar",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "082 349967"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Amul Butter Cheese Dosa and Amul Ice Cream Sundae were absolute highlights.",
+      "Authentic taste of Anand. Great service and warm atmosphere.",
+      "Must-visit food landmark in Anand. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300025,
+    "name": "Charotar Mess",
+    "latitude": 22.580712,
+    "longitude": 72.930186,
+    "address": "Ganesh Chokdi, Anand",
+    "area": "Anand",
+    "city": "Anand",
+    "region": "Milk Capital Charotar",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Local",
+      "Thali"
+    ],
+    "phones": [
+      "071 124188"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Charotar Thali and Cheese Butter Masala were absolute highlights.",
+      "Authentic taste of Anand. Great service and warm atmosphere.",
+      "Must-visit food landmark in Anand. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Local, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Local Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

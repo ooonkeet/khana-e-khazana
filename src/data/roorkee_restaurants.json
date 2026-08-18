@@ -1,0 +1,308 @@
+[
+  {
+    "id": 600001,
+    "name": "IIT Campus Food Street",
+    "latitude": 29.872837,
+    "longitude": 77.905204,
+    "address": "IIT Campus Road, Roorkee",
+    "area": "Roorkee",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Student Snacks",
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "073 240319"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gulab Jamun and Gulab Jamun were absolute highlights.",
+      "Authentic taste of Roorkee. Great service and warm atmosphere.",
+      "Must-visit food landmark in Roorkee. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Student Snacks, Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Student Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600002,
+    "name": "Solani Aqueduct Highway Dhaba",
+    "latitude": 29.843309,
+    "longitude": 77.878883,
+    "address": "Delhi Highway, Roorkee",
+    "area": "Roorkee",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Punjabi",
+      "Parathas"
+    ],
+    "phones": [
+      "097 835551"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gulab Jamun and Roorkee Highway Parathas were absolute highlights.",
+      "Authentic taste of Roorkee. Great service and warm atmosphere.",
+      "Must-visit food landmark in Roorkee. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Punjabi, Parathas and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600003,
+    "name": "Civil Lines Sweets & Chat",
+    "latitude": 29.859985,
+    "longitude": 77.883612,
+    "address": "Civil Lines, Roorkee",
+    "area": "Roorkee",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Sweets",
+      "Aloo Puri"
+    ],
+    "phones": [
+      "072 244218"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The IIT Campus Kebabs and Roorkee Highway Parathas were absolute highlights.",
+      "Authentic taste of Roorkee. Great service and warm atmosphere.",
+      "Must-visit food landmark in Roorkee. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Aloo Puri and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600004,
+    "name": "Hotel Center Point Dining",
+    "latitude": 29.848586,
+    "longitude": 77.905206,
+    "address": "Station Road, Roorkee",
+    "area": "Roorkee",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "077 517088"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The IIT Campus Kebabs and Chole Bhature were absolute highlights.",
+      "Authentic taste of Roorkee. Great service and warm atmosphere.",
+      "Must-visit food landmark in Roorkee. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600005,
+    "name": "Roorkee Kulfi & Shake Corner",
+    "latitude": 29.842157,
+    "longitude": 77.903784,
+    "address": "Main Bazaar, Roorkee",
+    "area": "Roorkee",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Desserts",
+      "Beverages"
+    ],
+    "phones": [
+      "070 776923"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Aloo Puri and Chole Bhature were absolute highlights.",
+      "Authentic taste of Roorkee. Great service and warm atmosphere.",
+      "Must-visit food landmark in Roorkee. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Desserts, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Desserts Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 929442,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 29.864386,
+    "longitude": 77.902513,
+    "address": "Central Promenade, Roorkee",
+    "area": "Central Promenade",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Roorkee! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 985280,
+    "name": "Roorkee Coffee House & Bistro",
+    "latitude": 29.860391,
+    "longitude": 77.899586,
+    "address": "Mall Road Corridor, Roorkee",
+    "area": "Mall Road Corridor",
+    "city": "Roorkee",
+    "region": "Uttarakhand IIT Gateway",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Roorkee. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

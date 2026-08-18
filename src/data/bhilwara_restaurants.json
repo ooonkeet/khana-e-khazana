@@ -1,0 +1,307 @@
+[
+  {
+    "id": 300071,
+    "name": "Bhilwara Hing Kachori",
+    "latitude": 25.356611,
+    "longitude": 74.623273,
+    "address": "Nagori Garden, Bhilwara",
+    "area": "Bhilwara",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kachori",
+      "Street Food"
+    ],
+    "phones": [
+      "052 758074"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bhilwara Kachori and Rabdi Ghevar were absolute highlights.",
+      "Authentic taste of Bhilwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kachori, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Kachori Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300072,
+    "name": "Mewar Thali House",
+    "latitude": 25.331261,
+    "longitude": 74.612343,
+    "address": "Chitrakoot Nagar, Bhilwara",
+    "area": "Bhilwara",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Rajasthani Thali",
+      "Mewari"
+    ],
+    "phones": [
+      "086 192451"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gatte Ki Sabji and Gatte Ki Sabji were absolute highlights.",
+      "Authentic taste of Bhilwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rajasthani Thali, Mewari and warm hospitality.",
+    "popular_dishes": "Chef's Special Rajasthani Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300073,
+    "name": "Hotel Ashoka Dining",
+    "latitude": 25.332462,
+    "longitude": 74.64998,
+    "address": "Bhopal Ganj, Bhilwara",
+    "area": "Bhilwara",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian"
+    ],
+    "phones": [
+      "062 111344"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gatte Ki Sabji and Bhilwara Kachori were absolute highlights.",
+      "Authentic taste of Bhilwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300074,
+    "name": "Love Garden Food Corner",
+    "latitude": 25.346505,
+    "longitude": 74.619909,
+    "address": "Love Garden Road, Bhilwara",
+    "area": "Bhilwara",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Fast Food",
+      "Chinese"
+    ],
+    "phones": [
+      "020 722962"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gatte Ki Sabji and Mewari Dal Baati were absolute highlights.",
+      "Authentic taste of Bhilwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300075,
+    "name": "Shree Sanwariya Bhojanalaya",
+    "latitude": 25.324179,
+    "longitude": 74.635272,
+    "address": "Station Road, Bhilwara",
+    "area": "Bhilwara",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "081 823937"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bhilwara Kachori and Rabdi Ghevar were absolute highlights.",
+      "Authentic taste of Bhilwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhilwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 916259,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 25.362106,
+    "longitude": 74.62227,
+    "address": "Central Promenade, Bhilwara",
+    "area": "Central Promenade",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Bhilwara! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 909418,
+    "name": "Bhilwara Coffee House & Bistro",
+    "latitude": 25.36092,
+    "longitude": 74.628766,
+    "address": "Mall Road Corridor, Bhilwara",
+    "area": "Mall Road Corridor",
+    "city": "Bhilwara",
+    "region": "Mewar Textile District",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Bhilwara. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

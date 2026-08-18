@@ -1,0 +1,309 @@
+[
+  {
+    "id": 400066,
+    "name": "Corn City Family Restaurant",
+    "latitude": 22.047912,
+    "longitude": 78.944415,
+    "address": "Collectorate Road, Chhindwara",
+    "area": "Chhindwara",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Corn Dishes",
+      "Malwa",
+      "Pure Veg"
+    ],
+    "phones": [
+      "071 445766"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhindwara Corn Delicacies and Corn Patties were absolute highlights.",
+      "Authentic taste of Chhindwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chhindwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Corn Dishes, Malwa, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Corn Dishes Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400067,
+    "name": "Patalkot Valley Kitchen",
+    "latitude": 22.071233,
+    "longitude": 78.939557,
+    "address": "Parasia Road, Chhindwara",
+    "area": "Chhindwara",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Tribal",
+      "Thali",
+      "Local"
+    ],
+    "phones": [
+      "069 667708"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhindwara Corn Delicacies and Bhutta Kees were absolute highlights.",
+      "Authentic taste of Chhindwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chhindwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Tribal, Thali, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Tribal Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400068,
+    "name": "Hotel Dev International",
+    "latitude": 22.042784,
+    "longitude": 78.920997,
+    "address": "Nagpur Road, Chhindwara",
+    "area": "Chhindwara",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "056 699000"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bhutta Kees and Bhutta Kees were absolute highlights.",
+      "Authentic taste of Chhindwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chhindwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400069,
+    "name": "Chhindwara Sweet Mart",
+    "latitude": 22.049875,
+    "longitude": 78.93947,
+    "address": "Main Bazaar, Chhindwara",
+    "area": "Chhindwara",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Sweets",
+      "Chaats"
+    ],
+    "phones": [
+      "068 284258"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhindwara Corn Delicacies and Tribal Malwa Thali were absolute highlights.",
+      "Authentic taste of Chhindwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chhindwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400070,
+    "name": "Bhutta Kees Corner",
+    "latitude": 22.056132,
+    "longitude": 78.921792,
+    "address": "Gandhi Ganj, Chhindwara",
+    "area": "Chhindwara",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 90,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Street Food",
+      "Corn Snacks"
+    ],
+    "phones": [
+      "054 143737"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Chhindwara Corn Delicacies and Chhindwara Corn Delicacies were absolute highlights.",
+      "Authentic taste of Chhindwara. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chhindwara. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Corn Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 913396,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 22.040428,
+    "longitude": 78.938414,
+    "address": "Central Promenade, Chhindwara",
+    "area": "Central Promenade",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Chhindwara! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 905686,
+    "name": "Chhindwara Coffee House & Bistro",
+    "latitude": 22.036234,
+    "longitude": 78.947577,
+    "address": "Mall Road Corridor, Chhindwara",
+    "area": "Mall Road Corridor",
+    "city": "Chhindwara",
+    "region": "Corn City Tribal Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Chhindwara. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

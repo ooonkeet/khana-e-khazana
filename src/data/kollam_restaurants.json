@@ -1,0 +1,221 @@
+[
+  {
+    "id": 200062,
+    "name": "Ramees Restaurant",
+    "latitude": 8.906478,
+    "longitude": 76.613306,
+    "address": "Chinnakada, Kollam",
+    "area": "Kollam",
+    "city": "Kollam",
+    "region": "Ashtamudi Lake Basin",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Kerala",
+      "Biryani",
+      "Seafood"
+    ],
+    "phones": [
+      "090 171759"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Quilon Fried Prawns and Quilon Fried Prawns were absolute highlights.",
+      "Authentic taste of Kollam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kollam. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kerala, Biryani, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Kerala Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200063,
+    "name": "Fayaz Hotel Seafood",
+    "latitude": 8.881478,
+    "longitude": 76.6248,
+    "address": "Beach Road, Kollam",
+    "area": "Kollam",
+    "city": "Kollam",
+    "region": "Ashtamudi Lake Basin",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Non-Veg",
+      "Fast Food"
+    ],
+    "phones": [
+      "074 751489"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kappa & Meen Curry and Kappa & Meen Curry were absolute highlights.",
+      "Authentic taste of Kollam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kollam. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Non-Veg, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200064,
+    "name": "Hotel Raviz Ashtamudi Dining",
+    "latitude": 8.890296,
+    "longitude": 76.630212,
+    "address": "Thevally, Kollam",
+    "area": "Kollam",
+    "city": "Kollam",
+    "region": "Ashtamudi Lake Basin",
+    "cost": 1200,
+    "price_tier": "₹₹₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Fine Dining",
+      "Luxury",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "085 877053"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Cashew Halwa and Kollam Fish Curry were absolute highlights.",
+      "Authentic taste of Kollam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kollam. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Luxury, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200065,
+    "name": "Sri Suprabhatham Veg",
+    "latitude": 8.884508,
+    "longitude": 76.614717,
+    "address": "Main Road, Kollam",
+    "area": "Kollam",
+    "city": "Kollam",
+    "region": "Ashtamudi Lake Basin",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian"
+    ],
+    "phones": [
+      "093 521191"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Quilon Fried Prawns and Quilon Fried Prawns were absolute highlights.",
+      "Authentic taste of Kollam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kollam. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200066,
+    "name": "Cashew House Cafe",
+    "latitude": 8.881885,
+    "longitude": 76.632563,
+    "address": "High School Junction, Kollam",
+    "area": "Kollam",
+    "city": "Kollam",
+    "region": "Ashtamudi Lake Basin",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Desserts",
+      "Cafe",
+      "Snacks"
+    ],
+    "phones": [
+      "051 553510"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kappa & Meen Curry and Quilon Fried Prawns were absolute highlights.",
+      "Authentic taste of Kollam. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kollam. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Desserts, Cafe, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Desserts Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

@@ -1,0 +1,308 @@
+[
+  {
+    "id": 600076,
+    "name": "Famous Berhampur Puri Ghuguni",
+    "latitude": 19.329492,
+    "longitude": 84.776569,
+    "address": "Girija Square, Berhampur",
+    "area": "Berhampur",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Puri Ghuguni",
+      "Street Food",
+      "Legendary"
+    ],
+    "phones": [
+      "074 882314"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Berhampur Puri & Ghuguni and Papad Fry were absolute highlights.",
+      "Authentic taste of Berhampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Berhampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Puri Ghuguni, Street Food, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Puri Ghuguni Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600077,
+    "name": "Gopalpur Beach Seafood Shack",
+    "latitude": 19.319143,
+    "longitude": 84.794652,
+    "address": "Gopalpur Promenade, Berhampur",
+    "area": "Berhampur",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Seafood",
+      "Fish Curry"
+    ],
+    "phones": [
+      "069 190490"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Papad Fry and Fish Curry were absolute highlights.",
+      "Authentic taste of Berhampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Berhampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Fish Curry and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600078,
+    "name": "Berhampur Pickle & Sweets Mart",
+    "latitude": 19.316121,
+    "longitude": 84.796398,
+    "address": "Silk Market, Berhampur",
+    "area": "Berhampur",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Pickles",
+      "Chhena Gaja"
+    ],
+    "phones": [
+      "081 928776"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Berhampur Puri & Ghuguni and Berhampur Mango Pickle were absolute highlights.",
+      "Authentic taste of Berhampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Berhampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pickles, Chhena Gaja and warm hospitality.",
+    "popular_dishes": "Chef's Special Pickles Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600079,
+    "name": "Tara Tarini Pure Veg Dining",
+    "latitude": 19.324156,
+    "longitude": 84.808146,
+    "address": "Temple Road, Berhampur",
+    "area": "Berhampur",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Odia Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "094 923070"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fish Curry and Chhena Gaja were absolute highlights.",
+      "Authentic taste of Berhampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Berhampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Odia Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Odia Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600080,
+    "name": "Hotel Moti Dining",
+    "latitude": 19.314942,
+    "longitude": 84.811475,
+    "address": "Station Road, Berhampur",
+    "area": "Berhampur",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "075 936958"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Berhampur Puri & Ghuguni and Papad Fry were absolute highlights.",
+      "Authentic taste of Berhampur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Berhampur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 904993,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 19.33711,
+    "longitude": 84.781111,
+    "address": "Central Promenade, Berhampur",
+    "area": "Central Promenade",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Berhampur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 978899,
+    "name": "Berhampur Coffee House & Bistro",
+    "latitude": 19.343056,
+    "longitude": 84.781519,
+    "address": "Mall Road Corridor, Berhampur",
+    "area": "Mall Road Corridor",
+    "city": "Berhampur",
+    "region": "Odisha Silk City",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Berhampur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

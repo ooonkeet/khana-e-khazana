@@ -1,0 +1,218 @@
+[
+  {
+    "id": 500096,
+    "name": "Sarsatia Sweets House",
+    "latitude": 21.47059,
+    "longitude": 83.998184,
+    "address": "Main Market, Sambalpur",
+    "area": "Sambalpur",
+    "city": "Sambalpur",
+    "region": "Western Odisha Heartland",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Sarsatia",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "078 468490"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bara Ghuguni and Bara Ghuguni were absolute highlights.",
+      "Authentic taste of Sambalpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sambalpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sarsatia, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Sarsatia Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500097,
+    "name": "Samaleswari Pure Veg Thali",
+    "latitude": 21.478339,
+    "longitude": 83.997828,
+    "address": "Temple Road, Sambalpur",
+    "area": "Sambalpur",
+    "city": "Sambalpur",
+    "region": "Western Odisha Heartland",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Odia Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "085 768596"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bara Ghuguni and Bara Ghuguni were absolute highlights.",
+      "Authentic taste of Sambalpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sambalpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Odia Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Odia Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500098,
+    "name": "Hirakud Dam View Cafe",
+    "latitude": 21.467165,
+    "longitude": 83.968847,
+    "address": "Hirakud Promenade, Sambalpur",
+    "area": "Sambalpur",
+    "city": "Sambalpur",
+    "region": "Western Odisha Heartland",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Snacks"
+    ],
+    "phones": [
+      "060 854552"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pakala Bhata with Fish Fry and Pakala Bhata with Fish Fry were absolute highlights.",
+      "Authentic taste of Sambalpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sambalpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500099,
+    "name": "Hotel Sheela Towers Dining",
+    "latitude": 21.451868,
+    "longitude": 83.974887,
+    "address": "VSS Marg, Sambalpur",
+    "area": "Sambalpur",
+    "city": "Sambalpur",
+    "region": "Western Odisha Heartland",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "052 248837"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pakala Bhata with Fish Fry and Chhena Gaja were absolute highlights.",
+      "Authentic taste of Sambalpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sambalpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500100,
+    "name": "Burla College Street Food",
+    "latitude": 21.459136,
+    "longitude": 83.968337,
+    "address": "University Road, Sambalpur",
+    "area": "Sambalpur",
+    "city": "Sambalpur",
+    "region": "Western Odisha Heartland",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Bara Ghuguni",
+      "Chaats"
+    ],
+    "phones": [
+      "061 835026"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Sambalpuri Sarsatia Sweet and Pakala Bhata with Fish Fry were absolute highlights.",
+      "Authentic taste of Sambalpur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Sambalpur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bara Ghuguni, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Bara Ghuguni Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

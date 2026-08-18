@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600021,
+    "name": "Pathankot Paratha Junction",
+    "latitude": 32.260516,
+    "longitude": 75.636117,
+    "address": "NH44 Highway, Pathankot",
+    "area": "Pathankot",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Parathas",
+      "Punjabi Dhaba"
+    ],
+    "phones": [
+      "051 873815"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Amritsari Kulcha and Butter Chicken were absolute highlights.",
+      "Authentic taste of Pathankot. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pathankot. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Parathas, Punjabi Dhaba and warm hospitality.",
+    "popular_dishes": "Chef's Special Parathas Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600022,
+    "name": "Amritsari Kulcha Land",
+    "latitude": 32.246535,
+    "longitude": 75.63839,
+    "address": "Station Road, Pathankot",
+    "area": "Pathankot",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Kulcha",
+      "Street Food"
+    ],
+    "phones": [
+      "086 889538"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dal Makhani and Amritsari Kulcha were absolute highlights.",
+      "Authentic taste of Pathankot. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pathankot. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kulcha, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Kulcha Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600023,
+    "name": "Mukteshwar Heritage Dining",
+    "latitude": 32.266949,
+    "longitude": 75.646001,
+    "address": "Main Bazaar, Pathankot",
+    "area": "Pathankot",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "North Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "050 825071"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Amritsari Kulcha and Pathankot Highway Parathas were absolute highlights.",
+      "Authentic taste of Pathankot. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pathankot. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600024,
+    "name": "Hotel Venice Dining",
+    "latitude": 32.246358,
+    "longitude": 75.641746,
+    "address": "Dalhousie Road, Pathankot",
+    "area": "Pathankot",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "093 805898"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Amritsari Kulcha were absolute highlights.",
+      "Authentic taste of Pathankot. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pathankot. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600025,
+    "name": "Pathankot Lassi Corner",
+    "latitude": 32.259277,
+    "longitude": 75.633249,
+    "address": "Chowk Bazaar, Pathankot",
+    "area": "Pathankot",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Lassi",
+      "Desserts"
+    ],
+    "phones": [
+      "089 790460"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pathankot Highway Parathas and Amritsari Kulcha were absolute highlights.",
+      "Authentic taste of Pathankot. Great service and warm atmosphere.",
+      "Must-visit food landmark in Pathankot. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Lassi, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Lassi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 949361,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 32.265026,
+    "longitude": 75.62953,
+    "address": "Central Promenade, Pathankot",
+    "area": "Central Promenade",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Pathankot! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 901652,
+    "name": "Pathankot Coffee House & Bistro",
+    "latitude": 32.260576,
+    "longitude": 75.636385,
+    "address": "Mall Road Corridor, Pathankot",
+    "area": "Mall Road Corridor",
+    "city": "Pathankot",
+    "region": "Punjab Gateway Junction",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Pathankot. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

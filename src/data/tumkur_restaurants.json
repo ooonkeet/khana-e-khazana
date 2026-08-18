@@ -1,0 +1,218 @@
+[
+  {
+    "id": 600066,
+    "name": "Famous Tumkur Thatte Idli House",
+    "latitude": 13.342775,
+    "longitude": 77.102949,
+    "address": "BH Road, Tumkur",
+    "area": "Tumkur",
+    "city": "Tumkur",
+    "region": "Karnataka Coconut & Industrial Hub",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Thatte Idli",
+      "Vada",
+      "Legendary"
+    ],
+    "phones": [
+      "065 653071"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Shenga Chutney and Shenga Chutney were absolute highlights.",
+      "Authentic taste of Tumkur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tumkur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Thatte Idli, Vada, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Thatte Idli Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600067,
+    "name": "Siddaganga Pure Veg Prasadam",
+    "latitude": 13.32385,
+    "longitude": 77.116076,
+    "address": "Mutt Road, Tumkur",
+    "area": "Tumkur",
+    "city": "Tumkur",
+    "region": "Karnataka Coconut & Industrial Hub",
+    "cost": 60,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Pure Veg",
+      "Sacred"
+    ],
+    "phones": [
+      "058 240418"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Shenga Chutney and Shenga Chutney were absolute highlights.",
+      "Authentic taste of Tumkur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tumkur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, Sacred and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600068,
+    "name": "Devarayanadurga Hill Cafe",
+    "latitude": 13.357821,
+    "longitude": 77.114313,
+    "address": "Hill Base Road, Tumkur",
+    "area": "Tumkur",
+    "city": "Tumkur",
+    "region": "Karnataka Coconut & Industrial Hub",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Snacks"
+    ],
+    "phones": [
+      "086 266385"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Akki Roti and Akki Roti were absolute highlights.",
+      "Authentic taste of Tumkur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tumkur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600069,
+    "name": "Hotel Sridevi Dining",
+    "latitude": 13.328774,
+    "longitude": 77.132452,
+    "address": "Ashoka Road, Tumkur",
+    "area": "Tumkur",
+    "city": "Tumkur",
+    "region": "Karnataka Coconut & Industrial Hub",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "South Indian"
+    ],
+    "phones": [
+      "099 440330"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The World Famous Tumkur Thatte Idli and Akki Roti were absolute highlights.",
+      "Authentic taste of Tumkur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tumkur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600070,
+    "name": "Tumkur Shenga Chutney Tiffins",
+    "latitude": 13.324821,
+    "longitude": 77.11926,
+    "address": "Town Hall Circle, Tumkur",
+    "area": "Tumkur",
+    "city": "Tumkur",
+    "region": "Karnataka Coconut & Industrial Hub",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Tiffins",
+      "Coffee"
+    ],
+    "phones": [
+      "093 776790"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Button Vada and Shenga Chutney were absolute highlights.",
+      "Authentic taste of Tumkur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tumkur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Tiffins, Coffee and warm hospitality.",
+    "popular_dishes": "Chef's Special Tiffins Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

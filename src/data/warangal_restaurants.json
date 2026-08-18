@@ -1,0 +1,220 @@
+[
+  {
+    "id": 200092,
+    "name": "Kakatiya Mess",
+    "latitude": 17.980212,
+    "longitude": 79.594126,
+    "address": "Kazipet Road, Warangal",
+    "area": "Warangal",
+    "city": "Warangal",
+    "region": "Kakatiya Heritage District",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Telangana",
+      "Thali",
+      "Non-Veg"
+    ],
+    "phones": [
+      "041 295598"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sarva Pindi and Sarva Pindi were absolute highlights.",
+      "Authentic taste of Warangal. Great service and warm atmosphere.",
+      "Must-visit food landmark in Warangal. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Telangana, Thali, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Telangana Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200093,
+    "name": "Subhari Family Restaurant",
+    "latitude": 17.984476,
+    "longitude": 79.596583,
+    "address": "Hanamkonda, Warangal",
+    "area": "Warangal",
+    "city": "Warangal",
+    "region": "Kakatiya Heritage District",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Biryani",
+      "Telangana",
+      "Chinese"
+    ],
+    "phones": [
+      "067 936368"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Natu Kodi Pulusu and Sakinalu were absolute highlights.",
+      "Authentic taste of Warangal. Great service and warm atmosphere.",
+      "Must-visit food landmark in Warangal. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Biryani, Telangana, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200094,
+    "name": "Sri Kanya Pure Veg",
+    "latitude": 17.988598,
+    "longitude": 79.586451,
+    "address": "Naimnagar, Warangal",
+    "area": "Warangal",
+    "city": "Warangal",
+    "region": "Kakatiya Heritage District",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "047 649105"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Natu Kodi Pulusu and Sakinalu were absolute highlights.",
+      "Authentic taste of Warangal. Great service and warm atmosphere.",
+      "Must-visit food landmark in Warangal. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200095,
+    "name": "NIT Student Adda Cafe",
+    "latitude": 17.986829,
+    "longitude": 79.585174,
+    "address": "NIT Campus Area, Warangal",
+    "area": "Warangal",
+    "city": "Warangal",
+    "region": "Kakatiya Heritage District",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Cafe",
+      "Fast Food",
+      "Beverages"
+    ],
+    "phones": [
+      "085 672499"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Natu Kodi Pulusu and Natu Kodi Pulusu were absolute highlights.",
+      "Authentic taste of Warangal. Great service and warm atmosphere.",
+      "Must-visit food landmark in Warangal. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Fast Food, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200096,
+    "name": "Bhadrakali Grand Hotel",
+    "latitude": 17.970186,
+    "longitude": 79.604496,
+    "address": "Station Road, Warangal",
+    "area": "Warangal",
+    "city": "Warangal",
+    "region": "Kakatiya Heritage District",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.2,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Mughlai"
+    ],
+    "phones": [
+      "069 957576"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sarva Pindi and Natu Kodi Pulusu were absolute highlights.",
+      "Authentic taste of Warangal. Great service and warm atmosphere.",
+      "Must-visit food landmark in Warangal. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Mughlai and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

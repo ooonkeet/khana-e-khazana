@@ -1,0 +1,310 @@
+[
+  {
+    "id": 400036,
+    "name": "Ramchander Revdi & Gajak",
+    "latitude": 28.994547,
+    "longitude": 77.72333,
+    "address": "Abu Lane, Meerut",
+    "area": "Meerut",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Revdi",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "093 801140"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Nan Khatai and Bedmi Poori were absolute highlights.",
+      "Authentic taste of Meerut. Great service and warm atmosphere.",
+      "Must-visit food landmark in Meerut. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Revdi, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Revdi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400037,
+    "name": "Meerut Kebab Junction",
+    "latitude": 28.976173,
+    "longitude": 77.723303,
+    "address": "Cantt Board Road, Meerut",
+    "area": "Meerut",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Kebabs",
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "086 836107"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bedmi Poori and Meerut Seekh Kebab were absolute highlights.",
+      "Authentic taste of Meerut. Great service and warm atmosphere.",
+      "Must-visit food landmark in Meerut. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kebabs, Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Kebabs Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400038,
+    "name": "Pink Town Restaurant",
+    "latitude": 28.965861,
+    "longitude": 77.697285,
+    "address": "Abu Lane, Meerut",
+    "area": "Meerut",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "074 228667"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Nan Khatai and Bedmi Poori were absolute highlights.",
+      "Authentic taste of Meerut. Great service and warm atmosphere.",
+      "Must-visit food landmark in Meerut. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400039,
+    "name": "Chhappan Bhog Pure Veg",
+    "latitude": 28.996763,
+    "longitude": 77.686413,
+    "address": "Garh Road, Meerut",
+    "area": "Meerut",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Pure Veg",
+      "Thali",
+      "Sweets"
+    ],
+    "phones": [
+      "075 821176"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Meerut Seekh Kebab and Meerut Revdi & Gajak were absolute highlights.",
+      "Authentic taste of Meerut. Great service and warm atmosphere.",
+      "Must-visit food landmark in Meerut. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Thali, Sweets and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400040,
+    "name": "Suraj Kund Food Court",
+    "latitude": 28.973493,
+    "longitude": 77.708831,
+    "address": "Suraj Kund, Meerut",
+    "area": "Meerut",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Street Food",
+      "Chaats"
+    ],
+    "phones": [
+      "067 518707"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bedmi Poori and Nan Khatai were absolute highlights.",
+      "Authentic taste of Meerut. Great service and warm atmosphere.",
+      "Must-visit food landmark in Meerut. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 943535,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 28.993451,
+    "longitude": 77.730322,
+    "address": "Central Promenade, Meerut",
+    "area": "Central Promenade",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Meerut! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 977357,
+    "name": "Meerut Coffee House & Bistro",
+    "latitude": 28.997203,
+    "longitude": 77.738937,
+    "address": "Mall Road Corridor, Meerut",
+    "area": "Mall Road Corridor",
+    "city": "Meerut",
+    "region": "Western UP Sports & Sugar Hub",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Meerut. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

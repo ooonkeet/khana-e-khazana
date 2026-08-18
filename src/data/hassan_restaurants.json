@@ -1,0 +1,217 @@
+[
+  {
+    "id": 600061,
+    "name": "Hoysala Heritage Dining",
+    "latitude": 13.009345,
+    "longitude": 76.111486,
+    "address": "Belur Road, Hassan",
+    "area": "Hassan",
+    "city": "Hassan",
+    "region": "Karnataka Hoysala Heritage",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Malnad Thali",
+      "Hoysala"
+    ],
+    "phones": [
+      "073 151270"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Akki Roti and Filter Coffee were absolute highlights.",
+      "Authentic taste of Hassan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hassan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Malnad Thali, Hoysala and warm hospitality.",
+    "popular_dishes": "Chef's Special Malnad Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600062,
+    "name": "Hassanamba Pure Veg Canteen",
+    "latitude": 12.992428,
+    "longitude": 76.119121,
+    "address": "Temple Square, Hassan",
+    "area": "Hassan",
+    "city": "Hassan",
+    "region": "Karnataka Hoysala Heritage",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Benne Dosa",
+      "Pure Veg"
+    ],
+    "phones": [
+      "060 430208"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Filter Coffee and Akki Roti were absolute highlights.",
+      "Authentic taste of Hassan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hassan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Benne Dosa, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Benne Dosa Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600063,
+    "name": "Malnad Kitchen Ragi Mudde",
+    "latitude": 13.012371,
+    "longitude": 76.119953,
+    "address": "BM Road, Hassan",
+    "area": "Hassan",
+    "city": "Hassan",
+    "region": "Karnataka Hoysala Heritage",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Ragi Mudde",
+      "Local"
+    ],
+    "phones": [
+      "084 296720"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malnad Veg Thali and Malnad Veg Thali were absolute highlights.",
+      "Authentic taste of Hassan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hassan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Ragi Mudde, Local and warm hospitality.",
+    "popular_dishes": "Chef's Special Ragi Mudde Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600064,
+    "name": "Hotel Suvarna Palace Dining",
+    "latitude": 13.001904,
+    "longitude": 76.091929,
+    "address": "Bus Stand Road, Hassan",
+    "area": "Hassan",
+    "city": "Hassan",
+    "region": "Karnataka Hoysala Heritage",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "058 313610"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malnad Veg Thali and Malnad Veg Thali were absolute highlights.",
+      "Authentic taste of Hassan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hassan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600065,
+    "name": "Belur Gate Filter Coffee Stall",
+    "latitude": 13.01951,
+    "longitude": 76.11849,
+    "address": "Belur Crossing, Hassan",
+    "area": "Hassan",
+    "city": "Hassan",
+    "region": "Karnataka Hoysala Heritage",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Coffee",
+      "Tiffins"
+    ],
+    "phones": [
+      "082 957420"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ragi Mudde with Chicken Curry and Akki Roti were absolute highlights.",
+      "Authentic taste of Hassan. Great service and warm atmosphere.",
+      "Must-visit food landmark in Hassan. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Coffee, Tiffins and warm hospitality.",
+    "popular_dishes": "Chef's Special Coffee Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

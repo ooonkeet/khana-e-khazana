@@ -1,0 +1,220 @@
+[
+  {
+    "id": 400046,
+    "name": "Sector 18 Food Hub",
+    "latitude": 28.540631,
+    "longitude": 77.381188,
+    "address": "Sector 18, Noida",
+    "area": "Noida",
+    "city": "Noida",
+    "region": "NCR Commercial Hub",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Street Food",
+      "Cafe"
+    ],
+    "phones": [
+      "074 330869"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Modern Indian Fusion and Sushi & Asian Bowls were absolute highlights.",
+      "Authentic taste of Noida. Great service and warm atmosphere.",
+      "Must-visit food landmark in Noida. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Street Food, Cafe and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400047,
+    "name": "Desi Vibes Noida",
+    "latitude": 28.520154,
+    "longitude": 77.372723,
+    "address": "Sector 18, Noida",
+    "area": "Noida",
+    "city": "Noida",
+    "region": "NCR Commercial Hub",
+    "cost": 800,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "North Indian",
+      "Mughlai",
+      "Fine Dining"
+    ],
+    "phones": [
+      "073 810320"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sushi & Asian Bowls and Sushi & Asian Bowls were absolute highlights.",
+      "Authentic taste of Noida. Great service and warm atmosphere.",
+      "Must-visit food landmark in Noida. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Indian, Mughlai, Fine Dining and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400048,
+    "name": "Brahmaputra Market Street Food",
+    "latitude": 28.546032,
+    "longitude": 77.390556,
+    "address": "Sector 29, Noida",
+    "area": "Noida",
+    "city": "Noida",
+    "region": "NCR Commercial Hub",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Street Food",
+      "Momos",
+      "Kebabs"
+    ],
+    "phones": [
+      "063 142262"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Modern Indian Fusion and Sushi & Asian Bowls were absolute highlights.",
+      "Authentic taste of Noida. Great service and warm atmosphere.",
+      "Must-visit food landmark in Noida. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Momos, Kebabs and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400049,
+    "name": "DLF Mall Food Court",
+    "latitude": 28.54036,
+    "longitude": 77.408885,
+    "address": "Sector 18, Noida",
+    "area": "Noida",
+    "city": "Noida",
+    "region": "NCR Commercial Hub",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "International",
+      "Fast Food"
+    ],
+    "phones": [
+      "078 636230"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Modern Indian Fusion and Craft Cocktails were absolute highlights.",
+      "Authentic taste of Noida. Great service and warm atmosphere.",
+      "Must-visit food landmark in Noida. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic International, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special International Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400050,
+    "name": "The Yellow Chilli Noida",
+    "latitude": 28.555092,
+    "longitude": 77.39506,
+    "address": "Sector 62, Noida",
+    "area": "Noida",
+    "city": "Noida",
+    "region": "NCR Commercial Hub",
+    "cost": 700,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "North Indian",
+      "Fine Dining"
+    ],
+    "phones": [
+      "054 622250"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Sushi & Asian Bowls and Tandoori Platters were absolute highlights.",
+      "Authentic taste of Noida. Great service and warm atmosphere.",
+      "Must-visit food landmark in Noida. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, Fine Dining and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

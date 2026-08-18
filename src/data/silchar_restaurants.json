@@ -1,0 +1,219 @@
+[
+  {
+    "id": 500106,
+    "name": "Sylheti Kitchen & Fish Curry",
+    "latitude": 24.827396,
+    "longitude": 92.791677,
+    "address": "Central Road, Silchar",
+    "area": "Silchar",
+    "city": "Silchar",
+    "region": "Assam Barak Valley Capital",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Sylheti",
+      "Assamese",
+      "Fish Curry"
+    ],
+    "phones": [
+      "090 397230"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rasgulla and Rasgulla were absolute highlights.",
+      "Authentic taste of Silchar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Silchar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sylheti, Assamese, Fish Curry and warm hospitality.",
+    "popular_dishes": "Chef's Special Sylheti Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500107,
+    "name": "Barak Riverfront Cafe",
+    "latitude": 24.8278,
+    "longitude": 92.796801,
+    "address": "Barak Promenade, Silchar",
+    "area": "Silchar",
+    "city": "Silchar",
+    "region": "Assam Barak Valley Capital",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Snacks",
+      "Tea"
+    ],
+    "phones": [
+      "062 920611"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Rasgulla and Barak Valley Pork Chukka were absolute highlights.",
+      "Authentic taste of Silchar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Silchar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Snacks, Tea and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500108,
+    "name": "Hotel Plaza Dining",
+    "latitude": 24.820318,
+    "longitude": 92.782669,
+    "address": "Circuit House Road, Silchar",
+    "area": "Silchar",
+    "city": "Silchar",
+    "region": "Assam Barak Valley Capital",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "077 603086"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Assamese Pitha & Laru and Rasgulla were absolute highlights.",
+      "Authentic taste of Silchar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Silchar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500109,
+    "name": "Silchar Sweet Mart",
+    "latitude": 24.828064,
+    "longitude": 92.798448,
+    "address": "Goldighi Mall Area, Silchar",
+    "area": "Silchar",
+    "city": "Silchar",
+    "region": "Assam Barak Valley Capital",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Sweets",
+      "Rasgulla"
+    ],
+    "phones": [
+      "064 353791"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Assamese Pitha & Laru and Sylheti Fish Curry (Ilish & Ruhi) were absolute highlights.",
+      "Authentic taste of Silchar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Silchar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Rasgulla and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500110,
+    "name": "NIT Campus Food Corner",
+    "latitude": 24.84103,
+    "longitude": 92.798106,
+    "address": "NIT Road, Silchar",
+    "area": "Silchar",
+    "city": "Silchar",
+    "region": "Assam Barak Valley Capital",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Student Snacks",
+      "Momos"
+    ],
+    "phones": [
+      "094 525431"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Assamese Pitha & Laru and Barak Valley Pork Chukka were absolute highlights.",
+      "Authentic taste of Silchar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Silchar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Student Snacks, Momos and warm hospitality.",
+    "popular_dishes": "Chef's Special Student Snacks Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

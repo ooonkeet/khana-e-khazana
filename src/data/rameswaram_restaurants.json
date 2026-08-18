@@ -1,0 +1,220 @@
+[
+  {
+    "id": 200037,
+    "name": "Gujarat Bhavan Pure Veg",
+    "latitude": 9.304339,
+    "longitude": 79.317942,
+    "address": "West Car Street, Rameswaram",
+    "area": "Rameswaram",
+    "city": "Rameswaram",
+    "region": "Pamban Island",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Pure Veg",
+      "Gujarati",
+      "Thali"
+    ],
+    "phones": [
+      "044 913239"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Squid Sukka and Rameswaram Crab Curry were absolute highlights.",
+      "Authentic taste of Rameswaram. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rameswaram. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Gujarati, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200038,
+    "name": "Sea Shell Seafood Restaurant",
+    "latitude": 9.285674,
+    "longitude": 79.305366,
+    "address": "Dhanushkodi Road, Rameswaram",
+    "area": "Rameswaram",
+    "city": "Rameswaram",
+    "region": "Pamban Island",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Coastal",
+      "Chettinad"
+    ],
+    "phones": [
+      "051 767684"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Squid Sukka and Squid Sukka were absolute highlights.",
+      "Authentic taste of Rameswaram. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rameswaram. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Coastal, Chettinad and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200039,
+    "name": "Ahar Restaurant",
+    "latitude": 9.279045,
+    "longitude": 79.331143,
+    "address": "Near Temple North Gate, Rameswaram",
+    "area": "Rameswaram",
+    "city": "Rameswaram",
+    "region": "Pamban Island",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "South Indian",
+      "North Indian"
+    ],
+    "phones": [
+      "055 799183"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Temple Veg Prasadam and Grilled Sea Fish were absolute highlights.",
+      "Authentic taste of Rameswaram. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rameswaram. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200040,
+    "name": "Pamban Breeze Cafe",
+    "latitude": 9.303773,
+    "longitude": 79.316206,
+    "address": "Pamban Bridge Viewpoint, Rameswaram",
+    "area": "Rameswaram",
+    "city": "Rameswaram",
+    "region": "Pamban Island",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Cafe",
+      "Snacks",
+      "Beverages"
+    ],
+    "phones": [
+      "062 296863"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Squid Sukka and Grilled Sea Fish were absolute highlights.",
+      "Authentic taste of Rameswaram. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rameswaram. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Snacks, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200041,
+    "name": "Hotel Royal Park Dining",
+    "latitude": 9.299064,
+    "longitude": 79.321302,
+    "address": "Ramnad Highway, Rameswaram",
+    "area": "Rameswaram",
+    "city": "Rameswaram",
+    "region": "Pamban Island",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Biryani"
+    ],
+    "phones": [
+      "094 483880"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Grilled Sea Fish and Squid Sukka were absolute highlights.",
+      "Authentic taste of Rameswaram. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rameswaram. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Biryani and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

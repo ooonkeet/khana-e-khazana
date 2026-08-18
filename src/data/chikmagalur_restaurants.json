@@ -1,0 +1,220 @@
+[
+  {
+    "id": 200087,
+    "name": "Town Canteen Benne Dosa",
+    "latitude": 13.310674,
+    "longitude": 75.758894,
+    "address": "MG Road, Chikmagalur",
+    "area": "Chikmagalur",
+    "city": "Chikmagalur",
+    "region": "Malnad Western Ghats",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "South Indian",
+      "Tiffin",
+      "Coffee"
+    ],
+    "phones": [
+      "090 909022"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Akki Rotti and Akki Rotti were absolute highlights.",
+      "Authentic taste of Chikmagalur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chikmagalur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Tiffin, Coffee and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200088,
+    "name": "Planters Court Dining",
+    "latitude": 13.325698,
+    "longitude": 75.787909,
+    "address": "Indira Gandhi Road, Chikmagalur",
+    "area": "Chikmagalur",
+    "city": "Chikmagalur",
+    "region": "Malnad Western Ghats",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Malnad",
+      "Multi-Cuisine",
+      "Non-Veg"
+    ],
+    "phones": [
+      "075 689847"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Midigayi Pickle and Bamboo Shoot Fry were absolute highlights.",
+      "Authentic taste of Chikmagalur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chikmagalur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Malnad, Multi-Cuisine, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Malnad Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200089,
+    "name": "World of Coffee Experience",
+    "latitude": 13.315963,
+    "longitude": 75.76731,
+    "address": "Kadur Bypass, Chikmagalur",
+    "area": "Chikmagalur",
+    "city": "Chikmagalur",
+    "region": "Malnad Western Ghats",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery"
+    ],
+    "phones": [
+      "059 276604"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malnad Chicken Curry and Midigayi Pickle were absolute highlights.",
+      "Authentic taste of Chikmagalur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chikmagalur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200090,
+    "name": "Vishnu Delicacy Pure Veg",
+    "latitude": 13.301227,
+    "longitude": 75.760034,
+    "address": "KM Road, Chikmagalur",
+    "area": "Chikmagalur",
+    "city": "Chikmagalur",
+    "region": "Malnad Western Ghats",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian"
+    ],
+    "phones": [
+      "074 420405"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Malnad Chicken Curry and Fresh Filter Coffee were absolute highlights.",
+      "Authentic taste of Chikmagalur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chikmagalur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200091,
+    "name": "Siri Nature Roost Dining",
+    "latitude": 13.311354,
+    "longitude": 75.757353,
+    "address": "Mullayanagiri Road, Chikmagalur",
+    "area": "Chikmagalur",
+    "city": "Chikmagalur",
+    "region": "Malnad Western Ghats",
+    "cost": 900,
+    "price_tier": "₹₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Fine Dining",
+      "Luxury"
+    ],
+    "phones": [
+      "043 138217"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fresh Filter Coffee and Midigayi Pickle were absolute highlights.",
+      "Authentic taste of Chikmagalur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Chikmagalur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Luxury and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

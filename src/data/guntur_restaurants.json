@@ -1,0 +1,311 @@
+[
+  {
+    "id": 200102,
+    "name": "Spice Junction Guntur",
+    "latitude": 16.294682,
+    "longitude": 80.448374,
+    "address": "Brodipet, Guntur",
+    "area": "Guntur",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 450,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Andhra",
+      "Fiery",
+      "Non-Veg"
+    ],
+    "phones": [
+      "072 402346"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Royyala Iguru and Fiery Guntur Chicken were absolute highlights.",
+      "Authentic taste of Guntur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Guntur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Andhra, Fiery, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Andhra Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200103,
+    "name": "Brodipet Mirchi Bajji Stalls",
+    "latitude": 16.29785,
+    "longitude": 80.430121,
+    "address": "Brodipet 4th Line, Guntur",
+    "area": "Guntur",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Street Food",
+      "Snacks"
+    ],
+    "phones": [
+      "063 349227"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fiery Guntur Chicken and Ulava Charu were absolute highlights.",
+      "Authentic taste of Guntur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Guntur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200104,
+    "name": "Sri Kanya Andhra Meals",
+    "latitude": 16.294434,
+    "longitude": 80.4284,
+    "address": "Arundelpet, Guntur",
+    "area": "Guntur",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Andhra Thali",
+      "Biryani",
+      "Seafood"
+    ],
+    "phones": [
+      "064 592337"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ulava Charu and Royyala Iguru were absolute highlights.",
+      "Authentic taste of Guntur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Guntur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Andhra Thali, Biryani, Seafood and warm hospitality.",
+    "popular_dishes": "Chef's Special Andhra Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200105,
+    "name": "Subbayya Gari Hotel Branch",
+    "latitude": 16.291188,
+    "longitude": 80.445724,
+    "address": "Guntur Main Road",
+    "area": "Guntur Main Road",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Traditional Andhra",
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "074 411716"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Fiery Guntur Chicken and Gongura Mutton were absolute highlights.",
+      "Authentic taste of Guntur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Guntur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Traditional Andhra, Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Traditional Andhra Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200106,
+    "name": "Viceroy Family Restaurant",
+    "latitude": 16.298575,
+    "longitude": 80.429705,
+    "address": "Lakshmipuram, Guntur",
+    "area": "Guntur",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "North Indian"
+    ],
+    "phones": [
+      "083 480907"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Guntur Mirchi Bajji and Fiery Guntur Chicken were absolute highlights.",
+      "Authentic taste of Guntur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Guntur. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 976867,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 16.301664,
+    "longitude": 80.441089,
+    "address": "Central Promenade, Guntur",
+    "area": "Central Promenade",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Guntur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 948096,
+    "name": "Guntur Coffee House & Bistro",
+    "latitude": 16.292698,
+    "longitude": 80.434736,
+    "address": "Mall Road Corridor, Guntur",
+    "area": "Mall Road Corridor",
+    "city": "Guntur",
+    "region": "Andhra Chili Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Guntur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

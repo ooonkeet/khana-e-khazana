@@ -1,0 +1,307 @@
+[
+  {
+    "id": 600051,
+    "name": "Kongunadu Kitchen",
+    "latitude": 11.099557,
+    "longitude": 77.324924,
+    "address": "Kumaran Road, Tirupur",
+    "area": "Tirupur",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Kongunadu",
+      "Arisi Paruppu"
+    ],
+    "phones": [
+      "088 924926"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottu Parotta and Jigarthanda were absolute highlights.",
+      "Authentic taste of Tirupur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tirupur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kongunadu, Arisi Paruppu and warm hospitality.",
+    "popular_dishes": "Chef's Special Kongunadu Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600052,
+    "name": "Tirupur Biryani House",
+    "latitude": 11.128155,
+    "longitude": 77.329056,
+    "address": "Avinashi Road, Tirupur",
+    "area": "Tirupur",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Biryani",
+      "Non-Veg"
+    ],
+    "phones": [
+      "090 801865"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottu Parotta and Jigarthanda were absolute highlights.",
+      "Authentic taste of Tirupur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tirupur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Biryani, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600053,
+    "name": "Avinashi Temple Veg Canteen",
+    "latitude": 11.105036,
+    "longitude": 77.3597,
+    "address": "Temple Square, Tirupur",
+    "area": "Tirupur",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "072 504731"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kottu Parotta and Kottu Parotta were absolute highlights.",
+      "Authentic taste of Tirupur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tirupur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic South Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600054,
+    "name": "Hotel Poppys Tower Dining",
+    "latitude": 11.114965,
+    "longitude": 77.357351,
+    "address": "Pushpa Theatre Junction, Tirupur",
+    "area": "Tirupur",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "065 744722"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tirupur Biryani and Kottu Parotta were absolute highlights.",
+      "Authentic taste of Tirupur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tirupur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 600055,
+    "name": "Noyyal River Snacks",
+    "latitude": 11.123212,
+    "longitude": 77.348968,
+    "address": "Bridge Road, Tirupur",
+    "area": "Tirupur",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Kottu Parotta",
+      "Street Food"
+    ],
+    "phones": [
+      "065 585381"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jigarthanda and Kongunadu Chicken Curry were absolute highlights.",
+      "Authentic taste of Tirupur. Great service and warm atmosphere.",
+      "Must-visit food landmark in Tirupur. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kottu Parotta, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Kottu Parotta Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 993026,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 11.104389,
+    "longitude": 77.31812,
+    "address": "Central Promenade, Tirupur",
+    "area": "Central Promenade",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Tirupur! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 937733,
+    "name": "Tirupur Coffee House & Bistro",
+    "latitude": 11.101388,
+    "longitude": 77.318545,
+    "address": "Mall Road Corridor, Tirupur",
+    "area": "Mall Road Corridor",
+    "city": "Tirupur",
+    "region": "Tamil Nadu Knitwear Capital",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Tirupur. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

@@ -1,0 +1,309 @@
+[
+  {
+    "id": 400016,
+    "name": "Brijwasi Mithai Wala",
+    "latitude": 27.504315,
+    "longitude": 77.658947,
+    "address": "Holi Gate, Mathura",
+    "area": "Mathura",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Mathura Peda",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "081 176954"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Hing Kachori and Makhan Mishri were absolute highlights.",
+      "Authentic taste of Mathura. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mathura. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Mathura Peda, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Mathura Peda Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400017,
+    "name": "Oma Sweets & Bedai",
+    "latitude": 27.499642,
+    "longitude": 77.68209,
+    "address": "Vishram Ghat, Mathura",
+    "area": "Mathura",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Bedai Poori",
+      "Street Food"
+    ],
+    "phones": [
+      "066 108476"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Mathura Peda and Hing Kachori were absolute highlights.",
+      "Authentic taste of Mathura. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mathura. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bedai Poori, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Bedai Poori Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400018,
+    "name": "Shankar Mithai Bhandar",
+    "latitude": 27.488751,
+    "longitude": 77.658162,
+    "address": "Near Janmabhoomi, Mathura",
+    "area": "Mathura",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Sweets",
+      "Thandai"
+    ],
+    "phones": [
+      "091 235799"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Thandai and Hing Kachori were absolute highlights.",
+      "Authentic taste of Mathura. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mathura. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Thandai and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400019,
+    "name": "Nidhi Van Pure Veg",
+    "latitude": 27.496707,
+    "longitude": 77.666896,
+    "address": "Vrindavan Road, Mathura",
+    "area": "Mathura",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Braj Thali",
+      "Pure Veg"
+    ],
+    "phones": [
+      "099 397305"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Mathura Peda and Thandai were absolute highlights.",
+      "Authentic taste of Mathura. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mathura. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Braj Thali, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Braj Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400020,
+    "name": "Radhe Radhe Lassi Corner",
+    "latitude": 27.481095,
+    "longitude": 77.65824,
+    "address": "Chatta Bazaar, Mathura",
+    "area": "Mathura",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Beverages",
+      "Lassi",
+      "Desserts"
+    ],
+    "phones": [
+      "069 693444"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Thandai and Famous Mathura Peda were absolute highlights.",
+      "Authentic taste of Mathura. Great service and warm atmosphere.",
+      "Must-visit food landmark in Mathura. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Beverages, Lassi, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Beverages Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 962000,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 27.503958,
+    "longitude": 77.667249,
+    "address": "Central Promenade, Mathura",
+    "area": "Central Promenade",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Mathura! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 968441,
+    "name": "Mathura Coffee House & Bistro",
+    "latitude": 27.508854,
+    "longitude": 77.669543,
+    "address": "Mall Road Corridor, Mathura",
+    "area": "Mall Road Corridor",
+    "city": "Mathura",
+    "region": "Braj Heritage Zone",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Mathura. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

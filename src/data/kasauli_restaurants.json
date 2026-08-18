@@ -1,0 +1,219 @@
+[
+  {
+    "id": 500016,
+    "name": "Kasauli Bun Samosa House",
+    "latitude": 30.881367,
+    "longitude": 76.955858,
+    "address": "Mall Road, Kasauli",
+    "area": "Kasauli",
+    "city": "Kasauli",
+    "region": "Himachal Colonial Ridge",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Bun Samosa",
+      "Snacks",
+      "Legendary"
+    ],
+    "phones": [
+      "079 526358"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kasauli Bun Samosa and Plum Wine Cake were absolute highlights.",
+      "Authentic taste of Kasauli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasauli. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bun Samosa, Snacks, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Bun Samosa Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500017,
+    "name": "The Heritage Kasauli Cafe",
+    "latitude": 30.904022,
+    "longitude": 76.957877,
+    "address": "Upper Mall Road, Kasauli",
+    "area": "Kasauli",
+    "city": "Kasauli",
+    "region": "Himachal Colonial Ridge",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Continental",
+      "Bakery"
+    ],
+    "phones": [
+      "080 809200"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Siddu and Kasauli Bun Samosa were absolute highlights.",
+      "Authentic taste of Kasauli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasauli. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Continental, Bakery and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500018,
+    "name": "Old Kasauli Bakery",
+    "latitude": 30.897685,
+    "longitude": 76.946327,
+    "address": "Heritage Market, Kasauli",
+    "area": "Kasauli",
+    "city": "Kasauli",
+    "region": "Himachal Colonial Ridge",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Bakery",
+      "Plum Cake"
+    ],
+    "phones": [
+      "093 785350"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Siddu and Himachali Siddu were absolute highlights.",
+      "Authentic taste of Kasauli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasauli. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Bakery, Plum Cake and warm hospitality.",
+    "popular_dishes": "Chef's Special Bakery Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500019,
+    "name": "Pine View Dhaba",
+    "latitude": 30.907887,
+    "longitude": 76.954309,
+    "address": "Garkhal Crossing, Kasauli",
+    "area": "Kasauli",
+    "city": "Kasauli",
+    "region": "Himachal Colonial Ridge",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Punjabi",
+      "North Indian"
+    ],
+    "phones": [
+      "073 892046"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Tandoori Platters and Himachali Siddu were absolute highlights.",
+      "Authentic taste of Kasauli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasauli. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Punjabi, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Punjabi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500020,
+    "name": "Gilbert Trail Sunset Cafe",
+    "latitude": 30.919321,
+    "longitude": 76.983071,
+    "address": "Gilbert Trail Base, Kasauli",
+    "area": "Kasauli",
+    "city": "Kasauli",
+    "region": "Himachal Colonial Ridge",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Cafe",
+      "Beverages"
+    ],
+    "phones": [
+      "053 766712"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Himachali Siddu and Tandoori Platters were absolute highlights.",
+      "Authentic taste of Kasauli. Great service and warm atmosphere.",
+      "Must-visit food landmark in Kasauli. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

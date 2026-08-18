@@ -1,0 +1,309 @@
+[
+  {
+    "id": 500036,
+    "name": "Somnath Trust Bhojanalaya",
+    "latitude": 20.891398,
+    "longitude": 70.383033,
+    "address": "Temple Road, Somnath",
+    "area": "Somnath",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Pure Veg",
+      "Gujarati Thali"
+    ],
+    "phones": [
+      "074 342768"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Dhokla and Veraval Coastal Seafood Platter were absolute highlights.",
+      "Authentic taste of Somnath. Great service and warm atmosphere.",
+      "Must-visit food landmark in Somnath. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Gujarati Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500037,
+    "name": "Veraval Seafood Shack",
+    "latitude": 20.885171,
+    "longitude": 70.387186,
+    "address": "Veraval Port Road, Somnath",
+    "area": "Somnath",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Fish Curry",
+      "Non-Veg"
+    ],
+    "phones": [
+      "054 468590"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Dhokla and Somnath Pure Veg Thali were absolute highlights.",
+      "Authentic taste of Somnath. Great service and warm atmosphere.",
+      "Must-visit food landmark in Somnath. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Seafood, Fish Curry, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500038,
+    "name": "Triveni Sangam Veg Dining",
+    "latitude": 20.877458,
+    "longitude": 70.413337,
+    "address": "Sangam Road, Somnath",
+    "area": "Somnath",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "North Indian",
+      "South Indian"
+    ],
+    "phones": [
+      "073 100091"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Dhokla and Somnath Pure Veg Thali were absolute highlights.",
+      "Authentic taste of Somnath. Great service and warm atmosphere.",
+      "Must-visit food landmark in Somnath. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Indian, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500039,
+    "name": "Saurashtra Sweets & Fafda",
+    "latitude": 20.901775,
+    "longitude": 70.40882,
+    "address": "Bypass Road, Somnath",
+    "area": "Somnath",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Fafda",
+      "Jalebi",
+      "Sweets"
+    ],
+    "phones": [
+      "061 156234"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Dhokla and Veraval Coastal Seafood Platter were absolute highlights.",
+      "Authentic taste of Somnath. Great service and warm atmosphere.",
+      "Must-visit food landmark in Somnath. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fafda, Jalebi, Sweets and warm hospitality.",
+    "popular_dishes": "Chef's Special Fafda Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500040,
+    "name": "Lords Inn Coastal Dining",
+    "latitude": 20.89246,
+    "longitude": 70.399586,
+    "address": "Veraval Highway, Somnath",
+    "area": "Somnath",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "068 796632"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Veraval Coastal Seafood Platter and Surmai Fry were absolute highlights.",
+      "Authentic taste of Somnath. Great service and warm atmosphere.",
+      "Must-visit food landmark in Somnath. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 909799,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 20.888283,
+    "longitude": 70.375297,
+    "address": "Central Promenade, Somnath",
+    "area": "Central Promenade",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Somnath! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 964840,
+    "name": "Somnath Coffee House & Bistro",
+    "latitude": 20.893236,
+    "longitude": 70.374001,
+    "address": "Mall Road Corridor, Somnath",
+    "area": "Mall Road Corridor",
+    "city": "Somnath",
+    "region": "Gujarat Jyotirlinga Coast",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Somnath. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

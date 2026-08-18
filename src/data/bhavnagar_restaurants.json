@@ -1,0 +1,221 @@
+[
+  {
+    "id": 300001,
+    "name": "Bhavnagari Gathiya House",
+    "latitude": 21.751803,
+    "longitude": 72.161312,
+    "address": "Mangalsinhji Road, Bhavnagar",
+    "area": "Bhavnagar",
+    "city": "Bhavnagar",
+    "region": "Gohilwad Kathiyawad",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Street Food",
+      "Gathiya",
+      "Snacks"
+    ],
+    "phones": [
+      "027 487508"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bataka Vada and Kathiyawadi Thali were absolute highlights.",
+      "Authentic taste of Bhavnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhavnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Gathiya, Snacks and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300002,
+    "name": "Jay Jalaram Kathiyawadi",
+    "latitude": 21.770572,
+    "longitude": 72.150646,
+    "address": "Waghawadi Road, Bhavnagar",
+    "area": "Bhavnagar",
+    "city": "Bhavnagar",
+    "region": "Gohilwad Kathiyawad",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Kathiyawadi",
+      "Pure Veg",
+      "Thali"
+    ],
+    "phones": [
+      "079 757615"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bhavnagari Gathiya and Kathiyawadi Thali were absolute highlights.",
+      "Authentic taste of Bhavnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhavnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kathiyawadi, Pure Veg, Thali and warm hospitality.",
+    "popular_dishes": "Chef's Special Kathiyawadi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300003,
+    "name": "Shreeji Dining Hall",
+    "latitude": 21.746797,
+    "longitude": 72.148223,
+    "address": "Kalanala, Bhavnagar",
+    "area": "Bhavnagar",
+    "city": "Bhavnagar",
+    "region": "Gohilwad Kathiyawad",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Gujarati Thali",
+      "South Indian"
+    ],
+    "phones": [
+      "060 616452"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kathiyawadi Thali and Bataka Vada were absolute highlights.",
+      "Authentic taste of Bhavnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhavnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Gujarati Thali, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Gujarati Thali Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300004,
+    "name": "Saffron Restaurant",
+    "latitude": 21.778355,
+    "longitude": 72.150422,
+    "address": "Vidhynagar, Bhavnagar",
+    "area": "Bhavnagar",
+    "city": "Bhavnagar",
+    "region": "Gohilwad Kathiyawad",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "North Indian"
+    ],
+    "phones": [
+      "061 549092"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bataka Vada and Bhavnagar Peda were absolute highlights.",
+      "Authentic taste of Bhavnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhavnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 300005,
+    "name": "Gaurishankar Lake View Cafe",
+    "latitude": 21.759217,
+    "longitude": 72.171782,
+    "address": "Borse Talav, Bhavnagar",
+    "area": "Bhavnagar",
+    "city": "Bhavnagar",
+    "region": "Gohilwad Kathiyawad",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Cafe",
+      "Beverages",
+      "Fast Food"
+    ],
+    "phones": [
+      "063 738482"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Bhavnagar Peda and Bataka Vada were absolute highlights.",
+      "Authentic taste of Bhavnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Bhavnagar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Beverages, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

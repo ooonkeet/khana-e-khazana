@@ -1,0 +1,309 @@
+[
+  {
+    "id": 400006,
+    "name": "Shree Ram Bhojanalaya",
+    "latitude": 26.792944,
+    "longitude": 82.192758,
+    "address": "Near Hanuman Garhi, Ayodhya",
+    "area": "Ayodhya",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Pure Veg",
+      "Awadhi Thali",
+      "Sacred"
+    ],
+    "phones": [
+      "060 339764"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Ram Ki Paudi Rabdi Jalebi and Mathura Peda were absolute highlights.",
+      "Authentic taste of Ayodhya. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ayodhya. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Pure Veg, Awadhi Thali, Sacred and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400007,
+    "name": "Ram Ki Paudi Sweets & Rabdi",
+    "latitude": 26.798068,
+    "longitude": 82.18738,
+    "address": "Ram Ki Paudi Ghat, Ayodhya",
+    "area": "Ayodhya",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Rabdi",
+      "Jalebi",
+      "Street Food"
+    ],
+    "phones": [
+      "070 602690"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Desi Ghee Kachori were absolute highlights.",
+      "Authentic taste of Ayodhya. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ayodhya. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Rabdi, Jalebi, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Rabdi Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400008,
+    "name": "Kanak Bhawan Prasadam",
+    "latitude": 26.808058,
+    "longitude": 82.189119,
+    "address": "Kanak Bhawan Road, Ayodhya",
+    "area": "Ayodhya",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Prasadam",
+      "Sweets"
+    ],
+    "phones": [
+      "064 211140"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Lassi were absolute highlights.",
+      "Authentic taste of Ayodhya. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ayodhya. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Prasadam, Sweets and warm hospitality.",
+    "popular_dishes": "Chef's Special Prasadam Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400009,
+    "name": "Makarwah Pure Veg",
+    "latitude": 26.807096,
+    "longitude": 82.216233,
+    "address": "Station Road, Ayodhya",
+    "area": "Ayodhya",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "North Indian",
+      "South Indian"
+    ],
+    "phones": [
+      "093 601537"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Awadhi Pure Veg Thali and Awadhi Pure Veg Thali were absolute highlights.",
+      "Authentic taste of Ayodhya. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ayodhya. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic North Indian, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400010,
+    "name": "Surya Hotel Restaurant",
+    "latitude": 26.780878,
+    "longitude": 82.181844,
+    "address": "Civil Lines, Ayodhya",
+    "area": "Ayodhya",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "059 366537"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Mathura Peda and Desi Ghee Kachori were absolute highlights.",
+      "Authentic taste of Ayodhya. Great service and warm atmosphere.",
+      "Must-visit food landmark in Ayodhya. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 972388,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 26.784302,
+    "longitude": 82.196757,
+    "address": "Central Promenade, Ayodhya",
+    "area": "Central Promenade",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Ayodhya! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 927054,
+    "name": "Ayodhya Coffee House & Bistro",
+    "latitude": 26.786594,
+    "longitude": 82.194397,
+    "address": "Mall Road Corridor, Ayodhya",
+    "area": "Mall Road Corridor",
+    "city": "Ayodhya",
+    "region": "Ram Janmabhoomi Sacred Zone",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Ayodhya. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

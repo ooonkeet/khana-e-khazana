@@ -1,0 +1,308 @@
+[
+  {
+    "id": 400056,
+    "name": "Baghelkhand Kitchen",
+    "latitude": 24.551054,
+    "longitude": 81.293737,
+    "address": "Fort Road, Rewa",
+    "area": "Rewa",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Bagheli",
+      "Local",
+      "Pure Veg"
+    ],
+    "phones": [
+      "097 932162"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dal Baati and Indrani Sweets were absolute highlights.",
+      "Authentic taste of Rewa. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rewa. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Bagheli, Local, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Bagheli Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400057,
+    "name": "Rewa Palace Dhaba",
+    "latitude": 24.527604,
+    "longitude": 81.287974,
+    "address": "Govindgarh Road, Rewa",
+    "area": "Rewa",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "North Indian",
+      "Punjabi"
+    ],
+    "phones": [
+      "077 439934"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Dal Baati and Khoya Barfi were absolute highlights.",
+      "Authentic taste of Rewa. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rewa. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Indian, Punjabi and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400058,
+    "name": "Indrani Sweet House",
+    "latitude": 24.552644,
+    "longitude": 81.304541,
+    "address": "College Road, Rewa",
+    "area": "Rewa",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Sweets",
+      "Desserts"
+    ],
+    "phones": [
+      "057 285956"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Khoya Barfi and Indrani Sweets were absolute highlights.",
+      "Authentic taste of Rewa. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rewa. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Sweets, Desserts and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400059,
+    "name": "Hotel Vishnu Plaza",
+    "latitude": 24.522347,
+    "longitude": 81.29504,
+    "address": "Station Road, Rewa",
+    "area": "Rewa",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese"
+    ],
+    "phones": [
+      "082 852592"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Baghelkhandi Samosa and Baghelkhandi Samosa were absolute highlights.",
+      "Authentic taste of Rewa. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rewa. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 400060,
+    "name": "Purohit Talab Street Food",
+    "latitude": 24.526863,
+    "longitude": 81.297009,
+    "address": "Purohit Talab, Rewa",
+    "area": "Rewa",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Street Food",
+      "Chaats"
+    ],
+    "phones": [
+      "095 441862"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Indrani Sweets and Bagheli Thali were absolute highlights.",
+      "Authentic taste of Rewa. Great service and warm atmosphere.",
+      "Must-visit food landmark in Rewa. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Street Food, Chaats and warm hospitality.",
+    "popular_dishes": "Chef's Special Street Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 978329,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 24.558651,
+    "longitude": 81.301367,
+    "address": "Central Promenade, Rewa",
+    "area": "Central Promenade",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Rewa! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 975720,
+    "name": "Rewa Coffee House & Bistro",
+    "latitude": 24.561163,
+    "longitude": 81.304902,
+    "address": "Mall Road Corridor, Rewa",
+    "area": "Mall Road Corridor",
+    "city": "Rewa",
+    "region": "Baghelkhand White Tiger Realm",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Rewa. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

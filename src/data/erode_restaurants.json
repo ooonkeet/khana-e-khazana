@@ -1,0 +1,311 @@
+[
+  {
+    "id": 200032,
+    "name": "Pallipalayam Chicken House",
+    "latitude": 11.350468,
+    "longitude": 77.700751,
+    "address": "Brough Road, Erode",
+    "area": "Erode",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Kongu",
+      "Non-Veg",
+      "Chettinad"
+    ],
+    "phones": [
+      "042 527711"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Erode Kuchi Roti and Kongu Style Mutton Chukka were absolute highlights.",
+      "Authentic taste of Erode. Great service and warm atmosphere.",
+      "Must-visit food landmark in Erode. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Kongu, Non-Veg, Chettinad and warm hospitality.",
+    "popular_dishes": "Chef's Special Kongu Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200033,
+    "name": "Sri Sangeetha Veg",
+    "latitude": 11.330346,
+    "longitude": 77.699947,
+    "address": "Perundurai Road, Erode",
+    "area": "Erode",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 250,
+    "price_tier": "₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Pure Veg",
+      "South Indian",
+      "Tiffin"
+    ],
+    "phones": [
+      "057 814313"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Erode Kuchi Roti and Santhakai were absolute highlights.",
+      "Authentic taste of Erode. Great service and warm atmosphere.",
+      "Must-visit food landmark in Erode. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Pure Veg, South Indian, Tiffin and warm hospitality.",
+    "popular_dishes": "Chef's Special Pure Veg Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200034,
+    "name": "Erode Parotta Corner",
+    "latitude": 11.35038,
+    "longitude": 77.733936,
+    "address": "Near Bus Stand, Erode",
+    "area": "Erode",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 200,
+    "price_tier": "₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Fast Food",
+      "South Indian"
+    ],
+    "phones": [
+      "042 539397"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kongu Style Mutton Chukka and Santhakai were absolute highlights.",
+      "Authentic taste of Erode. Great service and warm atmosphere.",
+      "Must-visit food landmark in Erode. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fast Food, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Fast Food Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200035,
+    "name": "Hotel Le Jardin",
+    "latitude": 11.323397,
+    "longitude": 77.712356,
+    "address": "Mettur Road, Erode",
+    "area": "Erode",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 700,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "North Indian",
+      "Chinese"
+    ],
+    "phones": [
+      "066 310396"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pallipalayam Chicken and Pallipalayam Chicken were absolute highlights.",
+      "Authentic taste of Erode. Great service and warm atmosphere.",
+      "Must-visit food landmark in Erode. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Multi-Cuisine, North Indian, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200036,
+    "name": "Kongu Nadu Mess",
+    "latitude": 11.323575,
+    "longitude": 77.730226,
+    "address": "Thindal, Erode",
+    "area": "Erode",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Kongu",
+      "Thali",
+      "Non-Veg"
+    ],
+    "phones": [
+      "050 163586"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Pallipalayam Chicken and Santhakai were absolute highlights.",
+      "Authentic taste of Erode. Great service and warm atmosphere.",
+      "Must-visit food landmark in Erode. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Kongu, Thali, Non-Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Kongu Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 958415,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 11.357923,
+    "longitude": 77.704974,
+    "address": "Central Promenade, Erode",
+    "area": "Central Promenade",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Erode! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 941139,
+    "name": "Erode Coffee House & Bistro",
+    "latitude": 11.358061,
+    "longitude": 77.709314,
+    "address": "Mall Road Corridor, Erode",
+    "area": "Mall Road Corridor",
+    "city": "Erode",
+    "region": "Kongu Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Erode. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

@@ -1,0 +1,309 @@
+[
+  {
+    "id": 500001,
+    "name": "Mathura Sweets & Chole Bhature",
+    "latitude": 29.936847,
+    "longitude": 78.168099,
+    "address": "Bara Bazaar, Haridwar",
+    "area": "Haridwar",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Chole Bhature",
+      "Sweets",
+      "Legendary"
+    ],
+    "phones": [
+      "072 665684"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Haridwar Aloo Puri were absolute highlights.",
+      "Authentic taste of Haridwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Haridwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Chole Bhature, Sweets, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Chole Bhature Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500002,
+    "name": "Har Ki Pauri Aloo Puri House",
+    "latitude": 29.935606,
+    "longitude": 78.146013,
+    "address": "Har Ki Pauri, Haridwar",
+    "area": "Haridwar",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 80,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Aloo Puri",
+      "Street Food"
+    ],
+    "phones": [
+      "086 634493"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Kachori Rabdi were absolute highlights.",
+      "Authentic taste of Haridwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Haridwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Aloo Puri, Street Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Aloo Puri Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500003,
+    "name": "Mohan Puri Wala",
+    "latitude": 29.964447,
+    "longitude": 78.175877,
+    "address": "Upper Road, Haridwar",
+    "area": "Haridwar",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Puri Sabji",
+      "Pure Veg"
+    ],
+    "phones": [
+      "078 165219"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Lassi and Kachori Rabdi were absolute highlights.",
+      "Authentic taste of Haridwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Haridwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Puri Sabji, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special Puri Sabji Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500004,
+    "name": "Hoti Lal Rastogi Sweets",
+    "latitude": 29.946195,
+    "longitude": 78.161245,
+    "address": "Bara Bazaar, Haridwar",
+    "area": "Haridwar",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 150,
+    "price_tier": "₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Sweets",
+      "Rabdi",
+      "Jalebi"
+    ],
+    "phones": [
+      "061 674560"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Jalebi and Lassi were absolute highlights.",
+      "Authentic taste of Haridwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Haridwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Sweets, Rabdi, Jalebi and warm hospitality.",
+    "popular_dishes": "Chef's Special Sweets Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500005,
+    "name": "Chotiwala Pure Veg",
+    "latitude": 29.947873,
+    "longitude": 78.158891,
+    "address": "Swargashram Base, Haridwar",
+    "area": "Haridwar",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "North Indian",
+      "South Indian"
+    ],
+    "phones": [
+      "068 471974"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kachori Rabdi and Kachori Rabdi were absolute highlights.",
+      "Authentic taste of Haridwar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Haridwar. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic North Indian, South Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special North Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 926429,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 29.931191,
+    "longitude": 78.166602,
+    "address": "Central Promenade, Haridwar",
+    "area": "Central Promenade",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Haridwar! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 973475,
+    "name": "Haridwar Coffee House & Bistro",
+    "latitude": 29.922955,
+    "longitude": 78.163061,
+    "address": "Mall Road Corridor, Haridwar",
+    "area": "Mall Road Corridor",
+    "city": "Haridwar",
+    "region": "Uttarakhand Sacred Ghats",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Haridwar. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

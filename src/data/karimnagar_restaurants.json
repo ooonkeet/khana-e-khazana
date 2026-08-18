@@ -1,0 +1,220 @@
+[
+  {
+    "id": 200097,
+    "name": "Ruchulu Telangana Kitchen",
+    "latitude": 18.425087,
+    "longitude": 79.138458,
+    "address": "Tower Circle, Karimnagar",
+    "area": "Karimnagar",
+    "city": "Karimnagar",
+    "region": "North Telangana Belt",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Telangana",
+      "Non-Veg",
+      "Biryani"
+    ],
+    "phones": [
+      "059 701003"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kudumulu and Telangana Biryani were absolute highlights.",
+      "Authentic taste of Karimnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karimnagar. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Telangana, Non-Veg, Biryani and warm hospitality.",
+    "popular_dishes": "Chef's Special Telangana Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200098,
+    "name": "Sri Venkateshwara Tiffin",
+    "latitude": 18.441649,
+    "longitude": 79.113991,
+    "address": "Collectorate Road, Karimnagar",
+    "area": "Karimnagar",
+    "city": "Karimnagar",
+    "region": "North Telangana Belt",
+    "cost": 180,
+    "price_tier": "₹",
+    "rating": 4.5,
+    "cuisines": [
+      "South Indian",
+      "Pure Veg"
+    ],
+    "phones": [
+      "082 627022"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Telangana Spicy Natukodi and Telangana Biryani were absolute highlights.",
+      "Authentic taste of Karimnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karimnagar. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic South Indian, Pure Veg and warm hospitality.",
+    "popular_dishes": "Chef's Special South Indian Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200099,
+    "name": "Surabhi Grand Dining",
+    "latitude": 18.446418,
+    "longitude": 79.120471,
+    "address": "Mukarampura, Karimnagar",
+    "area": "Karimnagar",
+    "city": "Karimnagar",
+    "region": "North Telangana Belt",
+    "cost": 500,
+    "price_tier": "₹₹₹",
+    "rating": 4.3,
+    "cuisines": [
+      "Multi-Cuisine",
+      "Chinese",
+      "North Indian"
+    ],
+    "phones": [
+      "090 695492"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Telangana Biryani and Telangana Spicy Natukodi were absolute highlights.",
+      "Authentic taste of Karimnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karimnagar. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Multi-Cuisine, Chinese, North Indian and warm hospitality.",
+    "popular_dishes": "Chef's Special Multi-Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200100,
+    "name": "Manair Lake Side Cafe",
+    "latitude": 18.437372,
+    "longitude": 79.118032,
+    "address": "Lower Manair Dam Road, Karimnagar",
+    "area": "Karimnagar",
+    "city": "Karimnagar",
+    "region": "North Telangana Belt",
+    "cost": 300,
+    "price_tier": "₹₹",
+    "rating": 4.4,
+    "cuisines": [
+      "Cafe",
+      "Snacks",
+      "Beverages"
+    ],
+    "phones": [
+      "088 750820"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Kudumulu and Gongura Royyalu were absolute highlights.",
+      "Authentic taste of Karimnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karimnagar. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Snacks, Beverages and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 200101,
+    "name": "Royal Spice Family Restaurant",
+    "latitude": 18.456476,
+    "longitude": 79.140798,
+    "address": "Kothirampur, Karimnagar",
+    "area": "Karimnagar",
+    "city": "Karimnagar",
+    "region": "North Telangana Belt",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.2,
+    "cuisines": [
+      "Biryani",
+      "Mughlai"
+    ],
+    "phones": [
+      "054 626332"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Gongura Royyalu and Telangana Biryani were absolute highlights.",
+      "Authentic taste of Karimnagar. Great service and warm atmosphere.",
+      "Must-visit food landmark in Karimnagar. Loved the spices and presentation."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Biryani, Mughlai and warm hospitality.",
+    "popular_dishes": "Chef's Special Biryani Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]

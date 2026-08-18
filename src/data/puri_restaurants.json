@@ -1,0 +1,309 @@
+[
+  {
+    "id": 500091,
+    "name": "Jagannath Temple Ananda Bazar",
+    "latitude": 19.8193,
+    "longitude": 85.842815,
+    "address": "Temple Complex, Puri",
+    "area": "Puri",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 100,
+    "price_tier": "₹",
+    "rating": 4.9,
+    "cuisines": [
+      "Mahaprasad",
+      "Pure Veg",
+      "Sacred"
+    ],
+    "phones": [
+      "078 274569"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Abhada Ananda Bazar Mahaprasad and Puri Beach Crab & Prawn Fry were absolute highlights.",
+      "Authentic taste of Puri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Puri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": true,
+    "wifi": true,
+    "valetparking": true,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Mahaprasad, Pure Veg, Sacred and warm hospitality.",
+    "popular_dishes": "Chef's Special Mahaprasad Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500092,
+    "name": "Ganguram Sweets & Puri Khaja",
+    "latitude": 19.825347,
+    "longitude": 85.822084,
+    "address": "Swargadwar, Puri",
+    "area": "Puri",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 120,
+    "price_tier": "₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Puri Khaja",
+      "Chhena Poda",
+      "Legendary"
+    ],
+    "phones": [
+      "074 723063"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Puri Khaja and Puri Beach Crab & Prawn Fry were absolute highlights.",
+      "Authentic taste of Puri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Puri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Puri Khaja, Chhena Poda, Legendary and warm hospitality.",
+    "popular_dishes": "Chef's Special Puri Khaja Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500093,
+    "name": "Puri Beach Seafood Shack",
+    "latitude": 19.80237,
+    "longitude": 85.849369,
+    "address": "Golden Beach Promenade, Puri",
+    "area": "Puri",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Seafood",
+      "Prawn Fry"
+    ],
+    "phones": [
+      "073 885383"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Puri Beach Crab & Prawn Fry and Puri Beach Crab & Prawn Fry were absolute highlights.",
+      "Authentic taste of Puri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Puri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Seafood, Prawn Fry and warm hospitality.",
+    "popular_dishes": "Chef's Special Seafood Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500094,
+    "name": "Wild Grass Restaurant",
+    "latitude": 19.81114,
+    "longitude": 85.844531,
+    "address": "VIP Road, Puri",
+    "area": "Puri",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 600,
+    "price_tier": "₹₹₹",
+    "rating": 4.6,
+    "cuisines": [
+      "Odia Cuisine",
+      "Multi-Cuisine"
+    ],
+    "phones": [
+      "092 410406"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Puri Khaja and Famous Puri Khaja were absolute highlights.",
+      "Authentic taste of Puri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Puri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Odia Cuisine, Multi-Cuisine and warm hospitality.",
+    "popular_dishes": "Chef's Special Odia Cuisine Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 500095,
+    "name": "Hotel Holiday Resort Dining",
+    "latitude": 19.801743,
+    "longitude": 85.823485,
+    "address": "Chakratirth Road, Puri",
+    "area": "Puri",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 550,
+    "price_tier": "₹₹₹",
+    "rating": 4.5,
+    "cuisines": [
+      "Fine Dining",
+      "Chinese"
+    ],
+    "phones": [
+      "079 972391"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Outstanding experience! The Famous Puri Khaja and Puri Beach Crab & Prawn Fry were absolute highlights.",
+      "Authentic taste of Puri. Great service and warm atmosphere.",
+      "Must-visit food landmark in Puri. Loved the presentation and spices."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Fine Dining, Chinese and warm hospitality.",
+    "popular_dishes": "Chef's Special Fine Dining Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 922098,
+    "name": "The Heritage Cafe & Artisan Roast",
+    "latitude": 19.812555,
+    "longitude": 85.841732,
+    "address": "Central Promenade, Puri",
+    "area": "Central Promenade",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 350,
+    "price_tier": "₹₹",
+    "rating": 4.8,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Bakery",
+      "Desserts",
+      "Continental"
+    ],
+    "phones": [
+      "098 7654321"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Top-rated cafe in Puri! Excellent espresso, cold brew, and delicious pastries.",
+      "Warm ambiance, great WiFi, and delightful artisan coffee."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": true,
+    "alcohol": true,
+    "wifi": false,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": false,
+    "known_for": "Famous for authentic Cafe, Coffee, Bakery, Desserts, Continental and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  },
+  {
+    "id": 984010,
+    "name": "Puri Coffee House & Bistro",
+    "latitude": 19.803656,
+    "longitude": 85.842439,
+    "address": "Mall Road Corridor, Puri",
+    "area": "Mall Road Corridor",
+    "city": "Puri",
+    "region": "Odisha Holy Coastal Dham",
+    "cost": 400,
+    "price_tier": "₹₹",
+    "rating": 4.7,
+    "cuisines": [
+      "Cafe",
+      "Coffee",
+      "Italian",
+      "Sandwiches",
+      "Fast Food"
+    ],
+    "phones": [
+      "097 6543210"
+    ],
+    "payments": [
+      "Cash",
+      "Cards accepted",
+      "UPI accepted"
+    ],
+    "reviews": [
+      "Love this cafe in Puri. Great woodfired pizza, cold coffee, and friendly staff.",
+      "Perfect hangout spot for friends and coffee lovers."
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=80"
+    ],
+    "rooftop": false,
+    "alcohol": false,
+    "wifi": true,
+    "valetparking": false,
+    "homedelivery": true,
+    "smoking": true,
+    "known_for": "Famous for authentic Cafe, Coffee, Italian, Sandwiches, Fast Food and warm hospitality.",
+    "popular_dishes": "Chef's Special Cafe Platter, Cold Brew, Signature Dessert",
+    "timings": "11:00 AM - 11:00 PM"
+  }
+]
